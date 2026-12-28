@@ -1,0 +1,104 @@
+# rntakt0517.log
+
+> 오늘 배운 것을, 오늘의 언어로. — **@rntakt0517**의 개발·공부 아카이브
+
+GitHub Pages로 운영하는 **빌드 도구 없는 순수 정적 사이트**입니다.
+[TIL](https://github.com/rntakt0517/TIL)(75개)과 [CS_STUDY](https://github.com/rntakt0517/CS_STUDY)(15개) 저장소의 마크다운 노트, 그리고 대표 프로젝트 [xmas-claw](https://rntakt0517.github.io/xmas-claw/)를 한곳에 모았어요.
+분야별로 골라보고 키워드로 검색하며, 카드를 누르면 GitHub 원문을 안전하게 미리 볼 수 있습니다.
+
+## 파일 구성
+
+| 파일 | 역할 |
+| --- | --- |
+| `index.html` | 페이지 구조 (헤더 · 요약 카드 · 검색/필터 · 글 목록 · 미리보기 대화상자) |
+| `style.css` | 다크 모드 기본 + 하늘색(`#7dd3fc`) 포인트, 라이트 모드, 반응형 레이아웃 |
+| `app.js` | 테마 토글 · 필터/검색 · 카드 렌더링 · 마크다운 미리보기 (외부 라이브러리 없음) |
+| `posts.js` | 글 목록 데이터(`window.BLOG_DATA`) — TIL 75 · CS_STUDY 15 · 프로젝트 1 |
+| `tools/gen_posts.py` | TIL · CS_STUDY 저장소에서 `posts.js`를 다시 만드는 스크립트 |
+| `.nojekyll` | GitHub Pages가 Jekyll 빌드 없이 정적 파일을 그대로 올리도록 함 |
+
+## 기능
+
+- **헤더**: 타이틀 `rntakt0517.log`, GitHub `@rntakt0517` 링크, 다크/라이트 모드 토글(기본 다크, 선택은 브라우저 `localStorage`에 저장)
+- **요약 카드**: 전체 글(91) · TIL(75) · CS_STUDY(15) · 대표 프로젝트 `xmas-claw` 링크 — 숫자 카드를 누르면 해당 카테고리로 바로 이동
+- **카테고리 필터**: `전체` · `TIL` · `CS_STUDY` · `프로젝트` 탭, TIL/CS_STUDY를 고르면 세부 분야 칩이 나타남
+- **키워드 실시간 검색**: 제목 · 요약 · 경로 · 분야를 대상으로 여러 단어 AND 검색, 일치 부분 `<mark>` 강조, `/` 키로 검색창 포커스
+- **미리보기 대화상자**: 카드 클릭 → GitHub raw 마크다운을 불러와 렌더링(제목 · 목록 · 표 · 코드 블록 · 이미지). 불러오지 못하면 원문 링크를 안내
+  - `링크 복사` 버튼으로 글별 공유 링크(`https://rntakt0517.github.io/#post/<id>`)를 복사할 수 있음
+  - `Esc`, 바깥 클릭, 닫기(×) 버튼으로 닫힘
+- **반응형**: 모바일 1열 카드 · 데스크톱 다열 그리드, 좁은 화면에서는 대화상자가 화면 가득 차게 표시
+- **프라이버시·보안**: 외부 스크립트 · 외부 폰트 · 트래커 없음. 핸들 `@rntakt0517`만 표시하고 개인 이메일 · 전화번호 · 실명은 넣지 않습니다.
+  미리보기 렌더러는 HTML을 해석하지 않고 모든 텍스트를 `textContent`로만 넣으며, 링크는 `http(s)`만 허용합니다(XSS 안전).
+
+## 분류 규칙
+
+- **TIL**: 저장소 폴더가 그대로 분야가 됩니다 — `Python`(10) · `JavaScript`(8) · `Vue`(7) · `Django`(10) · `Database`(4) · `Git`(5) · `Web`(4) · `알고리즘1`(12) · `알고리즘2`(11) · `관통프로젝트`(3) · `Markdown`(1)
+- **CS_STUDY**: 하위 폴더가 없어서 문서 주제에 따라 `컴퓨터 구조`(8) · `운영체제`(7)로 묶었습니다 (`tools/gen_posts.py`의 `CS_SECTION` 표).
+- 저장소의 `README.md`는 글 목록에서 제외했습니다.
+
+## 로컬에서 보기
+
+```bash
+# 이 폴더에서
+python3 -m http.server 8000
+# 브라우저에서 http://localhost:8000 열기
+```
+
+`index.html`을 파일로 바로 열어도 대부분 동작하지만, 미리보기는 `http://`(또는 HTTPS)에서 여는 것을 권장합니다.
+
+## GitHub Pages 배포 (처음 한 번)
+
+1. GitHub에서 **`rntakt0517.github.io`** 이름으로 **Public** 저장소를 만듭니다. (https://github.com/new)
+2. 이 폴더의 파일을 `master` 브랜치 루트에 푸시합니다.
+3. 저장소 **Settings → Pages → Build and deployment**
+   - Source: **Deploy from a branch**
+   - Branch: **`master`** / **`/ (root)`** → Save
+4. 1~2분 뒤 **https://rntakt0517.github.io/** 에서 열립니다.
+
+## 새 글을 추가하려면
+
+1. [TIL](https://github.com/rntakt0517/TIL) 또는 [CS_STUDY](https://github.com/rntakt0517/CS_STUDY) 저장소에 마크다운을 커밋합니다.
+   - TIL은 폴더가 분야가 되고, CS_STUDY는 `tools/gen_posts.py`의 `CS_SECTION`에 파일명 → 주제를 추가합니다.
+2. `posts.js`를 다시 만듭니다.
+
+```bash
+git clone --depth 1 https://github.com/rntakt0517/TIL.git /tmp/TIL
+git clone --depth 1 https://github.com/rntakt0517/CS_STUDY.git /tmp/CS_STUDY
+python3 tools/gen_posts.py /tmp/TIL /tmp/CS_STUDY posts.js
+
+git add posts.js
+git commit -m "posts: 새 글 반영"
+git push
+```
+
+- 제목은 문서 첫 `#` 제목을 쓰고, 다듬고 싶으면 `tools/gen_posts.py`의 `TITLE_OVERRIDE`에 경로를 추가하세요.
+- 프로젝트 카드는 `tools/gen_posts.py`의 `project` 항목에서 고칩니다.
+
+## `posts.js` 데이터 형식
+
+```js
+window.BLOG_DATA = {
+  meta: {
+    handle: "rntakt0517",
+    github: "https://github.com/rntakt0517",
+    generatedAt: "2026-12-27",
+    repos: { TIL: { url, branch, updatedAt }, CS_STUDY: { url, branch, updatedAt } },
+    counts: { total: 91, notes: 90, TIL: 75, CS_STUDY: 15, PROJECT: 1 },
+    sections: [ { id: "Python", category: "TIL", label: "Python", count: 10 }, ... ]
+  },
+  posts: [
+    {
+      id: "til-python-oop",
+      category: "TIL",          // TIL | CS_STUDY | PROJECT
+      section: "Python",        // 폴더명 또는 주제
+      title: "OOP",
+      path: "Python/OOP.md",    // 저장소 기준 경로
+      repo: "TIL",
+      url: "https://github.com/rntakt0517/TIL/blob/master/Python/OOP.md",
+      raw: "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/OOP.md",
+      excerpt: "클래스, 객체, 인스턴스 · ...",
+      chars: 4464
+    }
+  ]
+};
+```

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rntakt0517.log — 개발·공부 아카이브</title>
+  <meta name="description" content="rntakt0517의 개발·공부 아카이브. TIL과 CS 스터디 기록을 한곳에서 분야별로 골라보고 키워드로 검색해요.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#080f1c">
+  <meta property="og:title" content="rntakt0517.log — 개발·공부 아카이브">
+  <meta property="og:description" content="TIL과 CS 스터디 기록을 한곳에서 분야별로 골라보고 키워드로 검색해요.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230b1526'/%3E%3Ctext x='32' y='42' font-family='ui-monospace,Menlo,Consolas,monospace' font-size='27' font-weight='700' text-anchor='middle' fill='%237dd3fc'%3E~/%3C/text%3E%3C/svg%3E">
+  <script>
+    /* 저장된 테마가 있으면 첫 페인트 전에 적용한다. 기본값은 다크 모드. */
+    (function () {
+      try {
+        if (localStorage.getItem('rntakt0517-theme') === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) { /* 저장소를 못 쓰면 다크 모드 유지 */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#postsSection">글 목록으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="rntakt0517.log 홈">
+        <span class="brand-mark" aria-hidden="true">~/</span>
+        <span class="brand-text">rntakt0517<span class="brand-dot">.log</span></span>
+      </a>
+      <nav class="header-actions" aria-label="사이트 링크">
+        <a class="icon-link" href="https://github.com/rntakt0517" target="_blank" rel="noopener noreferrer" aria-label="GitHub @rntakt0517 (새 창)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2 0 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.5 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.2.9 2.3v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+          <span class="icon-link-text">@rntakt0517</span>
+        </a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="라이트 모드로 바꾸기" title="다크 / 라이트 모드">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <p class="hero-kicker">DEV ARCHIVE · @rntakt0517</p>
+      <h1 class="hero-title">오늘 배운 것을,<br><span class="accent">오늘의 언어로.</span></h1>
+      <p class="hero-desc">TIL과 CS 스터디 기록을 한곳에 모은 개발·공부 아카이브예요. 분야별로 골라보거나 키워드로 찾아보세요.</p>
+    </section>
+
+    <section class="wrap stats" aria-label="아카이브 요약">
+      <button class="stat-card" type="button" data-goto="ALL" aria-label="전체 글 보기">
+        <span class="stat-label">전체 글</span>
+        <span class="stat-num" id="statTotal">–</span>
+        <span class="stat-sub" id="statTotalSub">노트 · 프로젝트</span>
+      </button>
+      <button class="stat-card" type="button" data-goto="TIL" aria-label="TIL만 보기">
+        <span class="stat-label">TIL</span>
+        <span class="stat-num" id="statTil">–</span>
+        <span class="stat-sub" id="statTilSub">Today I Learned</span>
+      </button>
+      <button class="stat-card" type="button" data-goto="CS_STUDY" aria-label="CS_STUDY만 보기">
+        <span class="stat-label">CS_STUDY</span>
+        <span class="stat-num" id="statCs">–</span>
+        <span class="stat-sub" id="statCsSub">컴퓨터 구조 · 운영체제</span>
+      </button>
+      <article class="stat-card project-card" aria-label="대표 프로젝트 xmas-claw">
+        <span class="stat-label">Featured project</span>
+        <h2 class="project-title">xmas-claw</h2>
+        <p class="project-desc">단일 HTML로 만든 크리스마스 인형뽑기 웹게임</p>
+        <div class="project-links">
+          <a class="btn btn-primary" href="https://rntakt0517.github.io/xmas-claw/" target="_blank" rel="noopener noreferrer">플레이 ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/rntakt0517/xmas-claw" target="_blank" rel="noopener noreferrer">저장소 ↗</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap toolbar" aria-label="글 찾아보기">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="searchInput" type="search" placeholder="키워드로 검색 — 예: Vue, BFS, 운영체제" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="글 검색">
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="tabs" role="group" aria-label="카테고리 필터">
+        <button class="tab is-active" type="button" data-tab="ALL" aria-pressed="true">전체 <span class="tab-count">–</span></button>
+        <button class="tab" type="button" data-tab="TIL" aria-pressed="false">TIL <span class="tab-count">–</span></button>
+        <button class="tab" type="button" data-tab="CS_STUDY" aria-pressed="false">CS_STUDY <span class="tab-count">–</span></button>
+        <button class="tab" type="button" data-tab="PROJECT" aria-pressed="false">프로젝트 <span class="tab-count">–</span></button>
+      </div>
+
+      <div class="chips" id="sectionChips" role="group" aria-label="세부 분야" hidden></div>
+    </section>
+
+    <section class="wrap" id="postsSection" aria-label="글 목록">
+      <div class="results-bar">
+        <p class="results-count" id="resultsCount" role="status" aria-live="polite">목록을 준비하는 중…</p>
+      </div>
+      <div id="posts"></div>
+      <div class="empty" id="emptyState" hidden>
+        <strong>검색 결과가 없어요.</strong>
+        <span>다른 키워드로 찾아보거나 필터를 초기화해 보세요.</span>
+        <div><button class="btn btn-ghost" id="emptyReset" type="button">전체 목록 보기</button></div>
+      </div>
+      <noscript>
+        <p class="noscript">글 목록과 검색을 사용하려면 브라우저에서 JavaScript를 켜 주세요.</p>
+      </noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-copy">© 2026 <span class="mono">rntakt0517</span> · GitHub Pages로 운영하는 개발·공부 아카이브</p>
+      <nav class="footer-links" aria-label="원본 저장소">
+        <a href="https://github.com/rntakt0517/TIL" target="_blank" rel="noopener noreferrer">TIL 저장소 ↗</a>
+        <a href="https://github.com/rntakt0517/CS_STUDY" target="_blank" rel="noopener noreferrer">CS_STUDY 저장소 ↗</a>
+        <a href="https://github.com/rntakt0517" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog class="post-dialog" id="postDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-inner">
+      <header class="dialog-head">
+        <div class="dialog-head-main">
+          <span class="badge" id="dialogBadge">TIL</span>
+          <h2 class="dialog-title" id="dialogTitle"></h2>
+          <p class="dialog-path mono" id="dialogPath"></p>
+        </div>
+        <div class="dialog-actions">
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">링크 복사</button>
+          <a class="btn btn-primary" id="dialogSource" href="https://github.com/rntakt0517" target="_blank" rel="noopener noreferrer"><span id="dialogSourceLabel">GitHub 원문</span> <span aria-hidden="true">↗</span></a>
+        </div>
+        <button class="dialog-close" id="dialogClose" type="button" aria-label="미리보기 닫기">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </header>
+      <div class="dialog-body" id="dialogBody" tabindex="-1"></div>
+    </div>
+  </dialog>
+
+  <script src="posts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
