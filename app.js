@@ -17,8 +17,19 @@
   var POST_BY_ID = Object.create(null);
   POSTS.forEach(function (p) { POST_BY_ID[p.id] = p; });
 
-  var CATEGORY_LABEL = { TIL: 'TIL', CS_STUDY: 'CS_STUDY', PROJECT: '프로젝트' };
+  var CATEGORY_LABEL = { BLOG: '블로그', TIL: 'TIL', CS_STUDY: 'CS_STUDY', PROJECT: '프로젝트' };
   var state = { tab: 'ALL', section: null, query: '' };
+
+  function badgeText(post) {
+    if (post.category === 'PROJECT') return '프로젝트';
+    if (post.category === 'BLOG') return '블로그';
+    return post.category + ' · ' + post.section;
+  }
+
+  function pathText(post) {
+    if (post.category === 'PROJECT' || post.category === 'BLOG') return post.path;
+    return post.repo + '/' + post.path;
+  }
 
   /* ---------------------------------------------------------------- helpers */
   function $(id) { return document.getElementById(id); }
@@ -198,7 +209,7 @@
 
     var top = el('div', 'post-top');
     var badge = el('span', 'badge');
-    badge.textContent = isProject ? '프로젝트' : (post.category + ' · ' + post.section);
+    badge.textContent = badgeText(post);
     top.appendChild(badge);
     var meta = el('span', 'post-meta');
     meta.textContent = isProject ? 'LIVE' : fmt(post.chars) + '자';
@@ -221,7 +232,7 @@
 
     var foot = el('div', 'post-foot');
     var path = el('span', 'post-path');
-    path.textContent = isProject ? post.path : (post.repo + '/' + post.path);
+    path.textContent = pathText(post);
     path.title = path.textContent;
     foot.appendChild(path);
 
@@ -320,9 +331,9 @@
 
   function setDialogHeader(post) {
     var isProject = post.category === 'PROJECT';
-    if (dBadge) dBadge.textContent = isProject ? '프로젝트' : (post.category + ' · ' + post.section);
+    if (dBadge) dBadge.textContent = badgeText(post);
     if (dTitle) dTitle.textContent = post.title;
-    if (dPath) dPath.textContent = isProject ? post.path : (post.repo + '/' + post.path);
+    if (dPath) dPath.textContent = pathText(post);
     if (dSource) dSource.href = post.url;
     if (dSourceLabel) dSourceLabel.textContent = isProject ? '저장소' : 'GitHub 원문';
     if (dCopy) { dCopy.textContent = '링크 복사'; dCopy.classList.remove('is-copied'); }
@@ -432,7 +443,9 @@
   function addMdFooter(post) {
     var note = el('div', 'md-note');
     var left = el('span');
-    left.textContent = '원본 · ' + post.repo + ' / ' + post.path + ' (master)';
+    left.textContent = (post.category === 'BLOG')
+      ? ('원본 · ' + post.path + ' (main)')
+      : ('원본 · ' + post.repo + ' / ' + post.path + ' (master)');
     note.appendChild(left);
     note.appendChild(extLink(post.url, 'GitHub에서 열기 ↗', ''));
     dBody.appendChild(note);
@@ -449,7 +462,7 @@
     var sp = el('span', 'spinner');
     sp.setAttribute('aria-hidden', 'true');
     loading.appendChild(sp);
-    loading.appendChild(document.createTextNode('GitHub에서 원문을 불러오는 중…'));
+    loading.appendChild(document.createTextNode(post.category === 'BLOG' ? '글을 불러오는 중…' : 'GitHub에서 원문을 불러오는 중…'));
     dBody.appendChild(loading);
 
     var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
@@ -475,7 +488,7 @@
       var strong = el('strong');
       strong.textContent = '미리보기를 불러오지 못했어요.';
       var msg = el('p');
-      msg.textContent = '네트워크 상태나 GitHub 접속을 확인해 주세요. 원문은 GitHub에서 바로 읽을 수 있어요.';
+      msg.textContent = (post.category === 'BLOG' ? '네트워크 상태를 확인해 주세요. ' : '네트워크 상태나 GitHub 접속을 확인해 주세요. ') + '원문은 GitHub에서 바로 읽을 수 있어요.';
       box.appendChild(strong);
       box.appendChild(msg);
       box.appendChild(extLink(post.url, 'GitHub에서 원문 보기 ↗', 'btn btn-primary'));
@@ -964,7 +977,8 @@
     Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (tab) {
       var key = tab.getAttribute('data-tab');
       var cnt = tab.querySelector('.tab-count');
-      if (cnt && META.counts && META.counts[key] !== undefined) cnt.textContent = fmt(META.counts[key]);
+      var num = (key === 'ALL') ? (META.counts && META.counts.total) : (META.counts && META.counts[key]);
+      if (cnt && num !== undefined) cnt.textContent = fmt(num);
       tab.addEventListener('click', function () { setTab(key); });
     });
 

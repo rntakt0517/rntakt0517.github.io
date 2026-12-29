@@ -1,11 +1,11 @@
 /* posts.js — rntakt0517.log 개발·공부 아카이브 데이터
- * github.com/rntakt0517/TIL (master) · github.com/rntakt0517/CS_STUDY (master) 에서 생성
+ * github.com/rntakt0517/TIL (master) · github.com/rntakt0517/CS_STUDY (master) · posts/ 로컬 글에서 생성
  * 원본 저장소의 README.md 는 목록에서 제외했어요. 새 글을 추가한 뒤에는 다시 생성해 주세요. */
 window.BLOG_DATA = {
   "meta": {
     "handle": "rntakt0517",
     "github": "https://github.com/rntakt0517",
-    "generatedAt": "2026-12-27",
+    "generatedAt": "2026-12-29",
     "repos": {
       "TIL": {
         "url": "https://github.com/rntakt0517/TIL",
@@ -19,13 +19,20 @@ window.BLOG_DATA = {
       }
     },
     "counts": {
-      "total": 91,
-      "notes": 90,
+      "total": 92,
+      "notes": 91,
+      "BLOG": 1,
       "TIL": 75,
       "CS_STUDY": 15,
       "PROJECT": 1
     },
     "sections": [
+      {
+        "id": "블로그",
+        "category": "BLOG",
+        "label": "블로그",
+        "count": 1
+      },
       {
         "id": "프로젝트",
         "category": "PROJECT",
@@ -113,6 +120,19 @@ window.BLOG_DATA = {
     ]
   },
   "posts": [
+    {
+      "id": "blog-2026-12-29-hello-rntakt0517-log",
+      "category": "BLOG",
+      "section": "블로그",
+      "title": "rntakt0517.log를 열며",
+      "path": "posts/2026-12-29-hello-rntakt0517-log.md",
+      "repo": "rntakt0517.github.io",
+      "url": "https://github.com/rntakt0517/rntakt0517.github.io/blob/main/posts/2026-12-29-hello-rntakt0517-log.md",
+      "raw": "./posts/2026-12-29-hello-rntakt0517-log.md",
+      "excerpt": "GitHub Pages에 개발·공부 아카이브 rntakt0517.log를 열었다. TIL 75개, CS_STUDY 15개, xmas-claw를 한곳에 모은 이유와 만든 방식을 짧게 적었다.",
+      "chars": 976,
+      "local": true
+    },
     {
       "id": "project-xmas-claw",
       "category": "PROJECT",

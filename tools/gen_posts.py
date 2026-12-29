@@ -7,6 +7,7 @@ rntakt0517.log (rntakt0517.github.io) 의 posts.js 를 만든다.
 사용:
     python3 work/blog-tools/gen_posts.py <TIL_DIR> <CS_STUDY_DIR> <OUT_JS>
 """
+import datetime
 import hashlib
 import json
 import os
@@ -31,6 +32,14 @@ SECTION_SLUG = {
 EXCERPT_OVERRIDE = {
     "TIL/Git/git생성저장.md": "git init부터 add·commit, 원격 저장소 연결과 push, clone, pull까지 기본 명령어 정리",
     "TIL/Markdown.md": "제목, 리스트, 코드 블록, 인용 등 Markdown 기본 문법 정리",
+}
+
+# 블로그 저장소 안 posts/ 폴더에 두는 로컬 글(블로그 섹션). 파일명 -> 카드 요약.
+LOCAL_DIR = "posts"
+LOCAL_REPO = "rntakt0517.github.io"
+LOCAL_BRANCH = "main"
+LOCAL_EXCERPT = {
+    "2026-12-29-hello-rntakt0517-log.md": "GitHub Pages에 개발·공부 아카이브 rntakt0517.log를 열었다. TIL 75개, CS_STUDY 15개, xmas-claw를 한곳에 모은 이유와 만든 방식을 짧게 적었다.",
 }
 
 # CS_STUDY 는 하위 폴더가 없어서 주제(혼자 공부하는 컴퓨터 구조+운영체제 목차 기준)로 묶는다.
@@ -195,6 +204,36 @@ def build(repo: str, root: str, category: str):
     return items
 
 
+def build_local(root: str):
+    """저장소의 posts/*.md 를 블로그(BLOG) 글로 읽는다. 파일명은 YYYY-MM-DD-슬러그.md 꼴을 권장."""
+    folder = os.path.join(root, LOCAL_DIR)
+    if not os.path.isdir(folder):
+        return []
+    items = []
+    for f in sorted(os.listdir(folder), reverse=True):
+        if not f.endswith(".md"):
+            continue
+        text = open(os.path.join(folder, f), encoding="utf-8", errors="replace").read()
+        enc = quote(f)
+        ex = LOCAL_EXCERPT.get(f) or excerpt_of(text)
+        if len(ex) > 112:
+            ex = ex[:111].rstrip() + "…"
+        items.append({
+            "id": f"blog-{slug_of(f, 'blog/' + f)}",
+            "category": "BLOG",
+            "section": "블로그",
+            "title": title_of("blog/" + f, text),
+            "path": f"{LOCAL_DIR}/{f}",
+            "repo": LOCAL_REPO,
+            "url": f"https://github.com/{HANDLE}/{LOCAL_REPO}/blob/{LOCAL_BRANCH}/{LOCAL_DIR}/{enc}",
+            "raw": f"./{LOCAL_DIR}/{enc}",
+            "excerpt": ex,
+            "chars": len(text),
+            "local": True,
+        })
+    return items
+
+
 def section_sort_key(item):
     if item["category"] == "TIL":
         return (0, TIL_SECTION_ORDER.index(item["section"]), item["path"])
@@ -206,6 +245,7 @@ def main():
     til_dir, cs_dir, out_js = sys.argv[1], sys.argv[2], sys.argv[3]
     posts = build("TIL", til_dir, "TIL") + build("CS_STUDY", cs_dir, "CS_STUDY")
     posts.sort(key=section_sort_key)
+    blog_posts = build_local(os.path.dirname(os.path.abspath(out_js)))
 
     project = {
         "id": "project-xmas-claw",
@@ -224,13 +264,16 @@ def main():
         ],
     }
 
-    all_items = [project] + posts
+    all_items = blog_posts + [project] + posts
 
     # id 중복 확인
     ids = [p["id"] for p in all_items]
     assert len(ids) == len(set(ids)), f"duplicate ids: {[x for x in ids if ids.count(x) > 1]}"
 
-    sections = [{"id": "프로젝트", "category": "PROJECT", "label": "프로젝트", "count": 1}]
+    sections = []
+    if blog_posts:
+        sections.append({"id": "블로그", "category": "BLOG", "label": "블로그", "count": len(blog_posts)})
+    sections.append({"id": "프로젝트", "category": "PROJECT", "label": "프로젝트", "count": 1})
     for sec in TIL_SECTION_ORDER:
         n = sum(1 for p in posts if p["category"] == "TIL" and p["section"] == sec)
         if n:
@@ -243,14 +286,15 @@ def main():
         "meta": {
             "handle": HANDLE,
             "github": f"https://github.com/{HANDLE}",
-            "generatedAt": "2026-12-27",
+            "generatedAt": datetime.date.today().isoformat(),
             "repos": {
                 "TIL": {"url": f"https://github.com/{HANDLE}/TIL", "branch": "master", "updatedAt": REPO_UPDATED["TIL"]},
                 "CS_STUDY": {"url": f"https://github.com/{HANDLE}/CS_STUDY", "branch": "master", "updatedAt": REPO_UPDATED["CS_STUDY"]},
             },
             "counts": {
                 "total": len(all_items),
-                "notes": len(posts),
+                "notes": len(posts) + len(blog_posts),
+                "BLOG": len(blog_posts),
                 "TIL": sum(1 for p in posts if p["category"] == "TIL"),
                 "CS_STUDY": sum(1 for p in posts if p["category"] == "CS_STUDY"),
                 "PROJECT": 1,
@@ -262,7 +306,7 @@ def main():
 
     header = (
         "/* posts.js — rntakt0517.log 개발·공부 아카이브 데이터\n"
-        " * github.com/rntakt0517/TIL (master) · github.com/rntakt0517/CS_STUDY (master) 에서 생성\n"
+        " * github.com/rntakt0517/TIL (master) · github.com/rntakt0517/CS_STUDY (master) · posts/ 로컬 글에서 생성\n"
         " * 원본 저장소의 README.md 는 목록에서 제외했어요. 새 글을 추가한 뒤에는 다시 생성해 주세요. */\n"
     )
     with open(out_js, "w", encoding="utf-8") as fp:
@@ -271,7 +315,7 @@ def main():
         json.dump(data, fp, ensure_ascii=False, indent=2)
         fp.write(";\n")
 
-    print("posts:", len(posts), data["meta"]["counts"])
+    print("posts:", len(posts), "local:", len(blog_posts), data["meta"]["counts"])
     for s in sections:
         print(f"  {s['category']:9} {s['label']:12} {s['count']}")
     print("wrote", out_js)
