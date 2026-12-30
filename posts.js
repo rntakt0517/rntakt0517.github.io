@@ -5,7 +5,7 @@ window.BLOG_DATA = {
   "meta": {
     "handle": "rntakt0517",
     "github": "https://github.com/rntakt0517",
-    "generatedAt": "2026-12-29",
+    "generatedAt": "2026-12-30",
     "repos": {
       "TIL": {
         "url": "https://github.com/rntakt0517/TIL",
@@ -19,9 +19,9 @@ window.BLOG_DATA = {
       }
     },
     "counts": {
-      "total": 92,
-      "notes": 91,
-      "BLOG": 1,
+      "total": 93,
+      "notes": 92,
+      "BLOG": 2,
       "TIL": 75,
       "CS_STUDY": 15,
       "PROJECT": 1
@@ -31,7 +31,7 @@ window.BLOG_DATA = {
         "id": "블로그",
         "category": "BLOG",
         "label": "블로그",
-        "count": 1
+        "count": 2
       },
       {
         "id": "프로젝트",
@@ -120,6 +120,19 @@ window.BLOG_DATA = {
     ]
   },
   "posts": [
+    {
+      "id": "blog-2026-12-30-2026-retrospective",
+      "category": "BLOG",
+      "section": "블로그",
+      "title": "2026년을 돌아보며",
+      "path": "posts/2026-12-30-2026-retrospective.md",
+      "repo": "rntakt0517.github.io",
+      "url": "https://github.com/rntakt0517/rntakt0517.github.io/blob/main/posts/2026-12-30-2026-retrospective.md",
+      "raw": "./posts/2026-12-30-2026-retrospective.md",
+      "excerpt": "2026년 GitHub 기록을 돌아보고 잘한 점, 아쉬운 점, 2027년 1일 1커밋 목표를 적었다.",
+      "chars": 829,
+      "local": true
+    },
     {
       "id": "blog-2026-12-29-hello-rntakt0517-log",
       "category": "BLOG",

@@ -40,6 +40,7 @@ LOCAL_REPO = "rntakt0517.github.io"
 LOCAL_BRANCH = "main"
 LOCAL_EXCERPT = {
     "2026-12-29-hello-rntakt0517-log.md": "GitHub Pages에 개발·공부 아카이브 rntakt0517.log를 열었다. TIL 75개, CS_STUDY 15개, xmas-claw를 한곳에 모은 이유와 만든 방식을 짧게 적었다.",
+    "2026-12-30-2026-retrospective.md": "2026년 GitHub 기록을 돌아보고 잘한 점, 아쉬운 점, 2027년 1일 1커밋 목표를 적었다.",
 }
 
 # CS_STUDY 는 하위 폴더가 없어서 주제(혼자 공부하는 컴퓨터 구조+운영체제 목차 기준)로 묶는다.
