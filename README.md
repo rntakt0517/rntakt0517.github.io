@@ -13,7 +13,7 @@ GitHub Pages로 운영하는 **빌드 도구 없는 순수 정적 사이트**입
 | `index.html` | 페이지 구조 (헤더 · 요약 카드 · 검색/필터 · 글 목록 · 미리보기 대화상자) |
 | `style.css` | 다크 모드 기본 + 하늘색(`#7dd3fc`) 포인트, 라이트 모드, 반응형 레이아웃 |
 | `app.js` | 테마 토글 · 필터/검색 · 카드 렌더링 · 마크다운 미리보기 (외부 라이브러리 없음) |
-| `posts.js` | 글 목록 데이터(`window.BLOG_DATA`) — 블로그 2 · TIL 75 · CS_STUDY 15 · 프로젝트 1 |
+| `posts.js` | 글 목록 데이터(`window.BLOG_DATA`) — 블로그 3 · TIL 75 · CS_STUDY 15 · 프로젝트 1 |
 | `posts/` | 블로그 저장소 안에 두는 로컬 글 마크다운 (`YYYY-MM-DD-슬러그.md`) |
 | `tools/gen_posts.py` | TIL · CS_STUDY 저장소와 `posts/`의 로컬 글을 모아 `posts.js`를 다시 만드는 스크립트 |
 | `.nojekyll` | GitHub Pages가 Jekyll 빌드 없이 정적 파일을 그대로 올리도록 함 |
@@ -21,7 +21,7 @@ GitHub Pages로 운영하는 **빌드 도구 없는 순수 정적 사이트**입
 ## 기능
 
 - **헤더**: 타이틀 `rntakt0517.log`, GitHub `@rntakt0517` 링크, 다크/라이트 모드 토글(기본 다크, 선택은 브라우저 `localStorage`에 저장)
-- **요약 카드**: 전체 글(93) · TIL(75) · CS_STUDY(15) · 대표 프로젝트 `xmas-claw` 링크 — 숫자 카드를 누르면 해당 카테고리로 바로 이동
+- **요약 카드**: 전체 글(94) · TIL(75) · CS_STUDY(15) · 대표 프로젝트 `xmas-claw` 링크 — 숫자 카드를 누르면 해당 카테고리로 바로 이동
 - **카테고리 필터**: `전체` · `블로그` · `TIL` · `CS_STUDY` · `프로젝트` 탭, TIL/CS_STUDY를 고르면 세부 분야 칩이 나타남
 - **키워드 실시간 검색**: 제목 · 요약 · 경로 · 분야를 대상으로 여러 단어 AND 검색, 일치 부분 `<mark>` 강조, `/` 키로 검색창 포커스
 - **미리보기 대화상자**: 카드 클릭 → 마크다운 원문을 불러와 렌더링(제목 · 목록 · 표 · 코드 블록 · 이미지). 원격 글은 GitHub raw에서, 블로그 글은 `posts/` 로컬 파일에서 불러옵니다. 불러오지 못하면 원문 링크를 안내
@@ -101,7 +101,7 @@ window.BLOG_DATA = {
     github: "https://github.com/rntakt0517",
     generatedAt: "2026-12-29",
     repos: { TIL: { url, branch, updatedAt }, CS_STUDY: { url, branch, updatedAt } },
-    counts: { total: 93, notes: 92, BLOG: 2, TIL: 75, CS_STUDY: 15, PROJECT: 1 },
+    counts: { total: 94, notes: 93, BLOG: 3, TIL: 75, CS_STUDY: 15, PROJECT: 1 },
     sections: [ { id: "Python", category: "TIL", label: "Python", count: 10 }, ... ]
   },
   posts: [

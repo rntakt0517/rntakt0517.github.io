@@ -5,7 +5,7 @@ window.BLOG_DATA = {
   "meta": {
     "handle": "rntakt0517",
     "github": "https://github.com/rntakt0517",
-    "generatedAt": "2026-12-30",
+    "generatedAt": "2026-12-31",
     "repos": {
       "TIL": {
         "url": "https://github.com/rntakt0517/TIL",
@@ -19,9 +19,9 @@ window.BLOG_DATA = {
       }
     },
     "counts": {
-      "total": 93,
-      "notes": 92,
-      "BLOG": 2,
+      "total": 94,
+      "notes": 93,
+      "BLOG": 3,
       "TIL": 75,
       "CS_STUDY": 15,
       "PROJECT": 1
@@ -31,7 +31,7 @@ window.BLOG_DATA = {
         "id": "블로그",
         "category": "BLOG",
         "label": "블로그",
-        "count": 2
+        "count": 3
       },
       {
         "id": "프로젝트",
@@ -120,6 +120,19 @@ window.BLOG_DATA = {
     ]
   },
   "posts": [
+    {
+      "id": "blog-2026-12-31-2027-new-year-resolutions",
+      "category": "BLOG",
+      "section": "블로그",
+      "title": "2027년 새해 다짐",
+      "path": "posts/2026-12-31-2027-new-year-resolutions.md",
+      "repo": "rntakt0517.github.io",
+      "url": "https://github.com/rntakt0517/rntakt0517.github.io/blob/main/posts/2026-12-31-2027-new-year-resolutions.md",
+      "raw": "./posts/2026-12-31-2027-new-year-resolutions.md",
+      "excerpt": "2026년 마지막 날에 적어 둔 2027년 다짐. 1일 1커밋과 블로그 기록 이어 가기, 작은 프로젝트 직접 배포하기, 영어·일본어 단어 매일 익히기.",
+      "chars": 632,
+      "local": true
+    },
     {
       "id": "blog-2026-12-30-2026-retrospective",
       "category": "BLOG",
