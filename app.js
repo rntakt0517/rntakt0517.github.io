@@ -42,6 +42,19 @@
 
   function fmt(n) { return Number(n || 0).toLocaleString('ko-KR'); }
 
+  /* 예상 읽기 시간(분). posts.js 의 readMin 을 쓰고, 없는 예전 데이터는 글자 수로 어림한다. */
+  function readMinutes(post) {
+    if (post && typeof post.readMin === 'number' && post.readMin > 0) return Math.round(post.readMin);
+    var chars = (post && post.chars) || 0;
+    if (!chars) return null;
+    return Math.max(1, Math.round(chars / 500));
+  }
+
+  function readLabel(post) {
+    var m = readMinutes(post);
+    return m ? '약 ' + m + '분' : '';
+  }
+
   function extLink(href, text, cls) {
     var a = document.createElement('a');
     if (cls) a.className = cls;
@@ -212,7 +225,12 @@
     badge.textContent = badgeText(post);
     top.appendChild(badge);
     var meta = el('span', 'post-meta');
-    meta.textContent = isProject ? 'LIVE' : fmt(post.chars) + '자';
+    var metaBits = [];
+    if (isProject) metaBits.push('LIVE');
+    var mins = readLabel(post);
+    if (mins) metaBits.push(mins);
+    if (!isProject && post.chars) metaBits.push(fmt(post.chars) + '자');
+    meta.textContent = metaBits.join(' · ');
     top.appendChild(meta);
     card.appendChild(top);
 
@@ -313,6 +331,7 @@
   var dBody = $('dialogBody');
   var dSource = $('dialogSource');
   var dSourceLabel = $('dialogSourceLabel');
+  var dMeta = $('dialogMeta');
   var dClose = $('dialogClose');
   var dCopy = $('copyLinkBtn');
 
@@ -337,6 +356,85 @@
     if (dSource) dSource.href = post.url;
     if (dSourceLabel) dSourceLabel.textContent = isProject ? '저장소' : 'GitHub 원문';
     if (dCopy) { dCopy.textContent = '링크 복사'; dCopy.classList.remove('is-copied'); }
+    if (dMeta) {
+      dMeta.textContent = '';
+      var mins = readLabel(post);
+      if (mins) {
+        var read = el('span', 'dialog-read');
+        read.textContent = mins + ' 읽기';
+        dMeta.appendChild(read);
+      }
+      if (!isProject && post.chars) {
+        if (dMeta.firstChild) {
+          var sep = el('span', 'dialog-sep');
+          sep.setAttribute('aria-hidden', 'true');
+          sep.textContent = '·';
+          dMeta.appendChild(sep);
+        }
+        var chars = el('span', 'dialog-chars');
+        chars.textContent = fmt(post.chars) + '자';
+        dMeta.appendChild(chars);
+      }
+    }
+  }
+
+  /* ------------------------------------------------------- prev / next nav */
+  /* 이전 글·다음 글은 같은 묶음(블로그 글끼리, TIL·CS_STUDY 는 같은 분야끼리) 안에서 찾는다.
+   * 목록 카드 순서를 읽는 순서로 보되, 블로그 목록은 최신순이라 뒤집어 오래된 글 → 새 글 순으로 만든다. */
+  function neighborsOf(post) {
+    var group = POSTS.filter(function (p) {
+      return p.category === post.category && p.section === post.section;
+    });
+    if (post.category === 'BLOG') group = group.slice().reverse();
+    var idx = -1;
+    for (var i = 0; i < group.length; i++) {
+      if (group[i].id === post.id) { idx = i; break; }
+    }
+    if (idx === -1) return { prev: null, next: null };
+    return {
+      prev: idx > 0 ? group[idx - 1] : null,
+      next: idx < group.length - 1 ? group[idx + 1] : null
+    };
+  }
+
+  function navLink(target, dir) {
+    if (!target) {
+      var ghost = el('span', 'post-nav-empty');
+      ghost.setAttribute('aria-hidden', 'true');
+      return ghost;
+    }
+    var a = el('a', 'post-nav-link is-' + dir);
+    a.href = postHash(target.id);
+    a.setAttribute('rel', dir === 'prev' ? 'prev' : 'next');
+    var k = el('span', 'post-nav-dir');
+    k.textContent = dir === 'prev' ? '← 이전 글' : '다음 글 →';
+    a.appendChild(k);
+    var t = el('span', 'post-nav-title');
+    t.textContent = target.title;
+    a.appendChild(t);
+    var bits = [badgeText(target)];
+    var mins = readLabel(target);
+    if (mins) bits.push(mins);
+    var m = el('span', 'post-nav-meta');
+    m.textContent = bits.join(' · ');
+    a.appendChild(m);
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return; /* 새 탭 열기는 기본 동작에 맡긴다 */
+      e.preventDefault();
+      openPost(target.id, true);
+    });
+    return a;
+  }
+
+  function appendPostNav(post) {
+    if (!dBody || post.category === 'PROJECT') return;
+    var nb = neighborsOf(post);
+    if (!nb.prev && !nb.next) return;
+    var nav = el('nav', 'post-nav');
+    nav.setAttribute('aria-label', '이전 글·다음 글');
+    nav.appendChild(navLink(nb.prev, 'prev'));
+    nav.appendChild(navLink(nb.next, 'next'));
+    dBody.appendChild(nav);
   }
 
   function openPost(id, updateHash) {
@@ -455,6 +553,7 @@
     if (mdCache[post.id]) {
       dBody.appendChild(mdCache[post.id].cloneNode(true));
       addMdFooter(post);
+      appendPostNav(post);
       return;
     }
 
@@ -480,6 +579,7 @@
       dBody.textContent = '';
       dBody.appendChild(node.cloneNode(true));
       addMdFooter(post);
+      appendPostNav(post);
     }).catch(function (err) {
       if (err && err.name === 'AbortError') return;
       if (currentId !== post.id || !dialog || !dialog.open) return;
@@ -493,6 +593,7 @@
       box.appendChild(msg);
       box.appendChild(extLink(post.url, 'GitHub에서 원문 보기 ↗', 'btn btn-primary'));
       dBody.appendChild(box);
+      appendPostNav(post);
     });
   }
 

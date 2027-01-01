@@ -5,7 +5,7 @@ window.BLOG_DATA = {
   "meta": {
     "handle": "rntakt0517",
     "github": "https://github.com/rntakt0517",
-    "generatedAt": "2026-12-31",
+    "generatedAt": "2027-01-01",
     "repos": {
       "TIL": {
         "url": "https://github.com/rntakt0517/TIL",
@@ -131,6 +131,7 @@ window.BLOG_DATA = {
       "raw": "./posts/2026-12-31-2027-new-year-resolutions.md",
       "excerpt": "2026년 마지막 날에 적어 둔 2027년 다짐. 1일 1커밋과 블로그 기록 이어 가기, 작은 프로젝트 직접 배포하기, 영어·일본어 단어 매일 익히기.",
       "chars": 632,
+      "readMin": 1,
       "local": true
     },
     {
@@ -144,6 +145,7 @@ window.BLOG_DATA = {
       "raw": "./posts/2026-12-30-2026-retrospective.md",
       "excerpt": "2026년 GitHub 기록을 돌아보고 잘한 점, 아쉬운 점, 2027년 1일 1커밋 목표를 적었다.",
       "chars": 829,
+      "readMin": 1,
       "local": true
     },
     {
@@ -157,6 +159,7 @@ window.BLOG_DATA = {
       "raw": "./posts/2026-12-29-hello-rntakt0517-log.md",
       "excerpt": "GitHub Pages에 개발·공부 아카이브 rntakt0517.log를 열었다. TIL 75개, CS_STUDY 15개, xmas-claw를 한곳에 모은 이유와 만든 방식을 짧게 적었다.",
       "chars": 976,
+      "readMin": 2,
       "local": true
     },
     {
@@ -169,6 +172,7 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/xmas-claw",
       "demo": "https://rntakt0517.github.io/xmas-claw/",
       "excerpt": "집게를 내려 비밀 선물 2개를 뽑는 반응형 웹 인형뽑기 게임. 외부 라이브러리 없이 단일 HTML 문서로 동작해요.",
+      "readMin": 1,
       "detail": [
         "집게를 좌우로 움직여 멈추면 진자처럼 흔들리는 집게를 타이밍에 맞춰 내려 보물을 건져 올리는 크리스마스 인형뽑기 게임이에요.",
         "유리 상자 안에 똑같이 생긴 비밀 선물 상자 2개와 미끼 6개가 섞여 있고, 판이 시작될 때마다 선물 2개의 정체가 50/50으로 섞여요. 두 선물을 모두 건져 내면 엔딩이 열려요.",
@@ -185,7 +189,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Python/OOP.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/OOP.md",
       "excerpt": "클래스, 객체, 인스턴스 · 클래스 변수, 생성자 메서드, 인스턴드 변수, 인스턴스 메서드 · 인스턴스, 클래스, 스태틱(정적) 메서드",
-      "chars": 4464
+      "chars": 4464,
+      "readMin": 6
     },
     {
       "id": "til-python-318f2aed",
@@ -197,7 +202,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Python/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B5%AC%EC%A1%B0.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B5%AC%EC%A1%B0.md",
       "excerpt": "시퀀스 데이터 구조 · 복사 · 비시퀀스 데이터 구조",
-      "chars": 4339
+      "chars": 4339,
+      "readMin": 6
     },
     {
       "id": "til-python-d470f4f8",
@@ -209,7 +215,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Python/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%83%80%EC%9E%85.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%83%80%EC%9E%85.md",
       "excerpt": "int, float · str, list, tuple, range · dict, set",
-      "chars": 2745
+      "chars": 2745,
+      "readMin": 3
     },
     {
       "id": "til-python-11301120",
@@ -221,7 +228,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Python/%EB%AA%A8%EB%93%88.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EB%AA%A8%EB%93%88.md",
       "excerpt": "패키지, pip, requests · 한 파일로 묶인 변수와 함수의 모음 · 특정한 기능을 하는 코드가 작성되어 있는 .py 파일",
-      "chars": 1181
+      "chars": 1181,
+      "readMin": 2
     },
     {
       "id": "til-python-3028ff77",
@@ -233,7 +241,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Python/%EB%B2%94%EC%9C%84.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EB%B2%94%EC%9C%84.md",
       "excerpt": "범위와 변수 관계 · scope · global scope : 코드 어디에서든 참조할 수 있는 공간",
-      "chars": 1515
+      "chars": 1515,
+      "readMin": 2
     },
     {
       "id": "til-python-2327f2a7",
@@ -245,7 +254,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Python/%EC%97%B0%EC%82%B0%EC%9E%90.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EC%97%B0%EC%82%B0%EC%9E%90.md",
       "excerpt": "연산과 할당이 함께 이뤄짐 · is 같음, is not 같지 않음 : 주소까지 보는 강한 같음 · and, or, not",
-      "chars": 598
+      "chars": 598,
+      "readMin": 1
     },
     {
       "id": "til-python-ba5d3f85",
@@ -257,7 +267,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Python/%EC%98%88%EC%99%B8%20%EC%B2%98%EB%A6%AC.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EC%98%88%EC%99%B8%20%EC%B2%98%EB%A6%AC.md",
       "excerpt": "EAFP, LBYL · Debugging · 소프트웨어에서 발생하는 버그를 찾아내고 수정하는 과정",
-      "chars": 2262
+      "chars": 2262,
+      "readMin": 3
     },
     {
       "id": "til-python-53900372",
@@ -269,7 +280,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Python/%EC%A0%9C%EC%96%B4%EB%AC%B8.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EC%A0%9C%EC%96%B4%EB%AC%B8.md",
       "excerpt": "if, elif, else · for, while · break, continue, pass",
-      "chars": 1649
+      "chars": 1649,
+      "readMin": 2
     },
     {
       "id": "til-python-7d18658a",
@@ -281,7 +293,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Python/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EA%B8%B0%EB%B3%B8.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EA%B8%B0%EB%B3%B8.md",
       "excerpt": "파이썬 인터프리터 사용법 · 쉽고 간결한 직관적인 문법 · 파이썬 커뮤니티의 지원 (강력한 표준 라이브러리)",
-      "chars": 1173
+      "chars": 1173,
+      "readMin": 1
     },
     {
       "id": "til-python-e7d4641a",
@@ -293,7 +306,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Python/%ED%95%A8%EC%88%98.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%ED%95%A8%EC%88%98.md",
       "excerpt": "사용 이유, 함수 구조 · 위치, 기본, 키워드, 가변, 가변 키워드 인자 · map, zip",
-      "chars": 3036
+      "chars": 3036,
+      "readMin": 5
     },
     {
       "id": "til-js-ajax-with-django",
@@ -305,7 +319,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/JavaScript/Ajax%20with%20Django.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/Ajax%20with%20Django.md",
       "excerpt": "Ajax, Asynchronous JavaScript and XML · 비동기적인 웹 애플리케이션 개발에 사용하는 기술 · Ajax를 활용한 클라이언트 서버 간 동작",
-      "chars": 12924
+      "chars": 12924,
+      "readMin": 18
     },
     {
       "id": "til-js-asynchronous-javascript",
@@ -317,7 +332,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/JavaScript/Asynchronous%20JavaScript.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/Asynchronous%20JavaScript.md",
       "excerpt": "프로그램의 실행 흐름이 순차적으로 진행 · 하나의 작업이 완료된 후에 다음 작업이 실행되는 방식 · 예시 상황",
-      "chars": 11521
+      "chars": 11521,
+      "readMin": 19
     },
     {
       "id": "til-js-basic-syntax",
@@ -329,7 +345,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/JavaScript/Basic%20Syntax.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/Basic%20Syntax.md",
       "excerpt": "원시 자료형 (Primitive type) · 변수에 값이 직접 저장되는 자료형 (불변, 값이 복사) · Number, String, Boolean, null, undefined 등",
-      "chars": 7489
+      "chars": 7489,
+      "readMin": 9
     },
     {
       "id": "til-js-controlling-event",
@@ -341,7 +358,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/JavaScript/Controlling%20Event.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/Controlling%20Event.md",
       "excerpt": "무언가 일어났다는 신호, 사건 · 웹에서의 모든 동작은 이벤트 발생과 함께 함 · ex) 화면을 스크롤하는 것, 버튼을 클릭했을 때 팝업 창이 출력되는 것, 사용자의 키보드 입력 값에 따라 새로운 요…",
-      "chars": 12116
+      "chars": 12116,
+      "readMin": 14
     },
     {
       "id": "til-js-dom",
@@ -353,7 +371,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/JavaScript/DOM.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/DOM.md",
       "excerpt": "Ecma International이 정의하고 있는 표준화된 스크립트 프로그래밍 언어 명세 · 스크립트 언어가 준수해야 하는 규칙, 세부사항 등을 제공",
-      "chars": 3085
+      "chars": 3085,
+      "readMin": 4
     },
     {
       "id": "til-js-fb7a2140",
@@ -365,7 +384,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/JavaScript/%EA%B0%9D%EC%B2%B4.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/%EA%B0%9D%EC%B2%B4.md",
       "excerpt": "object · 키로 구분된 데이터 집합을 저장하는 자료형 (data collection) · 중괄호 {}를 이용해 작성",
-      "chars": 5375
+      "chars": 5375,
+      "readMin": 10
     },
     {
       "id": "til-js-d73b355b",
@@ -377,7 +397,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/JavaScript/%EB%B0%B0%EC%97%B4.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/%EB%B0%B0%EC%97%B4.md",
       "excerpt": "순서가 있는 데이터 집합을 저장하는 자료구조 · 키로 구분된 데이터 집합을 저장하는 자료형 (data collection) · 이제는 순서가 있는 collection 이 필요",
-      "chars": 5914
+      "chars": 5914,
+      "readMin": 10
     },
     {
       "id": "til-js-6eae7e59",
@@ -389,7 +410,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/JavaScript/%ED%95%A8%EC%88%98.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/%ED%95%A8%EC%88%98.md",
       "excerpt": "참조 자료형에 속하며, 모든 함수는 Function object · 함수 구조 · function 키워드, 함수의 이름, 함수의 매개변수, 함수의 body를 구성하는 statements",
-      "chars": 3808
+      "chars": 3808,
+      "readMin": 5
     },
     {
       "id": "til-vue-01-introduction-of-vue",
@@ -401,7 +423,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Vue/01-introduction-of-vue.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/01-introduction-of-vue.md",
       "excerpt": "Fronted Development · 웹사이트와 웹 애플리케이션의 사용자 인터페이스(UI)와 사용자 경험(UX)을 만들고 디자인하는 것",
-      "chars": 10779
+      "chars": 10779,
+      "readMin": 11
     },
     {
       "id": "til-vue-basic-syntax",
@@ -413,7 +436,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Vue/Basic%20Syntax.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/Basic%20Syntax.md",
       "excerpt": "v-bind with v-on · DOM을 기본 구성 요소 인스턴스의 데이터에 선언적으로 바인딩할 수 있는 HTML 기반 템플릿 구문을 사용",
-      "chars": 25350
+      "chars": 25350,
+      "readMin": 31
     },
     {
       "id": "til-vue-props",
@@ -425,7 +449,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Vue/Props.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/Props.md",
       "excerpt": "부모 컴포넌트로부터 자식 컴포넌트로 데이터를 전달하는데 사용되는 속성 · 개요 · 동일한 사진 데이터가 한 화면에 다양한 위치에서 여러 번 출력될 때, 해당 페이지를 구성하는 컴포넌트가 여러개라면 사…",
-      "chars": 13132
+      "chars": 13132,
+      "readMin": 21
     },
     {
       "id": "til-vue-single-file-components",
@@ -437,7 +462,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Vue/Single-File%20Components.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/Single-File%20Components.md",
       "excerpt": "SFC, 컴포넌트의 템플릿, 로짓 및 스타일을 하나의 파일로 묶어낸 특수한 파일 형식 · (*.vue 파일) · 예시",
-      "chars": 9225
+      "chars": 9225,
+      "readMin": 13
     },
     {
       "id": "til-vue-state-management",
@@ -449,7 +475,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Vue/State%20Management.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/State%20Management.md",
       "excerpt": "Vue 컴포넌트는 이미 반응형 상태를 관리하고 있음 (상태 === 데이터) · 컴포넌트 구조의 단순화 · '단방향 데이터 흐름'의 간단한 표현 ( 상태 -> 뷰 -> 기능 -> 상태 반복)",
-      "chars": 16249
+      "chars": 16249,
+      "readMin": 15
     },
     {
       "id": "til-vue-vue-router",
@@ -461,7 +488,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Vue/Vue%20Router.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/Vue%20Router.md",
       "excerpt": "네트워크에서 경로를 선택하는 프로세스 · 웹 애플리케이션에서 다른 페이지 간의 전환과 경로를 관리하는 기술 · SSR에서의 Routing",
-      "chars": 16389
+      "chars": 16389,
+      "readMin": 22
     },
     {
       "id": "til-vue-vue-with-drf",
@@ -473,7 +501,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Vue/Vue%20with%20DRF.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/Vue%20with%20DRF.md",
       "excerpt": "메인 페이지 구현 · Article CR 구현 · DRF 프로젝트",
-      "chars": 13104
+      "chars": 13104,
+      "readMin": 25
     },
     {
       "id": "til-django-authentication-system",
@@ -485,7 +514,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Django/Authentication%20System.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Authentication%20System.md",
       "excerpt": "HTTP · HTML 문서와 같은 리소스들을 가져올 수 있도록 해주는 규약 · 웹(WWW)에서 이루어지는 모든 데이터 교환의 기초",
-      "chars": 14666
+      "chars": 14666,
+      "readMin": 23
     },
     {
       "id": "til-django-drf-1",
@@ -497,7 +527,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Django/DRF_1.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/DRF_1.md",
       "excerpt": "두 소프트웨어가 서로 통신할 수 있게 하는 메커니즘 · 역할 : 복잡한 코드를 추상화하여 대신 사용할 수 있는 몇 가지 더 쉬운 구문을 제공",
-      "chars": 8982
+      "chars": 8982,
+      "readMin": 15
     },
     {
       "id": "til-django-django-intro",
@@ -509,7 +540,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Django/Django%20Intro.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Django%20Intro.md",
       "excerpt": "Web application (web service) 개발 · 인터넷을 통해 사용자에게 제공되는 소프트웨어 프로그램을 구축하는 과정",
-      "chars": 4532
+      "chars": 4532,
+      "readMin": 6
     },
     {
       "id": "til-django-form",
@@ -521,7 +553,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Django/Form.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Form.md",
       "excerpt": "사용자로부터 데이터를 수집하고 처리하기 위한 강력하고 유연한 도구 · HTML form의 생성, 데이터 유효성 검사 및 처리를 쉽게 할 수 있도록 도움",
-      "chars": 4243
+      "chars": 4243,
+      "readMin": 5
     },
     {
       "id": "til-django-model",
@@ -533,7 +566,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Django/Model.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Model.md",
       "excerpt": "Django Model · DB의 테이블을 정의하고 데이터를 조작할 수 있는 기능들을 제공 · 테이블 구조를 설계하는 '청사진'",
-      "chars": 3539
+      "chars": 3539,
+      "readMin": 4
     },
     {
       "id": "til-django-orm-with-view",
@@ -545,7 +579,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Django/ORM%20with%20view.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/ORM%20with%20view.md",
       "excerpt": "Create 로직을 구현하기 위해 필요한 view 함수의 개수는? 2개 · 사용자 입력 데이터를 받을 페이지를 렌더링 : new · 사용자가 입력한 요청 데이터를 받아 DB에 저장 : create",
-      "chars": 4348
+      "chars": 4348,
+      "readMin": 4
     },
     {
       "id": "til-django-orm",
@@ -557,7 +592,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Django/ORM.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/ORM.md",
       "excerpt": "Object-Relational-Mapping · 객체 지향 프로그래밍 언어를 사용하여 호환되지 않는 유형의 시스템 간에 데이터를 변환하는 기술",
-      "chars": 3059
+      "chars": 3059,
+      "readMin": 3
     },
     {
       "id": "til-django-rest-api",
@@ -569,7 +605,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Django/REST_API.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/REST_API.md",
       "excerpt": "API (Application Programming Interface) · 두 소프트웨어가 서로 통신할 수 있게 하는 메커니즘 · 클라이언트-서버처럼 서로 다른 프로그램에서 요청과 응답을 받을 수 있…",
-      "chars": 23419
+      "chars": 23419,
+      "readMin": 32
     },
     {
       "id": "til-django-static-files",
@@ -581,7 +618,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Django/Static%20files.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Static%20files.md",
       "excerpt": "정적 파일 · 서버 측에서 변경되지 않고 고정적으로 제공되는 파일(이미지, JS, CSS 파일 등) · 기본 경로 : app폴더/static/",
-      "chars": 2770
+      "chars": 2770,
+      "readMin": 4
     },
     {
       "id": "til-django-template-urls",
@@ -593,7 +631,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Django/Template%26URLs.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Template%26URLs.md",
       "excerpt": "Django Template system · 데이터 표현을 제어하면서, 표현과 관련된 부분을 담당 · Django Template Language (DTL)",
-      "chars": 4299
+      "chars": 4299,
+      "readMin": 5
     },
     {
       "id": "til-db-m-to-n",
@@ -605,7 +644,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Database/M_To_N.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Database/M_To_N.md",
       "excerpt": "한 테이블의 0개 이상의 레코드가 다른 테이블의 0개 이상의 레코드와 관련된 경우 · 양 쪽 모두에서 N:1 관계를 가짐 · M:N 관계 주요 사항",
-      "chars": 10289
+      "chars": 10289,
+      "readMin": 12
     },
     {
       "id": "til-db-m-to-1",
@@ -617,7 +657,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Database/M_to_1.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Database/M_to_1.md",
       "excerpt": "한 테이블의 0개 이상의 레코드가 다른 테이블의 레코드 한 개와 관련된 관계 · 0개 이상(N)의 댓글은 1개의 게시글에 작성될 수 있다.",
-      "chars": 3909
+      "chars": 3909,
+      "readMin": 3
     },
     {
       "id": "til-db-m-to-n-2",
@@ -629,7 +670,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Database/M_to_N_2.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Database/M_to_N_2.md",
       "excerpt": "각 회원의 개인 프로필 페이지에 팔로우 기능을 구현하기 위해 프로필 페이지를 먼저 구현하기 · url 작성 · view 함수 작성",
-      "chars": 4461
+      "chars": 4461,
+      "readMin": 9
     },
     {
       "id": "til-db-sql",
@@ -641,7 +683,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Database/SQL.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Database/SQL.md",
       "excerpt": "체계적인 데이터 모음 · 저장이나 처리에 효율적인 형태로 변환된 정보 · 데이터를 (구조적) 저장하고 조작 (CRUD)",
-      "chars": 7965
+      "chars": 7965,
+      "readMin": 11
     },
     {
       "id": "til-git-git-branch",
@@ -653,7 +696,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Git/Git_Branch.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Git/Git_Branch.md",
       "excerpt": "나뭇가지처럼 여러 갈래로 작업 공간을 나누어 독립적으로 작업할 수 있도록 도와주는 Git의 도구 · Branch 장점 · 독립된 개발 환경을 형성하기 때문에 원본(master)에 대해 안전",
-      "chars": 10143
+      "chars": 10143,
+      "readMin": 13
     },
     {
       "id": "til-git-87b23796",
@@ -665,7 +709,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Git/commit%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Git/commit%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0.md",
       "excerpt": "message 수정하기 · commit 전체 수정 · 명령문",
-      "chars": 359
+      "chars": 359,
+      "readMin": 1
     },
     {
       "id": "til-git-6c586056",
@@ -677,7 +722,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Git/git%EA%B8%B0%EB%B3%B8%EC%82%AC%EC%9A%A9%EB%B2%95.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Git/git%EA%B8%B0%EB%B3%B8%EC%82%AC%EC%9A%A9%EB%B2%95.md",
       "excerpt": "상위 폴더는 ..으로 · 파일 생성 · .txt = 문서 파일",
-      "chars": 318
+      "chars": 318,
+      "readMin": 1
     },
     {
       "id": "til-git-0c84e450",
@@ -689,7 +735,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Git/git%EB%90%98%EB%8F%8C%EB%A6%AC%EA%B8%B0.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Git/git%EB%90%98%EB%8F%8C%EB%A6%AC%EA%B8%B0.md",
       "excerpt": "commit id는 4자리 이상부터 인식 가능 · 없었던 일로만 처리되고 commit이 사라지는 건 아님 · 여러 커밋 한번에 실행 취소",
-      "chars": 1294
+      "chars": 1294,
+      "readMin": 2
     },
     {
       "id": "til-git-ec7a85e0",
@@ -701,7 +748,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Git/git%EC%83%9D%EC%84%B1%EC%A0%80%EC%9E%A5.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Git/git%EC%83%9D%EC%84%B1%EC%A0%80%EC%9E%A5.md",
       "excerpt": "git init부터 add·commit, 원격 저장소 연결과 push, clone, pull까지 기본 명령어 정리",
-      "chars": 433
+      "chars": 433,
+      "readMin": 1
     },
     {
       "id": "til-web-bootstrap",
@@ -713,7 +761,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Web/Bootstrap.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Web/Bootstrap.md",
       "excerpt": "CSS 프론트엔드 프레임워크 (Toolkit) · 미리 만들어진 다양한 디자인 요소들을 제공하여 웹 사이트 빠르고 쉽게 개발 가능 · 사용해보기",
-      "chars": 2857
+      "chars": 2857,
+      "readMin": 3
     },
     {
       "id": "til-web-css-box-model",
@@ -725,7 +774,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Web/CSS%20Box%20Model.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Web/CSS%20Box%20Model.md",
       "excerpt": "타입, 표시 타입, 구성 요소 · position, flexbox · 웹 페이지의 모든 HTML 요소를 감사는 사각형 상자 모델",
-      "chars": 6573
+      "chars": 6573,
+      "readMin": 7
     },
     {
       "id": "til-web-responsive-web",
@@ -737,7 +787,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Web/Responsive%20Web.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Web/Responsive%20Web.md",
       "excerpt": "웹 페이지의 레이아웃을 조정하는 데 사용되는 12개의 컬럼으로 구성된 시스템 · 왜 12개일까? · 약수가 많음 (1, 2, 3, 4, 6, 12)",
-      "chars": 2944
+      "chars": 2944,
+      "readMin": 3
     },
     {
       "id": "til-web-web",
@@ -749,7 +800,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Web/Web.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Web/Web.md",
       "excerpt": "World Wide Web : 인터넷으로 연결된 컴퓨터들이 정보를 공유하는 거대한 정보 공간 · Web : Web site, Web appliation 등을 통해 사용자들이 정보를 검색하고 상호 작용…",
-      "chars": 3519
+      "chars": 3519,
+      "readMin": 4
     },
     {
       "id": "til-algo1-f8872d91",
@@ -761,7 +813,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/2%EC%B0%A8%EC%9B%90%20%EB%B0%B0%EC%97%B4.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/2%EC%B0%A8%EC%9B%90%20%EB%B0%B0%EC%97%B4.md",
       "excerpt": "행 우선 순회 · 열 우선 순회 · 지그재그 순회",
-      "chars": 2576
+      "chars": 2576,
+      "readMin": 4
     },
     {
       "id": "til-algo1-bfs",
@@ -773,7 +826,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/BFS.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/BFS.md",
       "excerpt": "BFS는 그래프나 트리를 탐색하는 알고리즘 · 시작 노드에서 가까운 노드부터 차례대로 탐색 · 같은 레벨의 모든 노드를 탐색한 후 다음 레벨로 넘어감",
-      "chars": 2349
+      "chars": 2349,
+      "readMin": 4
     },
     {
       "id": "til-algo1-dp",
@@ -785,7 +839,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/DP.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/DP.md",
       "excerpt": "Dynamic Programming : 최적화 문제를 해결하는 알고리즘 · 먼저 입력 크기가 작은 부분 문제들을 모두 해결 · 그 해들을 이용하여 보다 큰 크기의 부분 문제들을 해결",
-      "chars": 2615
+      "chars": 2615,
+      "readMin": 4
     },
     {
       "id": "til-algo1-3811e1f7",
@@ -797,7 +852,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EA%B2%80%EC%83%89.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EA%B2%80%EC%83%89.md",
       "excerpt": "Sequential Search : 일렬로 되어 있는 자료를 순서대로 검색하는 방법 · 정렬되어 있지 않은 경우 · 첫 번째 원소부터 순서대로 검색 대상과 키 값이 같은 원소가 있는지 비교",
-      "chars": 2337
+      "chars": 2337,
+      "readMin": 3
     },
     {
       "id": "til-algo1-6b550ee0",
@@ -809,7 +865,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EA%B3%84%EC%82%B0%EA%B8%B0.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EA%B3%84%EC%82%B0%EA%B8%B0.md",
       "excerpt": "중위표기법 (infix notation) · 연산자를 피연산자의 가운데 표기하는 방법 A+B · 후위표기법 (postfix notation)",
-      "chars": 414
+      "chars": 414,
+      "readMin": 1
     },
     {
       "id": "til-algo1-3fa34ab7",
@@ -821,7 +878,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EB%AC%B8%EC%9E%90%EC%97%B4.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EB%AC%B8%EC%9E%90%EC%97%B4.md",
       "excerpt": "코드체계 : 영어가 대소문자 합쳐서 52자 이므로 6(64가지)비트면 모두 표현 가능 · 출력 가능 아스키 문자 (32~126) · 확장 아스키 : 표준 문자 이외의 악센트, 도형, 특수 문자, 특수…",
-      "chars": 318
+      "chars": 318,
+      "readMin": 1
     },
     {
       "id": "til-algo1-991ed038",
@@ -833,7 +891,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EB%B0%B0%EC%97%B4%EA%B3%BC%20%EC%A0%95%EB%A0%AC.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EB%B0%B0%EC%97%B4%EA%B3%BC%20%EC%A0%95%EB%A0%AC.md",
       "excerpt": "일정한 자료형의 변수들을 하나의 이름으로 열거하여 사용하는 자료구조 · 필요성 · 프로그램 내에서 여러 개의 변수가 필요할 때",
-      "chars": 3510
+      "chars": 3510,
+      "readMin": 5
     },
     {
       "id": "til-algo1-eb01d0eb",
@@ -845,7 +904,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EB%B0%B1%ED%8A%B8%EB%9E%98%ED%82%B9.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EB%B0%B1%ED%8A%B8%EB%9E%98%ED%82%B9.md",
       "excerpt": "해를 찾는 도중에 '막히면' 되돌아가서 다시 해를 찾아가는 기법 · 최적화 (optimization) 문제와 결정 (decision) 문제를 해결할 수 있음",
-      "chars": 3549
+      "chars": 3549,
+      "readMin": 7
     },
     {
       "id": "til-algo1-66da1dd8",
@@ -857,7 +917,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EC%8A%A4%ED%83%9D.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EC%8A%A4%ED%83%9D.md",
       "excerpt": "물건을 쌓아 올리듯 자료를 쌓아 올린 형태의 자료구조 · 스택에 저장된 자료는 선형 구조를 갖는다 · 선형구조 : 자료 간의 관계가 1대1의 관계",
-      "chars": 2252
+      "chars": 2252,
+      "readMin": 3
     },
     {
       "id": "til-algo1-134d7cae",
@@ -869,7 +930,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.md",
       "excerpt": "Algorithm Problem Solving · 기본 학습 · 입출력을 제외한 내장함수 사용하지 않기",
-      "chars": 568
+      "chars": 568,
+      "readMin": 1
     },
     {
       "id": "til-algo1-f6f06ade",
@@ -881,7 +943,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%ED%81%90.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%ED%81%90.md",
       "excerpt": "스택과 마찬가지로 삽입과 삭제의 위치가 제한적인 자료구조 · 선입선출구조 (FIFO : First In First Out) · 큐에 삽입한 순서대로 원소가 저장되어, 가장 먼저 삽입된 원소는 가장 먼…",
-      "chars": 3147
+      "chars": 3147,
+      "readMin": 4
     },
     {
       "id": "til-algo1-5651c676",
@@ -893,7 +956,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%ED%8C%A8%ED%84%B4%20%EB%A7%A4%EC%B9%AD.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%ED%8C%A8%ED%84%B4%20%EB%A7%A4%EC%B9%AD.md",
       "excerpt": "Brute Force : 본문 문자열을 처음부터 끝까지 차례대로 순회하면서 패턴 내의 문자들을 일일이 비교하는 방식으로 동작 · 최악의 경우 시간 복잡도는 O(MN)이 됨",
-      "chars": 2145
+      "chars": 2145,
+      "readMin": 3
     },
     {
       "id": "til-algo2-tree",
@@ -905,7 +969,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/Tree.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/Tree.md",
       "excerpt": "개념 · 비선형 구조 : 순서 X. idx 사용이 제한됨 · 선형 : 스택, 큐, 덱, 연결리스트",
-      "chars": 5625
+      "chars": 5625,
+      "readMin": 10
     },
     {
       "id": "til-algo2-start-1",
@@ -917,7 +982,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/start_1.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/start_1.md",
       "excerpt": "sw 문제 해결 역량 · 프로그래머가 사용하는 언어나 라이브러리, 자료구조, 알고리즘에 대한 지식을 적재적소에 퍼즐을 배치하듯 이들을 연결하여 큰 그림을 만드는 능력",
-      "chars": 1785
+      "chars": 1785,
+      "readMin": 2
     },
     {
       "id": "til-algo2-start-2",
@@ -929,7 +995,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/start_2.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/start_2.md",
       "excerpt": "정의 · 1 bit : 0과 1을 표현하는 정보의 단위 · 1 Byte : 8 bit를 묶어 1 Byte라고 함",
-      "chars": 1910
+      "chars": 1910,
+      "readMin": 2
     },
     {
       "id": "til-algo2-0d872947",
@@ -941,7 +1008,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EA%B7%B8%EB%9E%98%ED%94%84%EC%9D%98%20%EA%B8%B0%EB%B3%B8%EA%B3%BC%20%ED%83%90%EC%83%89.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EA%B7%B8%EB%9E%98%ED%94%84%EC%9D%98%20%EA%B8%B0%EB%B3%B8%EA%B3%BC%20%ED%83%90%EC%83%89.md",
       "excerpt": "아이템(사물 또는 추상적 개념)들과 이들 사이의 연결 관계를 표현 · 점정 들의 집합과 이들을 연결하는 간선들의 집합으로 구성된 자료구조",
-      "chars": 1602
+      "chars": 1602,
+      "readMin": 2
     },
     {
       "id": "til-algo2-a745eef1",
@@ -953,7 +1021,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EA%B8%B0%EC%B4%88%EB%85%BC%EB%A6%AC%EC%99%80%20%EC%88%98%ED%95%99.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EA%B8%B0%EC%B4%88%EB%85%BC%EB%A6%AC%EC%99%80%20%EC%88%98%ED%95%99.md",
       "excerpt": "n^2이 3의 배수이면 n은 3의 배수임을 증명하라 · 대우 : n이 3의 배수가 아니면 n^2도 3의 배수가 아니다 · 자연수 k에 대해 n = 3k+1일 때 n^2 == 9k^2 + 6k + 1…",
-      "chars": 729
+      "chars": 729,
+      "readMin": 1
     },
     {
       "id": "til-algo2-c27d0ee8",
@@ -965,7 +1034,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EB%B0%B1%ED%8A%B8%EB%9E%98%ED%82%B9%20%EC%9D%91%EC%9A%A9%EA%B3%BC%20%ED%8A%B8%EB%A6%AC.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EB%B0%B1%ED%8A%B8%EB%9E%98%ED%82%B9%20%EC%9D%91%EC%9A%A9%EA%B3%BC%20%ED%8A%B8%EB%A6%AC.md",
       "excerpt": "여러 가지 선택지들이 존재하는 상황에서 한 가지 선택 반복하며 목표 상태 도달 · 꽝 노드까지 도달하면 최근의 선택으로 되돌아와서 다시 시작",
-      "chars": 1707
+      "chars": 1707,
+      "readMin": 2
     },
     {
       "id": "til-algo2-286d183f",
@@ -977,7 +1047,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EB%B6%84%ED%95%A0%20%EC%A0%95%EB%B3%B5.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EB%B6%84%ED%95%A0%20%EC%A0%95%EB%B3%B5.md",
       "excerpt": "문제를 분할해서 해결하는 기법 · 대표적으로 퀵 정렬, 병합 정렬, 이진 검색 · 가짜 동전 찾기 동전",
-      "chars": 1722
+      "chars": 1722,
+      "readMin": 2
     },
     {
       "id": "til-algo2-3e93910d",
@@ -989,7 +1060,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EC%99%84%EC%A0%84%20%EA%B2%80%EC%83%89.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EC%99%84%EC%A0%84%20%EA%B2%80%EC%83%89.md",
       "excerpt": "반복 (Iteration) · 루프 (for, while 구조) · 반복문은 코드를 n번 반복시킬 수 있음",
-      "chars": 752
+      "chars": 752,
+      "readMin": 1
     },
     {
       "id": "til-algo2-da22d39c",
@@ -1001,7 +1073,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EC%9D%B4%EC%A7%84%20%ED%83%90%EC%83%89%20%ED%8A%B8%EB%A6%AC.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EC%9D%B4%EC%A7%84%20%ED%83%90%EC%83%89%20%ED%8A%B8%EB%A6%AC.md",
       "excerpt": "Binary Search Tree · Data들을 빠르게 검색할 수 있도록 체계적으로 저장을 해 두고, 평균 O(logN) 의 빠른 속도로 값을 검색할 수 있는 자료구조",
-      "chars": 5499
+      "chars": 5499,
+      "readMin": 11
     },
     {
       "id": "til-algo2-7a0835a5",
@@ -1013,7 +1086,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EC%B5%9C%EC%86%8C%20%EB%B9%84%EC%9A%A9%20%EB%AC%B8%EC%A0%9C.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EC%B5%9C%EC%86%8C%20%EB%B9%84%EC%9A%A9%20%EB%AC%B8%EC%A0%9C.md",
       "excerpt": "신장 트리 · n개 정점으로 이루어진 무방향 그래프에서 n개의 정점과 n-1개의 간선을 이루어진 트리 · 최소 신장 트리 MST (Minimum Spanning Tree)",
-      "chars": 1414
+      "chars": 1414,
+      "readMin": 2
     },
     {
       "id": "til-algo2-1bee13f2",
@@ -1025,7 +1099,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%ED%83%90%EC%9A%95%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%ED%83%90%EC%9A%95%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.md",
       "excerpt": "집합에 포함된 원소들을 선택하는 것 (아무것도 선택하지 않은 경우도 집합에 포함 : 공집합) · 구현 방법 · 완전 탐색",
-      "chars": 1178
+      "chars": 1178,
+      "readMin": 1
     },
     {
       "id": "til-pjt-pjt-01",
@@ -1037,7 +1112,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EA%B4%80%ED%86%B5%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/pjt-01.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EA%B4%80%ED%86%B5%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/pjt-01.md",
       "excerpt": "목표 : 파이썬으로, 인터넷에 있는 날씨 정보를 가져와, 내가 원하는 정보만 출력 · API 이해하기 · 날씨 데이터 수집하기",
-      "chars": 771
+      "chars": 771,
+      "readMin": 1
     },
     {
       "id": "til-pjt-pjt-02",
@@ -1049,7 +1125,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EA%B4%80%ED%86%B5%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/pjt-02.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EA%B4%80%ED%86%B5%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/pjt-02.md",
       "excerpt": "데이터 사이언스 기초 이론 학습 · 캐글이라는 사이트에서 구글, 넷플릭스 주가 데이터 분석 · 데이터 사이언스에서 자주 쓰이는 패키지 학습",
-      "chars": 2095
+      "chars": 2095,
+      "readMin": 2
     },
     {
       "id": "til-pjt-pjt-03",
@@ -1061,7 +1138,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/%EA%B4%80%ED%86%B5%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/pjt-03.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EA%B4%80%ED%86%B5%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/pjt-03.md",
       "excerpt": "목표 : 나만의 사이트 구현하기 · 미션 : 반응형으로 만들기 · 파일 생성",
-      "chars": 436
+      "chars": 436,
+      "readMin": 1
     },
     {
       "id": "til-md-markdown",
@@ -1073,7 +1151,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/TIL/blob/master/Markdown.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Markdown.md",
       "excerpt": "제목, 리스트, 코드 블록, 인용 등 Markdown 기본 문법 정리",
-      "chars": 648
+      "chars": 648,
+      "readMin": 1
     },
     {
       "id": "cs-arch-53e0ce83",
@@ -1085,7 +1164,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/CPU%EC%99%80%20%EB%8F%99%EC%9E%91%20%EC%9B%90%EB%A6%AC.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/CPU%EC%99%80%20%EB%8F%99%EC%9E%91%20%EC%9B%90%EB%A6%AC.md",
       "excerpt": "CPU 내부의 계산 담당 회로 · 주요 기능: · 레지스터로부터 피연산자 수신",
-      "chars": 1519
+      "chars": 1519,
+      "readMin": 2
     },
     {
       "id": "cs-arch-95881b27",
@@ -1097,7 +1177,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/CPU%EC%9D%98%20%EC%84%B1%EB%8A%A5%20%ED%96%A5%EC%83%81.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/CPU%EC%9D%98%20%EC%84%B1%EB%8A%A5%20%ED%96%A5%EC%83%81.md",
       "excerpt": "정의: 컴퓨터 부품들이 일사불란하게 움직이게 하는 기준 신호 · 측정 단위: 헤르츠(Hz) = 1초당 클럭 반복 횟수 · 현대 CPU 클럭:",
-      "chars": 2908
+      "chars": 2908,
+      "readMin": 4
     },
     {
       "id": "cs-arch-1cb8dbbc",
@@ -1109,7 +1190,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%EB%B3%B4%EC%A1%B0%EA%B8%B0%EC%96%B5%EC%9E%A5%EC%B9%98.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EB%B3%B4%EC%A1%B0%EA%B8%B0%EC%96%B5%EC%9E%A5%EC%B9%98.md",
       "excerpt": "보조기억장치: 하드디스크, CD-ROM, USB, SD 카드, SSD 등 · 전원이 공급되지 않아도 저장된 내용을 유지할 수 있는 저장장치",
-      "chars": 1735
+      "chars": 1735,
+      "readMin": 2
     },
     {
       "id": "cs-arch-87f99fb0",
@@ -1121,7 +1203,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%EC%86%8C%EC%8A%A4%20%EC%BD%94%EB%93%9C%EC%99%80%20%EB%AA%85%EB%A0%B9%EC%96%B4.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%86%8C%EC%8A%A4%20%EC%BD%94%EB%93%9C%EC%99%80%20%EB%AA%85%EB%A0%B9%EC%96%B4.md",
       "excerpt": "고급 언어: 개발자가 읽고 쓰기 편하게 만든 언어 · 예: C, C++, Java, Python · 특징: 사람이 이해하기 쉬운 형태",
-      "chars": 1416
+      "chars": 1416,
+      "readMin": 2
     },
     {
       "id": "cs-arch-5ab2fcec",
@@ -1133,7 +1216,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%EC%9D%B4%EC%A7%84%EB%B2%95.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%9D%B4%EC%A7%84%EB%B2%95.md",
       "excerpt": "컴퓨터는 기본적으로 0과 1만 이해 가능 · 비트(bit): 컴퓨터가 이해하는 가장 작은 정보 단위 · 1비트: 2가지 정보 표현 가능 (0 또는 1)",
-      "chars": 1930
+      "chars": 1930,
+      "readMin": 2
     },
     {
       "id": "cs-arch-1dfbbabf",
@@ -1145,7 +1229,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%EC%9E%85%EC%B6%9C%EB%A0%A5%20%EC%9E%A5%EC%B9%98%EC%9D%98%20%ED%8A%B9%EC%84%B1.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%9E%85%EC%B6%9C%EB%A0%A5%20%EC%9E%A5%EC%B9%98%EC%9D%98%20%ED%8A%B9%EC%84%B1.md",
       "excerpt": "입출력 장치는 CPU나 메모리에 비해 다루기가 까다롭습니다. 그 이유는 다음과 같습니다: · 다양성: · 입출력 장치의 종류가 매우 다양함 (예: 마우스, 키보드, 모니터, 스피커 등)",
-      "chars": 2447
+      "chars": 2447,
+      "readMin": 3
     },
     {
       "id": "cs-arch-0b23fe58",
@@ -1157,7 +1242,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B5%AC%EC%A1%B0.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B5%AC%EC%A1%B0.md",
       "excerpt": "데이터 · 숫자, 문자, 이미지, 동영상과 같은 정적인 정보 · 컴퓨터와 주고받는/내부에 저장된 정보를 데이터라 통칭하기도 함",
-      "chars": 1044
+      "chars": 1044,
+      "readMin": 1
     },
     {
       "id": "cs-arch-a0d3e9be",
@@ -1169,7 +1255,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%EC%BB%B4%ED%93%A8%ED%84%B0%EC%9D%98%20%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EA%B5%AC%EC%A1%B0%EC%99%80%20%EC%BA%90%EC%8B%9C%20%EC%8B%9C%EC%8A%A4%ED%85%9C.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%BB%B4%ED%93%A8%ED%84%B0%EC%9D%98%20%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EA%B5%AC%EC%A1%B0%EC%99%80%20%EC%BA%90%EC%8B%9C%20%EC%8B%9C%EC%8A%A4%ED%85%9C.md",
       "excerpt": "CPU (중앙처리장치): 연산과 제어를 담당하는 핵심 부품 · 메모리 (주기억장치): RAM과 ROM으로 구성된 임시 저장소 · 보조기억장치: HDD, SSD 등 영구 저장소",
-      "chars": 2155
+      "chars": 2155,
+      "readMin": 2
     },
     {
       "id": "cs-os-4bc1a65d",
@@ -1181,7 +1268,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%EA%B5%90%EC%B0%A9%20%EC%83%81%ED%83%9C.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EA%B5%90%EC%B0%A9%20%EC%83%81%ED%83%9C.md",
       "excerpt": "교착 상태, 혹은 데드락(Deadlock)은 여러 프로세스가 자원을 사용하려고 할 때, 각 프로세스가 다른 프로세스가 점유하고 있는 자원의 해제를 기다리면서 서로 무한히 기다리는 상태를 말함. 이는…",
-      "chars": 3010
+      "chars": 3010,
+      "readMin": 4
     },
     {
       "id": "cs-os-f21e8860",
@@ -1193,7 +1281,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%EB%8F%99%EA%B8%B0%ED%99%94.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EB%8F%99%EA%B8%B0%ED%99%94.md",
       "excerpt": "동기화는 프로세스와 스레드가 협력하여 자원의 일관성을 보장하기 위해 필수적 · 자원의 일관성을 보장하지 않을 경우, 예기치 않은 결과가 발생",
-      "chars": 1233
+      "chars": 1233,
+      "readMin": 2
     },
     {
       "id": "cs-os-2eaa684c",
@@ -1205,7 +1294,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EA%B4%80%EB%A6%AC.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EA%B4%80%EB%A6%AC.md",
       "excerpt": "연속 메모리 할당은 프로세스를 메모리에 연속적으로 배치하는 기본적인 방식 · 프로세스를 메모리에 연속적으로 할당 · 외부 단편화 문제 발생: 프로세스 사이에 사용하지 않는 작은 공간들이 생김",
-      "chars": 2709
+      "chars": 2709,
+      "readMin": 3
     },
     {
       "id": "cs-os-e0b18253",
@@ -1217,7 +1307,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81.md",
       "excerpt": "정의: 프로세스는 실행 중인 프로그램의 인스턴스를 의미함. · 특징: · 독립된 메모리 공간을 가짐.",
-      "chars": 4756
+      "chars": 4756,
+      "readMin": 7
     },
     {
       "id": "cs-os-4eda782e",
@@ -1229,7 +1320,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C.md",
       "excerpt": "운영체제는 컴퓨터 부품들을 실질적으로 동작시키는 가장 근원적인 프로그램이다. · 개발자나 개발자 지망생에게 컴퓨터 구조보다 운영체제가 더 중요할 수 있다.",
-      "chars": 1529
+      "chars": 1529,
+      "readMin": 2
     },
     {
       "id": "cs-os-618b13c9",
@@ -1241,7 +1333,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%ED%8C%8C%EC%9D%BC%EA%B3%BC%20%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%ED%8C%8C%EC%9D%BC%EA%B3%BC%20%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC.md",
       "excerpt": "파일 시스템은 운영 체제 내부의 프로그램으로 파일과 디렉터리를 관리함 · 한 컴퓨터에 여러 개의 파일 시스템 사용 가능 · 파일과 디렉터리는 기본적으로 보조 기억 장치에 저장된 데이터 덩어리",
-      "chars": 1659
+      "chars": 1659,
+      "readMin": 2
     },
     {
       "id": "cs-os-8d643c00",
@@ -1253,7 +1346,8 @@ window.BLOG_DATA = {
       "url": "https://github.com/rntakt0517/CS_STUDY/blob/master/%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4.md",
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4.md",
       "excerpt": "프로세스(Process): 실행 중인 프로그램 · 프로그램(Program): 보조기억장치에 저장된 데이터 덩어리 · 과정: 보조기억장치의 프로그램을 메모리에 적재하고 실행",
-      "chars": 2140
+      "chars": 2140,
+      "readMin": 3
     }
   ]
 };

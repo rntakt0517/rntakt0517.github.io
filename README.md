@@ -26,6 +26,8 @@ GitHub Pages로 운영하는 **빌드 도구 없는 순수 정적 사이트**입
 - **키워드 실시간 검색**: 제목 · 요약 · 경로 · 분야를 대상으로 여러 단어 AND 검색, 일치 부분 `<mark>` 강조, `/` 키로 검색창 포커스
 - **미리보기 대화상자**: 카드 클릭 → 마크다운 원문을 불러와 렌더링(제목 · 목록 · 표 · 코드 블록 · 이미지). 원격 글은 GitHub raw에서, 블로그 글은 `posts/` 로컬 파일에서 불러옵니다. 불러오지 못하면 원문 링크를 안내
   - `링크 복사` 버튼으로 글별 공유 링크(`https://rntakt0517.github.io/#post/<id>`)를 복사할 수 있음
+  - **예상 읽기 시간**: 카드와 글 상단 메타에 `약 N분`을 표시 (`readMin` — 산문은 분당 500자, 코드는 공백을 뺀 분당 300자 기준으로 `tools/gen_posts.py`에서 계산, 없으면 글자 수로 어림)
+  - **이전 글 / 다음 글**: 글 하단에서 같은 묶음(블로그 글끼리, TIL·CS_STUDY는 같은 분야끼리)의 이전·다음 글 제목을 눌러 바로 이동. 블로그는 오래된 글 → 새 글 순
   - `Esc`, 바깥 클릭, 닫기(×) 버튼으로 닫힘
 - **반응형**: 모바일 1열 카드 · 데스크톱 다열 그리드, 좁은 화면에서는 대화상자가 화면 가득 차게 표시
 - **프라이버시·보안**: 외부 스크립트 · 외부 폰트 · 트래커 없음. 핸들 `@rntakt0517`만 표시하고 개인 이메일 · 전화번호 · 실명은 넣지 않습니다.
@@ -116,6 +118,7 @@ window.BLOG_DATA = {
       raw: "./posts/2026-12-29-hello-rntakt0517-log.md",
       excerpt: "…",
       chars: 976,
+      readMin: 2,
       local: true
     },
     {
@@ -128,7 +131,8 @@ window.BLOG_DATA = {
       url: "https://github.com/rntakt0517/TIL/blob/master/Python/OOP.md",
       raw: "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/OOP.md",
       excerpt: "클래스, 객체, 인스턴스 · ...",
-      chars: 4464
+      chars: 4464,
+      readMin: 8
     }
   ]
 };

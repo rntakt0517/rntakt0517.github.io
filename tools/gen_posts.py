@@ -110,6 +110,46 @@ def plain(line: str) -> str:
     return line
 
 
+# 예상 읽기 시간 기준: 산문은 분당 500자(한글 기준), 코드는 공백을 뺀 분당 300자.
+PROSE_CHARS_PER_MIN = 500
+CODE_CHARS_PER_MIN = 300
+
+
+def read_minutes(text: str) -> int:
+    """본문을 어림잡아 읽는 데 걸리는 시간(분). 최소 1분, 반올림한다."""
+    prose = 0
+    code = 0
+    in_fence = None
+    for raw in text.splitlines():
+        fence = re.match(r"^\s*(```+|~~~+)", raw)
+        if fence:
+            mark = fence.group(1)[:3]
+            if in_fence is None:
+                in_fence = mark
+            elif mark == in_fence:
+                in_fence = None
+            continue
+        if in_fence is not None:
+            code += len(re.sub(r"\s+", "", raw))
+            continue
+        # 인라인 코드는 코드 분량으로, 나머지는 마크다운 기호를 걷어낸 산문으로 센다.
+        code += sum(len(re.sub(r"\s+", "", c)) for c in re.findall(r"`([^`\n]+)`", raw))
+        rest = re.sub(r"`[^`\n]+`", " ", raw)
+        rest = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", rest)
+        rest = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", rest)
+        rest = re.sub(r"<[^>]+>", " ", rest)
+        rest = re.sub(r"^\s{0,3}#{1,6}\s+", "", rest)
+        rest = re.sub(r"^\s*(?:[-*+]|\d+[.)])\s+", "", rest)
+        rest = re.sub(r"^\s*>\s?", "", rest)
+        rest = re.sub(r"^\s*\|?[\s:|\-]+\|?\s*$", " ", rest)
+        rest = rest.replace("|", " ").replace("*", "").replace("_", " ").replace("~", "").replace("#", "")
+        prose += len(re.sub(r"\s+", "", rest))
+    minutes = prose / PROSE_CHARS_PER_MIN + code / CODE_CHARS_PER_MIN
+    if minutes <= 0:
+        return 1
+    return max(1, int(minutes + 0.5))
+
+
 def excerpt_of(text: str) -> str:
     # 코드블록은 미리보기 요약에서 제외
     text = re.sub(r"```.*?```", "\n", text, flags=re.S)
@@ -202,6 +242,7 @@ def build(repo: str, root: str, category: str):
                 "raw": f"https://raw.githubusercontent.com/{HANDLE}/{repo}/master/{enc}",
                 "excerpt": ex,
                 "chars": len(text),
+                "readMin": read_minutes(text),
             })
     return items
 
@@ -231,6 +272,7 @@ def build_local(root: str):
             "raw": f"./{LOCAL_DIR}/{enc}",
             "excerpt": ex,
             "chars": len(text),
+            "readMin": read_minutes(text),
             "local": True,
         })
     return items
@@ -259,6 +301,11 @@ def main():
         "url": "https://github.com/rntakt0517/xmas-claw",
         "demo": "https://rntakt0517.github.io/xmas-claw/",
         "excerpt": "집게를 내려 비밀 선물 2개를 뽑는 반응형 웹 인형뽑기 게임. 외부 라이브러리 없이 단일 HTML 문서로 동작해요.",
+        "readMin": read_minutes("\n".join([
+            "집게를 좌우로 움직여 멈추면 진자처럼 흔들리는 집게를 타이밍에 맞춰 내려 보물을 건져 올리는 크리스마스 인형뽑기 게임이에요.",
+            "유리 상자 안에 똑같이 생긴 비밀 선물 상자 2개와 미끼 6개가 섞여 있고, 판이 시작될 때마다 선물 2개의 정체가 50/50으로 섞여요. 두 선물을 모두 건져 내면 엔딩이 열려요.",
+            "외부 라이브러리·이미지·음원 파일 없이 단일 HTML(HTML + CSS + JS + Web Audio API)로 만들어 모바일과 데스크톱 모두에서 반응형으로 동작해요.",
+        ])),
         "detail": [
             "집게를 좌우로 움직여 멈추면 진자처럼 흔들리는 집게를 타이밍에 맞춰 내려 보물을 건져 올리는 크리스마스 인형뽑기 게임이에요.",
             "유리 상자 안에 똑같이 생긴 비밀 선물 상자 2개와 미끼 6개가 섞여 있고, 판이 시작될 때마다 선물 2개의 정체가 50/50으로 섞여요. 두 선물을 모두 건져 내면 엔딩이 열려요.",
