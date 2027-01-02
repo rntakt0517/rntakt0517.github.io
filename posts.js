@@ -5,7 +5,7 @@ window.BLOG_DATA = {
   "meta": {
     "handle": "rntakt0517",
     "github": "https://github.com/rntakt0517",
-    "generatedAt": "2027-01-01",
+    "generatedAt": "2027-01-02",
     "repos": {
       "TIL": {
         "url": "https://github.com/rntakt0517/TIL",
@@ -132,6 +132,7 @@ window.BLOG_DATA = {
       "excerpt": "2026년 마지막 날에 적어 둔 2027년 다짐. 1일 1커밋과 블로그 기록 이어 가기, 작은 프로젝트 직접 배포하기, 영어·일본어 단어 매일 익히기.",
       "chars": 632,
       "readMin": 1,
+      "keywords": "이어 일본어 공부와 지키는 다짐 새해 배운 영어 가기 기록 날에 매일 본다 날은 프로젝트 크게 til 바로 방식 작은 벌이기보다 외우기보다 계속한다 내년에는 내년에도 아쉬웠던 점이었다 정리하지 줄이라도 짧게라도 최소한만 커밋으로 회고에서 것들만 골랐다 다짐을 목표다 배포해 손대는 쌓는다 열었을 영어와 완성해 월처럼 잔디가 정리든 조금씩 채우지 챙긴다 택한다 편이든 cs 글로 단어 둔다 바쁜 적는 적어 쪽을 칸만 블로그에 기록을 남긴다 않는다 올린다 적는다 좋겠다 채워져 간다 보는 옮겨 월의 잡지 rntakt0517.log cs_study claw xmas 커밋을 하나를 글을 pages 끝까지 어려운 공부 못한 github 프로젝트를 표현을 많이 쓰기 만들어 번에 계속 있으면 하고 라이브러리 마지막 외부 개발 없이 않고 변경 직접 코드",
       "local": true
     },
     {
@@ -146,6 +147,7 @@ window.BLOG_DATA = {
       "excerpt": "2026년 GitHub 기록을 돌아보고 잘한 점, 아쉬운 점, 2027년 1일 1커밋 목표를 적었다.",
       "chars": 829,
       "readMin": 1,
+      "keywords": "아쉬운 잘한 돌아보며 년에는 년을 점과 claw xmas 기록 시작했다 블로그 올렸다 거의 커밋 rntakt0517.log cs_study 커밋을 til github 바로 rntakt0517.github.io readme 프로젝트는 기록한다 며칠보다 무리하지 배포했다 연말에야 자체보다 작게라도 정리했다 하나씩만 한곳에서 묶었다 배포한 생겼다 습관이 있다가 잔디를 정리나 정리해 주에야 플레이 하다가 활동은 개선 공개 기념 내내 두는 봤을 올해 적고 칸이 틀을 크리스마스 결과물이 블로그에 아카이브 인형뽑기 공부한 기록은 남긴다 내용은 링크를 선에서 않았다 웹게임 좋겠다 채우기 채워져 흩어져 간다 배운 소개 열며 옮겨 월의 있던 잡지 토이 훨씬 채우는 개와 글을 비어 오픈 pages 검색하고 저장소를 끝까지 공부 이어 읽을 개를 기준 아직 자리 만들고 저장소 만든 뒤에 만들어 새로 있으면 마지막 있게 대신 개발 작은 함께 기능 않는",
       "local": true
     },
     {
@@ -160,6 +162,7 @@ window.BLOG_DATA = {
       "excerpt": "GitHub Pages에 개발·공부 아카이브 rntakt0517.log를 열었다. TIL 75개, CS_STUDY 15개, xmas-claw를 한곳에 모은 이유와 만든 방식을 짧게 적었다.",
       "chars": 976,
       "readMin": 2,
+      "keywords": "한곳에 rntakt0517.log 앞으로 열며 cs_study til 모은 만든 웹게임 있던 claw xmas pages github 있고 방식 javascript 외부 목록 html posts.js 관통프로젝트 dd3fc 마크다운을 미리보기는 저장소마다 검색창에 만들었다 모드이고 배포한다 사이트다 생각이다 쉬워졌다 이곳에도 저장된다 정리한다 트래커는 해석하지 허용한다 xss 그린다 기본은 꾸준히 나뉘어 노트를 라이트 링크는 막았고 만들면 모드로 모으니 분야를 열었다 올리면 원문을 일이다 카드를 테마는 하늘색 회고를 가며 걸러 넣어 넣지 늘려 다크 색은 요약 원문 준다 짧게 편씩 textcontent database markdown 크리스마스 마크다운 브랜치에 아카이브 인형뽑기 공부한 기록은 넣으면 선택한 않았다 올린다 적는다 포인트 흩어져 날은 남는 바꿀 올린 토이 운영체제 키워드를 불러와 어디에 커밋을 하나로 글을 main 검색하고 텍스트를 그대로 누르면 무엇이 공부 로만 빌드 이어 읽을 폰트 브라우저에 프로젝트를 스크립트 모아 정적 파일에 제목 내용을 git vue 있는지 미리 https 데이터는 web 찾기 http 컴퓨터 파일을 계속 바로 새로 기준으로 css 경로 도구 django 있게 프로젝트 개발 없이 알고리즘 작은 않고 python 직접 구조",
       "local": true
     },
     {
@@ -177,7 +180,8 @@ window.BLOG_DATA = {
         "집게를 좌우로 움직여 멈추면 진자처럼 흔들리는 집게를 타이밍에 맞춰 내려 보물을 건져 올리는 크리스마스 인형뽑기 게임이에요.",
         "유리 상자 안에 똑같이 생긴 비밀 선물 상자 2개와 미끼 6개가 섞여 있고, 판이 시작될 때마다 선물 2개의 정체가 50/50으로 섞여요. 두 선물을 모두 건져 내면 엔딩이 열려요.",
         "외부 라이브러리·이미지·음원 파일 없이 단일 HTML(HTML + CSS + JS + Web Audio API)로 만들어 모바일과 데스크톱 모두에서 반응형으로 동작해요."
-      ]
+      ],
+      "keywords": "집게를 건져 선물 상자 audio 게임이에요 데스크톱 동작해요 모바일과 진자처럼 타이밍에 흔들리는 똑같이 멈추면 보물을 섞여요 선물을 시작될 엔딩이 열려요 움직여 정체가 좌우로 개가 내면 미끼 비밀 생긴 섞여 음원 판이 html 반응형으로 모두에서 올리는 크리스마스 인형뽑기 내려 유리 개와 맞춰 이미지 있고 web 만들어 js 안에 css 때마다 단일 라이브러리 외부 api 없이 파일 개의 모두"
     },
     {
       "id": "til-python-oop",
@@ -190,7 +194,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/OOP.md",
       "excerpt": "클래스, 객체, 인스턴스 · 클래스 변수, 생성자 메서드, 인스턴드 변수, 인스턴스 메서드 · 인스턴스, 클래스, 스태틱(정적) 메서드",
       "chars": 4464,
-      "readMin": 6
+      "readMin": 6,
+      "keywords": "메서드 클래스 객체 프로그래밍 지향 인스턴스 상속 절차 변수 클래스의 self self.name 구조 method 종류 cls oop 스태틱 print 데이터와 중요 메서드를 생성자 인스턴스의 호출 name 생성된 해당 속성 staticmethod blood_color classmethod 인스턴스에서 클래스로부터 상속하는가 인스턴스와 메서드로 패러다임 그러지 교수 학생 사용해야 동작을 함수 의해 메서드가 클래스로 생성될 다중 번째 __init__ 인스턴스가 클래스가 클래스와 red 방식의 행동 정의 programming 가능하지만 호출되는 메시지 버전을 수행 데이터를 person 이름으로 속성과 호출할 정적 ex 별도로 없을 데이터 instance string 처리하는 호출하는 설정 hello 결정 실행되는 object 자동으로 기능을 상태를 객체를 기능 이유 number_of_population singer1.blood_color singer1.singing reverse_string singer1.name procedural cls.count str.upper software mesthod singer1 singing crisis 데코레이터를 소프트웨어에 인스턴스들이 인스턴스마다 재사용하거나 magic super upper 계산용량과 노래합니다 다이아몬드 무엇인가가 변경하거나 사용해왔던 상호작용과 상호작용이 인스턴스다 클래스에서 하기보다는 하드웨어의 가능한가 가지는가 대조되는 물려받아 발전으로 범위부터 상속받은 상속받을 속성이나 아이유는 어떤상태 유지되는 의존하지 인구수는 인스턴드 전달받음 정의되며 중복으로 증가함에 초기값을 초기화됨 초기화를 필요하지 행동이나 mro 개념이 관련이 나타난"
     },
     {
       "id": "til-python-318f2aed",
@@ -203,7 +208,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B5%AC%EC%A1%B0.md",
       "excerpt": "시퀀스 데이터 구조 · 복사 · 비시퀀스 데이터 구조",
       "chars": 4339,
-      "readMin": 6
+      "readMin": 6,
+      "keywords": "해시 복사 데이터 리스트 딕셔너리 반환 문자열 set2 구조 세트 메서드 structure set1 제거 default 시퀀스 테이블 iterable 비시컨스 변경 data 값을 항목을 추가 없으면 모은 항목 정수 고유한 없다면 여부 l.sort 공백이나 문자열의 글자를 만나는 소문자 키면 함수 정렬 소문자로 정렬되지 컬렉션 지수 연결된 객체 번째 대문자로 유니코드 인덱스로 항목들의 대문자 문자를 모두 쌍을 키에 메서드는 키가 키를 key 객체에 라고 문자 없음 인덱스 임의의 처음 활용 타입 변화 자료 위치를 변환 탐색 데이터를 가진 값으로 기능을 객체를 ex 않은 set1.intersection set1.difference set1.issuperset copy.deepcopy set1.issubset d.setdefault s.capitalize s.swapcase set1.union isdecimal isnumeric l.reverse s.discard s.isalpha s.islower s.isupper s.replace separator d.update d.values l.append l.extend l.insert l.remove maxsplit s.remove s.update d.clear d.items isdigit l.clear l.count l.index s.clear s.index s.lower s.split s.strip s.title s.upper d.keys l.copy s.find chars d.get d.pop l.pop s.add 공학에서는 레벨까지만 비슷하지만 소수점이나 오류나거나 저장하거나 프로그램에 검색하기 고유하게 구분자로 나머지는 들어가야 리스트나 리스트일 문자들의 반환값이 변환하고 비시퀀스 연결됐던 이용가능 타입별로"
     },
     {
       "id": "til-python-d470f4f8",
@@ -216,7 +222,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%83%80%EC%9E%85.md",
       "excerpt": "int, float · str, list, tuple, range · dict, set",
       "chars": 2745,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "sequence types 자료형 type conversion numeric non 형변환 따옴표 시퀀스 str 변경 불가능한 변수명 range 가능 숫자 int dict 표기 진수 인덱스 반복문과 명시적 암시적 자르기 중복이 float 순서와 주로 collection boolean tuple 까지의 list 길이 정수 data 중괄호 사용하여 가능한 파이썬 표현하는 자료 저장된 value 표현 문자열 작은 key 함께 hexadecimal floating rounding decimal my_list slicing escape octal 딕셔너리는 리스트에서 반복적으로 부동소수점 수학에서의 백슬래시 부분적인 선택이나 슬라이싱 시퀀스를 자료형도 자료형만 접두어를 처리하면 같으나 결과로 교집합 무한대 문자나 복소수 붙이고 소괄호 숫자는 숫자만 얻어냄 있는데 접근해 정렬은 정밀도 조절해 차집합 하나일 함수형 합집합 형식에 거짓 구할 뽑기 처리 iteration indexing complex point 반복문을 뒤부터 범위를 순서는 연산의 연속된 위치의 인덱싱 처음과 표현과 하려면 담는 맞는 바꿈 실수 조합 지수 없는 없음 직접 프로그래머가 대문자로 문자열에 파이썬이 무조건 문자의 반대로 소수점 숫자가 쌍으로 집합과 사이 상관 유한 값을 저장 파이썬에서 표현식의 값들을 대괄호 개씩 키에 작성 expression binary length 이루어진 가까운"
     },
     {
       "id": "til-python-11301120",
@@ -229,7 +236,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EB%AA%A8%EB%93%88.md",
       "excerpt": "패키지, pip, requests · 한 파일로 묶인 변수와 함수의 모음 · 특정한 기능을 하는 코드가 작성되어 있는 .py 파일",
       "chars": 1181,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "모듈 패키지 파이썬 module 라이브러리 표준 requests math pip 설치 버전 비추 패키지의 외부 모듈을 response 모음 내장 하여 api url standard api.com math.pi random users 가상화면을 들어있는지 설치하도록 일반적으론 help sqrt 명시하여 모듈들을 안배워서 psl 글로벌 모듈에 설치됨 연관된 예쁘게 위처럼 묶인 파일 사용하여 package alias 디렉토리에 패키지들을 터미널에 파이썬의 모듈과 언어와 영역에 우리는 library 표기는 py 놓은 requests.get 가져오는 작성되어 모듈의 무엇이 버전을 변수와 파일로 v2 별칭 제공되는 서버의 코드가 모아 부여 아직 있을 도와주는 최신 install json 특정한 한번에 받을 응답을 최상위 https 함수의 이후 바로 안에 최소 사용하기 키워드 내부 없이 기능을 사용해 관리 요소를 함께 시스템 python print 다양한 data 하나의 예시 확인 특정 함수 필요 있음 가능"
     },
     {
       "id": "til-python-3028ff77",
@@ -242,7 +250,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EB%B2%94%EC%9C%84.md",
       "excerpt": "범위와 변수 관계 · scope · global scope : 코드 어디에서든 참조할 수 있는 공간",
       "chars": 1515,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "scope global 범위 키워드 unpacking packing legb rule 함수와 local 변수에 variable 변수 함수가 언패킹하여 유지 지역 정의된 변수의 함수 전역 인자로 불가 때까지 참조 할당 전달 nclosed 매개변수에는 인터프리터가 lobal 내부에서만 매개변수랑 어디에서든 ocal uilt 같아야지 내에서는 생성되고 수명주기 요소들은 이름이랑 이후부터 지정하기 튜플이나 패킹하여 함수라서 모듈이 묶어서 범위로 범위와 수정은 언패킹 영원히 패킹된 호출된 끝날 나옴 묶임 바깥 짓지 튜플 패킹 resolution 딕셔너리의 가능하나 개별적인 최상단에 실행된 종료될 하려는 호출될 담는 시점 안의 lifecycle 리스트로 스코프를 정의하지 파이썬이 값을 tuple 리스트의 분리하여 요소들을 값들을 쌍을 할당하는 경우에 변수로 변수명 참조할 개별 담고 담긴 built 수도 없을 전에 위치한 남은 만든 내장 함수로 함수의 선언 이후 공간 중인 객체의 내에서 변수를 규칙 단계 일반적으로 리스트 관계 등의 검색 주의사항 작업 형태로 수정 name 요소를 않고 이름 값이 접근 사용할 하나의 없음 현재 개의 위해 코드 가능"
     },
     {
       "id": "til-python-2327f2a7",
@@ -255,7 +264,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EC%97%B0%EC%82%B0%EC%9E%90.md",
       "excerpt": "연산과 할당이 함께 이뤄짐 · is 같음, is not 같지 않음 : 주소까지 보는 강한 같음 · and, or, not",
       "chars": 598,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "연산자 시퀀스형 멤버십 복합 산술 논리 비교 그만 나오면 같음 단축평가 속하는지 시퀀스나 연산에서 주소까지 컬렉션에 피하고자 이뤄짐 할당이 강한 같지 연산과 보는 불필요한 시퀀스 결합 최적화 연산 여부를 역할 함께 이유 반복 값이 않음 실행 코드 확인 특정"
     },
     {
       "id": "til-python-ba5d3f85",
@@ -268,7 +278,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EC%98%88%EC%99%B8%20%EC%B2%98%EB%A6%AC.md",
       "excerpt": "EAFP, LBYL · Debugging · 소프트웨어에서 발생하는 버그를 찾아내고 수정하는 과정",
       "chars": 2262,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "예외 에러 except 디버깅과 처리 발생 try 예외가 print 찾을 문법 없을 오류 zerodivisionerror finally eafp lbyl valueerror 중심으로 잘못된 인자 활용 코드 발생했을 불일치 작성 중에 syntax error 실행할 내장 타입 발생하는 end 이름을 작성하는 코드를 프로그램 않는 modulenotfounderror keyboardinterrupt indentationerror forgiveness importerror permission debugging exception nameerror keyerror literal 소프트웨어에서 종료되었습니다 assign easier tutor 들여쓰기와 명시하거나 예상해보기 예외처리를 leap 감지되는 계층구조 블록에서 설명되지 올바르지 찾아내고 클래스들 ask eof eol ide 나누기 모듈로 문법적 버그를 벗어날 상세한 않았을 예외로 예외에 예외의 코드인 나눌 누락 누를 절로 함꼐 정보를 가능한 접근 invalid editor 딕셔너리에 입력하세요 line 무엇인지 아닙니다 없습니다 인덱스가 구문이 등에서 디버깅 범위를 여부와 연산의 인자가 작업할 하려는 복수 객체 indexerror typeerror file 수정하는 다루기 상황을 숫자가 숫자를 에러를 컴파일 지역 초과 방식 실행 구체적인 검사를 모듈을 에러가 분기 연습 control 프로그램의 발생하지 상관없이 시퀀스 담고 주의 키가 프로그램이 작성하기 클래스를 별도로 유효한 상속 작성해야 존재하지 단순 delete 나타내는 발생할"
     },
     {
       "id": "til-python-53900372",
@@ -281,7 +292,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%EC%A0%9C%EC%96%B4%EB%AC%B8.md",
       "excerpt": "if, elif, else · for, while · break, continue, pass",
       "chars": 1649,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "반복 statement 조건문 반복문 comprehension list control 제어 코드 블록 iterable 제어문 조건식 블록을 조건이 순회 반복해서 조건식을 반복을 주어진 continue 객체 실행 pass expression 변수 break 표현식 구문 len 때까지 코드를 enumerate 불명확하거나 파이썬스러운 fulse 실행하거나 들어있는 반복으로 시쿼스의 시퀀스에 인덱스와 조건문도 조건식은 종료해야 평가하여 건너뜀 다녀올 단수형 동작도 반복할 복수형 순회할 안나게 이해는 입력을 적으로 충족될 해놓는 혼자서 횟수가 겉쪽 방에 안쪽 하되 가능한 conditional 반복문에서 dict 반복하는 수행하지 제어하는 끝나야 넘어감 순회가 없어도 여러번 남용 등도 복수 중지 횟수 outer loop 항목들을 받아서 빠르고 순차적 순회를 시작함 아무런 조건에 금지 중첩 따라 딕셔너리 뿐만 inner 간결하고 실행하는 시퀀스 start 효율적인 나머지 흐름을 경우에만 사용자의 코드의 유용 중첩된 동안 오류 즉시 하면 가능 임의의 조건 range 포함 순서대로 아니라 리스트 비교 사용되는 문자열 ex 않고 요소 해당 생성 특정 있음"
     },
     {
       "id": "til-python-7d18658a",
@@ -294,7 +306,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EA%B8%B0%EB%B3%B8.md",
       "excerpt": "파이썬 인터프리터 사용법 · 쉽고 간결한 직관적인 문법 · 파이썬 커뮤니티의 지원 (강력한 표준 라이브러리)",
       "chars": 1173,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "ebnf 파이썬 표기법 인터프리터 배우는 사용법 용어 이유 python 값이 저장되는 프로그래밍 숫자로 구분 표현식을 실행 코드 값을 기본 변수 backus 프로토타이핑 덮어씌우면 산술연산자 언더스코어 커뮤니티의 naur 각자에게 광범위한 기술하는 메타기호 명령어씩 예약어는 인공지능 입력해서 추가하여 표현력이 확장자가 bnf 강해진 기호를 다뤄야 선택적 확장한 문장 별명 순위 얻는 파악 shell 직관적인 간결한 문법을 변수나 시작할 종류를 평가된 하는지 메타 영문 의도 프로그램으로 types 대소문자를 참조하기 표현식이 피연산자 강력한 알파벳 언어의 적합한 조건문 파일명 py 가질 쉽고 읽는 순차적으로 실행하여 그룹화 반복문 자동화 재할당 분야 응용 조각 간결하고 스크립트 변수명 사람이 주소의 분석 음수 평가 위한 표현하기 파일에 표현식 문법 객체가 타입을 프로그램을 이라는 갖는 대표적인 작성된 번에 빠른 의미 표준 형태 동작을 변수에 불가능 우선 이상 지원 규칙 도구 라이브러리 form 쉽게 메모리 개발 내부 주소 할당 데이터의 결과 반복 요소 이름 data 가능한 과정 구성 없음 객체 정의 저장 함수 필요 데이터"
     },
     {
       "id": "til-python-e7d4641a",
@@ -307,7 +320,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Python/%ED%95%A8%EC%88%98.md",
       "excerpt": "사용 이유, 함수 구조 · 위치, 기본, 키워드, 가변, 가변 키워드 인자 · map, zip",
       "chars": 3036,
-      "readMin": 5
+      "readMin": 5,
+      "keywords": "인자 함수 lambda 내장 재귀 키워드 expressions 가변 설명 zip 인자를 make_sum print 다양한 argument 코드의 매개변수 factorial 호출 map iterable age 표현식 위치 임의의 student_scores math_scores arbitrary en_scores kr_scores greet pram1 pram2 정해지지 붙여 python 함수를 numbers2 개수의 반환 lists arguments mark 알아서 name 구조 이유 처리하는 앞에 result 종료 정의 값을 기본 목록 않은 positional docstring iterables fuction keywrd sorted 공식적으로 매개변수에 살이시군요 상관없으나 수렴하도록 유지보수성 일회성으로 자연스러운 재사용성이 팩토리얼을 dave 기능없는 기본값이 높아지고 반복문이 전달하지 종료되는 줄어들며 특이하게 팩토리얼 한줄자리 함수라는 형태여야 bob 간결성 김아현 아닌데 자신을 튜플로 할당됨 함수랑 곱한 람다 묶은 식을 외장 합을 가능한 처리 dictionary parameter keyword values 안녕하세요 가독성과 반복하는 존재하고 수학적 순서는 유용한 조회할 중복을 묶음 이면 익명 자기 컬럼 활용 개의 전달되는 파이썬이 min sum 높아짐 사용이 수의 tuple call case 정의할 작성 base 가독성이 내부에서 전달하는 max 간단한 변수의 실제로 표현할 호출할 모아 특정 built 문제의 split 수행하기 호출하는"
     },
     {
       "id": "til-js-ajax-with-django",
@@ -320,7 +334,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/Ajax%20with%20Django.md",
       "excerpt": "Ajax, Asynchronous JavaScript and XML · 비동기적인 웹 애플리케이션 개발에 사용하는 기술 · Ajax를 활용한 클라이언트 서버 간 동작",
       "chars": 12924,
-      "readMin": 18
+      "readMin": 18,
+      "keywords": "follow ajax csrftoken django accounts 좋아요 axios document.queryselector submit response event.preventdefault userid profile.html articles url headers likes event is_followed articleid isliked post form request.user formtag.addeventlistener 팔로우 method 버튼을 서버 jsonresponse is_liked console.log index.html 응답 context error pk event.currenttarget.dataset.userid likebtn.value 할까 article articlecontainer.addeventlistener response.data.is_liked csrfmiddlewaretoken 토글하기 script 이벤트 선택 count view.py csrf 핸들러가 xml 팔로잉 핸들러 id 요청 user 요소에 html user_pk 요소 javascript login_required catch 작성 타입으로 취소 데이터 json 함수에서 적용 article.like_user.all followingscounttag followerscounttag followbtn.value django.http isfollowed likebtn 상태인지에 axio 작성에 파악할 불가 request person.username article.pk followings followers formtag 상태인지 좋아요를 팔로워 복습 endfor span 응답하기 value 지정 view article_pk profile mark 할당 데이터를 name length person endif 할당된 요소를 input 속성 이벤트를 작성해야 dom 동작 redirect 최상위 페이지에 받아 포함 여부를 위해서는 준비 생성 필요 사용해 상태 전체 사용자 않은 event.target.dataset.articleid followingscounttag.textcontent response.data.followings_count followerscounttag.textcontent response.data.followers_count document.queryselectorall event.target.dataset.myid formtag.dataset.articleid response.data.is_followed person.followers.filter person.followings.count formtag.dataset.userid person.followers.count person.followings.all this.dataset.userid articlecontainer cdn.jsdelivr.net followings_count"
     },
     {
       "id": "til-js-asynchronous-javascript",
@@ -333,7 +348,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/Asynchronous%20JavaScript.md",
       "excerpt": "프로그램의 실행 흐름이 순차적으로 진행 · 하나의 작업이 완료된 후에 다음 작업이 실행되는 방식 · 예시 상황",
       "chars": 11521,
-      "readMin": 19
+      "readMin": 19,
+      "keywords": "비동기 javascript axios thread ajax promise 콜백 객체 xhr 작업 callback 작업이 single 처리 완료 call stack console.log runtime 작업의 작업을 정리 xmlhttprequest asynchronous 있음 수행할 queue catch 기존 실행 처리를 순차적으로 처리할 task api 처리의 처리가 response loop event 서버 시작 비동기적으로 클라이언트 asynctask win 데이터 데이터를 http 응답 요청을 성공하면 xml 처리하는 진행 settimeout 콜백함수 object web 결과를 메서드를 promiseobj remote_src loadlink 자바스크립트 브라우저와 기술과의 완료될 브라우저 코드를 error 코드의 페이지를 필요한 참고 result 응답을 받음 synchronous chaining 가능하게 새로고침 걸리는 동기 실패 오래 함수 계속 에러 객체를 않고 상황을 로딩 비어 방식 페이지의 코드 함수를 앱의 라이브러리 순서대로 데이터만 완료된 하나의 새로운 별도로 실행될 함수는 요청 json dom 차이 전체 시간이 동안 로직 최종 향상 사용자 결과 언어 이전 있어 console.error synctask 백그라운드에서 기다렸다가 병렬적으로 완료되었을 콜백함수가 환경에서의 hell work 기다리지 들어오면 사용해서 실패하면 완료되는 응답으로 작성하다 작업들은 갱신할 손님의 실행이 않고도 처리된 체이닝 콜백을 형태가 환경이"
     },
     {
       "id": "til-js-basic-syntax",
@@ -346,7 +362,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/Basic%20Syntax.md",
       "excerpt": "원시 자료형 (Primitive type) · 변수에 값이 직접 저장되는 자료형 (불변, 값이 복사) · Number, String, Boolean, null, undefined 등",
       "chars": 7489,
-      "readMin": 9
+      "readMin": 9,
+      "keywords": "연산자 console.log nan 조건문 js 값이 반복문 없음 boolean 반환하는 number type 자료형 cf 스코프 예시 age 블록 property 않음 message 평가 이유 fruits 피연산자가 가지인 계산식 표현이 열거 object ecmascript typeof bar name 변수에 타입 basic arr 반복 javascript 증가 반환 syntax 조건이 정수 string 같이 문자열 따라 객체를 속성 expression1 expression2 customer infinity obj2.age banana apple 피연산자를 obj1 관점에서 세입니다 연산자의 할당되지 홍길동은 환영해요 시키고 암묵적 전이나 성인 원시 후의 아닌 배열의 지원 가능한 condition 피연산자의 명시적인 i++ 나타낼 반환할 타입이 형변환 객체 권장 비교 something statement variable 표현으로 주소가 값을 objects 경우에는 인덱스는 정의할 단축 iterable numbers 문자열을 발생하지 감소 변수 나머지 표현식 복사 data 저장되는 영향을 순회 자동 위치에 간에 인해 표현하는 객체의 이름을 조건 변수를 속성을 변환 사용하기 작성하는 가진 항상 순서 할당 a.touppercase arr.length math.sqrt primitive backtick literals obj1.age 받아들여지지 가리키거나 딕셔너리형 문자열끼리 바라보는지 반갑습니다 배열에서는 사용했는데 사이트들의 상황에서만 수정하려는 시스템이나 타입이면서 평가되는지 포함하면서"
     },
     {
       "id": "til-js-controlling-event",
@@ -359,7 +376,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/Controlling%20Event.md",
       "excerpt": "무언가 일어났다는 신호, 사건 · 웹에서의 모든 동작은 이벤트 발생과 함께 함 · ex) 화면을 스크롤하는 것, 버튼을 클릭했을 때 팝업 창이 출력되는 것, 사용자의 키보드 입력 값에 따라 새로운 요…",
       "chars": 12116,
-      "readMin": 14
+      "readMin": 14,
+      "keywords": "event 이벤트 handler 이벤트가 outerouter document.queryselector btn 화살표 요소 currenttarget 동작 addeventlistener 함수 console.log click li 버튼 input js 핸들러가 html clickhandler litag blue px target 요소를 요소에 outer 이벤트의 ul inner event.currenttarget 요소의 클릭하면 콜백 document.createelement btn.addeventlistener inputtag.value inputhandler inputdata 부착 선택 발생하면 클릭 버튼에 핸들러 dom 번호 핸들러를 기본 추가 object color 버튼을 입력 litag.textcontent ultag.appendchild counternumber event.target controlling capturing bubbling inputtag h1tag ultag 캡처링 로또 form 연결된 이벤트를 event.currenttarget.value 버블링 background height width 취소하기 div 요소에서 출력하기 구현 가리킴 cf 때문 발생한 요소가 h1 실제 속성 submit inputtag.addeventlistener element.addeventlistener documnet.queryselector h1tag.classlist.add handlesubmit eventtarget getlottery divtag window alert 버블링이 요소만을 컨텐츠에 어디서 조상에 에서의 text 발생하는 때마다 addtodo 발생했는지 copy 가리키게 핸들러는 요소로 초기값 박스 사용하기 event.preventdefault todo type 부모 하위 주의사항 발생했을 수신할 공통 numbers number 객체를 페이지 ex 경우가 내부의 취소 있음 사용자의 참조하는 객체가 실행할 값은 제출 필요한 최상위 발생할 실습 예시 개의 동작을 생성하는"
     },
     {
       "id": "til-js-dom",
@@ -372,7 +390,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/DOM.md",
       "excerpt": "Ecma International이 정의하고 있는 표준화된 스크립트 프로그래밍 언어 명세 · 스크립트 언어가 준수해야 하는 규칙, 세부사항 등을 제공",
       "chars": 3085,
-      "readMin": 4
+      "readMin": 4,
+      "keywords": "dom ecmascript 조작 선언 변수 javascript tree 선택 변수명 식별자 반환 프로그래밍 node 규칙 제공한 객체 속성 document 키워드 블록 케이스 naming 언어가 불가능 property 스코프를 요소의 case 클래스 객체로 지정된 element 페이지 값을 언어 nodelist tagname 선택자를 선택자와 재선언 표준을 만족하는 es6 제거 조작할 지역 구체적인 요소들을 재할당 style 스크립트 정의하고 제공하여 지정한 html 제공 방법을 코드의 일치하는 갖는 목록을 추가 자식 해당 변수를 특징 작성 api 메서드 반드시 형태로 객체를 요소를 document.queryselctorall element.classlist.remove element.classlist.toggle document.createelecment element.removeattribute element.classlist.add element.getattribute element.setattribute node.appendchild node.removechild international domtokenlist camelccase pascalcase snake_case classlist constants 확보하면서도 styel 브라우저나 존재한다면 ecma 기본으로 바깥에서 생성자에 스네이크 유연성을 전환하여 준수해야 텍스트는 표준이며 해석하여 구현된 내부를 명확화 예약어 장점을 제거된 파스칼 표주을 핵심을 달러 명세 밑줄 카멜 요소 있도록 필요한 접근 설정 textcontent 구조화된 생성하여 세부사항 언어에서 재할당이 제공하며 표준화된 명세를 문서의 진입점 초기값 추가된 트리로 버그 상수 예방 의도 document.queryselector node.js scope 대소문자를 의도적으로 제거하고 클래스가 환경에서 구조화"
     },
     {
       "id": "til-js-fb7a2140",
@@ -385,7 +404,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/%EA%B0%9D%EC%B2%B4.md",
       "excerpt": "object · 키로 구분된 데이터 집합을 저장하는 자료형 (data collection) · 중괄호 {}를 이용해 작성",
       "chars": 5375,
-      "readMin": 10
+      "readMin": 10,
+      "keywords": "객체 console.log json 속성 메서드 obj alice 문법 name 구조 user firstname greeting object hello key objtojson user.name alice123 userinfo 추가 space optional userid 참조 age javascript user.address americano jsontoobj icecream coffee cream korea prop cookie 존재하면 객체를 property profile email 대괄호 단축 그렇지 my value 속성이 호출 user.address.street user.nonmethod object.values object.keys jsobject product newobj prefix suffix bag 괜찮은 있다는 chaining uncaught address typeof 반환 않으면 typeerror 호출한 분해 전개 중첩 허용 가능 bella 반환하고 할당 가리키는 자료형 대상이 함수는 있음 중괄호 사용해야 에러 객체의 메서드를 만약 접근할 키워드 method 장점 없이 person.greeting json.stringify object.method user.greeting destructing assignment chaninging json.parse obj.method chanining gamil.com gmail.com this.name obj.prop country myobj2 prompt street 입력해주세요 성택적으로 암묵적으로 존재하는지 평가대상이 필요한지에 구분자가 대상에만 둘러싸여 목적이기 문자형만 분해하여 선언되어 않는다면 유연함이 장점으로 취하면서 확실하지 구무을 누락될 만드렁 멈추고 보증이 복사에 실수를 안에는 이어질 접근만 충분히 평가를 피하는 함수나 형식이 데에 물건 앞의 짧고 자료형으로 가능성이 띄어쓰기"
     },
     {
       "id": "til-js-d73b355b",
@@ -398,7 +418,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/%EB%B0%B0%EC%97%B4.md",
       "excerpt": "순서가 있는 데이터 집합을 저장하는 자료구조 · 키로 구분된 데이터 집합을 저장하는 자료형 (data collection) · 이제는 순서가 있는 collection 이 필요",
       "chars": 5914,
-      "readMin": 10
+      "readMin": 10,
+      "keywords": "콜백 배열 foreach array callback console.log 함수의 names break helper bella alice cathy 배열은 배열의 요소를 종합 함수를 순회 함수 numbers name 인자로 메서드 자료형 반환 map num methods 요소에 square method 참고 참조 callbackfunction every eric 객체다 함수는 element 즉시 continue dan settimeout 전개 idx 특징을 이점 새로운 호출 기타 item 순서가 구문 배열을 isallevennumber callbackfunc names.length for...of lyrics parts 반환하면 중단하는 통과하면 반면에 제거한 넘겨 머리 무릎 어깨 측면 대해 못하면 중지 객체 활용 사용하기 collection something loop 제거하고 콜백함수 통과하지 하나라도 순회를 index object 주요 인덱스를 대괄호 모은 키로 length number 가독성이 간결하고 이용하여 python 요소 호출하는 집합을 특별한 처리할 설명 가능 함수가 결과를 요소의 받아 javascript 속성을 저장하는 인자 구조 선택 사용해 object.getownpropertydescriptors numbers1.foreach numbers2.foreach callbackfuction iseevnenumber names.foreach names.unshift arrary.every isevennumber arr.foreach names.every names.shift new_numbers array.some names.push names.some newnumbers number.map names.pop numbers1 arr.map 사용함으로써 idx++ 담당하므로 실행하므로 루틴이나 반환하며 방해하지 비동기적 속성들을 순회하며 요소들만 이외에도 자료형은"
     },
     {
       "id": "til-js-6eae7e59",
@@ -411,7 +432,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/JavaScript/%ED%95%A8%EC%88%98.md",
       "excerpt": "참조 자료형에 속하며, 모든 함수는 Function object · 함수 구조 · function 키워드, 함수의 이름, 함수의 매개변수, 함수의 body를 구성하는 statements",
       "chars": 3808,
-      "readMin": 5
+      "readMin": 5,
+      "keywords": "함수 화살표 param1 param2 js 매개변수 myfunc threeargs 배열이나 표현식 name statements myfunc2 arrow param 심화 나머지 함수의 전개 인자 개수 cf restparams anonymous funcname restargs twoargs noargs param3 호이스팅 매개변수는 매개변수와 args 인자가 확장 console.log 제거 스코프 인자는 hi value 추후 greeting numbers no 있음 없다면 인자를 코드의 hello 가능 객체의 작성 권장 값으로 키워드 object key 요소를 변수 returnobject1 returnobject2 declaration noargs1 noargs2 spread 호이스팅되고 기본값으로 매개변수를 매개변수의 명시적으로 분리하거나 할당되므로 호이스팅의 객체와의 면에서는 배열과의 뿐이라면 생략하지 소괄호로 않으려면 위치해야 자료형에 정의에서 줄이라면 허용하여 개수가 대상에 본문의 선언만 속하며 없거나 역할이 예측할 장점이 전달될 펼치는 할당은 활용처 붙은 쉬움 압축 이름 진행 않음 parameter 매개변수가 개별적인 명확하게 문자열과 표현식에 함수와의 감싸야 관리가 누락된 사용을 선언식 엄격한 한다면 다름 받지 익명 funtion rest 스코프를 이루어짐 작성하지 추가하는 표현식이 다루기 입력한 항목을 수의 초과 실행 정의 parameters 가능성 불일치 시점에 유연성 매개 예측 expressions expression 마지막에 전달하는 구조와 가변 비해"
     },
     {
       "id": "til-vue-01-introduction-of-vue",
@@ -424,7 +446,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/01-introduction-of-vue.md",
       "excerpt": "Fronted Development · 웹사이트와 웹 애플리케이션의 사용자 인터페이스(UI)와 사용자 경험(UX)을 만들고 디자인하는 것",
       "chars": 10779,
-      "readMin": 11
+      "readMin": 11,
+      "keywords": "vue javascript ref csr html spa side application unwrap client ssr component frameworks 반응형 seo syntax expressions 렌더링 interpolation development bindings fronted raw 상태 attribute 주의 객체 temaplate 있음 text 업데이트 콧수염 template 필요한 ui 주의사항 구문 기본 dom 검색 사항 createapp 컴포넌트 템플릿에서 구조 생성 학습 참고 데이터 바인딩 로드 서버로부터 데이터만 cdn 사용자 이유 많아졌다 instance 애플리케이션의 때문 사용하여 최상위 directive 다운로드 직관적인 구문은 사용할 페이지 rendering vs 작동 방식 속성 기반으로 내에서 비동기적으로 기반 페이지를 필요 개발 애플리케이션 동적으로 표현식을 웹에서 나중에 재사용 측에서 템플릿 일반 클라이언트 가지고 이후 있어 object.id reactive 애플리케이션까지 angular 템플릿에서의 프로젝트부터 react 커뮤니티를 무언가를 지원하는 mpa 대규모 대화형 엔진에 곡선 엔진 콘텐츠를 함수 단일 가능한 구성 frontend backend 클라이언트는 새로고침이 개발하고 아키텍처 최소한의 문법을 경험 일이 적합 친구 애플리케이션은 google 선언적으로 변경되면 표현식은 평가할 읽는 가능 사용자가 자동으로 api 연결 코드 값을 framework 애플리케이션을 프레임워크 root 서버에서 msg 기반의 화면에 없기 조각"
     },
     {
       "id": "til-vue-basic-syntax",
@@ -437,7 +460,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/Basic%20Syntax.md",
       "excerpt": "v-bind with v-on · DOM을 기본 구성 요소 인스턴스의 데이터에 선언적으로 바인딩할 수 있는 HTML 기반 템플릿 구문을 사용",
       "chars": 25350,
-      "readMin": 31
+      "readMin": 31,
+      "keywords": "computed vue bind watch directive event modifiers ref style bindings show binding input js lifecycle template form ime attribute div button rendering 참고 반응형 주의 watchers 있음 속성 dom message html key 바인딩 의존하는 hooks 계산된 값을 원본 요소에 newvalue myurl id name javascript syntax 사용하여 cathy number 렌더링 dynamically properties oldvalue 감시하는 접두어 컴포넌트의 value 변경될 text 내부 데이터를 conditional handling id++ alice console.log 사용할 directives iscomplete setup model bella 예시 count list 배열을 click createapp todos 콧수염 method href 결과를 onmounted 특수 배열 구문 inline vue.js 동기화 restoftodos imagesrc onsubmit 의존된 index 사용해야 age 활용해 데이터가 built 값은 item reverse select todo 필터링 li 때문 데이터에 주의사항 데이터 때만 배열의 이미 적용 source 양방향 함께 기반으로 변수를 단계 입력 dynamicvalue inputtext1 inputtext2 onupdated todo.name handlers prevent deep say 남았다 보여요 감시 퇴근 인자 초기 요소 동적으로 우선순위 표현식을 값이 작성하는 data 항상 hello dynamicid shorthand handler guide modle"
     },
     {
       "id": "til-vue-props",
@@ -450,7 +474,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/Props.md",
       "excerpt": "부모 컴포넌트로부터 자식 컴포넌트로 데이터를 전달하는데 사용되는 속성 · 개요 · 동일한 사진 데이터가 한 화면에 다양한 위치에서 여러 번 출력될 때, 해당 페이지를 구성하는 컴포넌트가 여러개라면 사…",
       "chars": 13132,
-      "readMin": 21
+      "readMin": 21,
+      "keywords": "props emit 선언 script parentchild mymsg div parentchild.vue 이벤트 객체 parent.vue someevent template parent setup defineemits defineprops updatename parentgrandchild button 컴포넌트 my msg string message 정적 문법 event 발신 name 부모 events 이벤트를 수신 자식 args dynamic click parentgrandchild.vue emitargs 동적 전달 somecallback parentitem 이름 컴포넌트에서 password 참고 사용하여 email 문자열 components parentitem.vue buttonclick 발신한 타입에 console.log 인자 컴포넌트가 컴포넌트로 클릭 작성 camelcase kebab 내려 submit 업데이트 case number 유효성 component 컴포넌트의 활용 메서드 데이터 ref 추가 vue somecomponent dynamicprops getnumbers templage casing 수신했어요 부모에게 전달하기 보내기 부모는 변경 컴포넌트를 way 요소로 인자의 자식은 assets items 변경을 나뉨 정의 내부 이를 주의사항 방식이 속성의 되며 id 데이터를 app.vue 속성 static num 삭제 구현 있음 검사 update item 요청하는 템플릿 등록 app 모두 접근할 배열 방식으로 작성하는 권장 생성 type 하위 호출 사용자 요소를 변수 이유 console.warn myprop.name parernt.vue props.mymsg parentcomp submitform javascipt listening myprop.id emitting required item.id myfocus 컴포넌트로부터 컴포넌트에서만"
     },
     {
       "id": "til-vue-single-file-components",
@@ -463,7 +488,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/Single-File%20Components.md",
       "excerpt": "SFC, 컴포넌트의 템플릿, 로짓 및 스타일을 하나의 파일로 묶어낸 특수한 파일 형식 · (*.vue 파일) · 예시",
       "chars": 9225,
-      "readMin": 13
+      "readMin": 13,
+      "keywords": "vue dom sfc vite css components npm component project root scoped build script 스타일 public 컴포넌트의 template single src package 컴포넌트 file ref mycomponent app.vue lock.json virtual tool 파일 프로젝트의 모듈과 주제 참고 setup 의존성 빌드 최상위 index.html 생성 div 자식 스타일을 실제 element 모듈 앱의 mycomponent.vue bundler 활용 소스 추가 javascript html 작성하는 패키지 구조 onmounted 개발 button 파일을 있음 app 블록 vite.config.js jsconfig.json node_modules package.json scaffolding 번들러 컴포넌트에 프로젝트 코드를 h1 부모 count increment module 적용됨 node.js 의존성을 코드 포함 서버 권장 버전 설정 사용되는 자동으로 영향을 ui 관리 개발자가 템플릿 input icon.png 엘리먼트에 패키지들의 vue3 초기값은 도구를 세기의 점점 js 등록 구조를 사용하여 필요한 도구 설치 mounted 컴포넌트들을 개발자들이 스타일이 어려워짐 dev 도움을 부분만 성능을 파일은 포함할 메타 시트 형성 console.log 있게 main.js 프로젝트에서 레이아웃 조작을 h2 관계 api 내부 하위 자연스럽게 head 유지하는 msg 모듈을 변경된 이러한 이미지 있지만 파일로 동일한 역할 greeting click style 블록을"
     },
     {
       "id": "til-vue-state-management",
@@ -476,7 +502,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/State%20Management.md",
       "excerpt": "Vue 컴포넌트는 이미 반응형 상태를 관리하고 있음 (상태 === 데이터) · 컴포넌트 구조의 단순화 · '단방향 데이터 흐름'의 간단한 표현 ( 상태 -> 뷰 -> 기능 -> 상태 반복)",
       "chars": 16249,
-      "readMin": 15
+      "readMin": 15,
+      "keywords": "pinia state todo 상태 js store todos stores management usecounterstore 관리 ref deletetodo getters vue definestore addtodo counter todolistitem actions 컴포넌트 counter.js updatetodo todotext isdone computed increment doublecount todoform count 시점 library 참고 id storage plugin local 상태를 donetodoscount todo.text todolist todoid 액션 components app count.value++ 선택된 export props store.count todo.isdone todo.id 목차 있음 persistedstate count.value id++ 목록에서 delete 활용 인자로 사용자 main.js 기능 삭제 개발자 console.log 구성 참조 호출 데이터 애플리케이션의 반응형 정의 piniapluginpersistedstate store.doublecount todolistitem.vue store.addtodo createpinia createtodo app.use 적용하기 전달해 데이터를 작성 확인 등록 create text 속성을 도구 설치 usecountersotre emit 전달받은 관리의 라이브러리 프로젝트 project assets 브라우저의 클릭하면 공유할 계층 값을 컴포넌트는 상태의 할까 동일한 기능을 npm 버튼을 상태에 완료된 요소 컴포넌트에서 컴포넌트가 스타일 공식 update 반환 공유 실습 이후 직접 추가 활용해 메서드를 사용하는 유지 특정 index view 메서드 목록 key 속성 입력 todos.value.findindex formelem.value.reset store.donetodoscount todos.value.splice donetodos.length todos.value.push store.increment todos.value.map donttodoscount usecountersore todoform.vue todolist.vue"
     },
     {
       "id": "til-vue-vue-router",
@@ -489,7 +516,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/Vue%20Router.md",
       "excerpt": "네트워크에서 경로를 선택하는 프로세스 · 웹 애플리케이션에서 다른 페이지 간의 전환과 경로를 관리하는 기술 · SSR에서의 Routing",
       "chars": 16389,
-      "readMin": 22
+      "readMin": 22,
+      "keywords": "router route vue routerlink routes userview routing user url index.js name home component userview.vue path login h1 template 컴포넌트를 navigation 가드 div routerview homeview 컴포넌트 router.push loginview userposts posts 이동하기 라우트 id app.vue javascript 렌더링 userprofile guard named lazy userid profile 중첩된 h2 onbeforerouteupdate 라우터 정보가 이동하는 작성 views 경로를 onbeforerouteleave router.beforeeach isauthenticated beforeenter 라우트에 components createrouter 현재 페이지 console.log 페이지로 페이지를 이동 참고 이름을 활용 router.replace programmactic children location matching userhome loading gohome 컴포넌트로 이동할 에는 ref 사용자가 nested params 매개변수는 링크를 뒤로 사용해 등록 html 않고 basic 적용되는 경로가 가기 dynamic 로그인 생성 컴포넌트에서 컴포넌트가 컴포넌트의 것처럼 표현 redirect 폴더 위치 push 전역 userprofile.vue userposts.vue beforeeach userrouter 프로그래밍으로 answer 내비게이션을 이동시키기 되어있지 들어있음 로그인이 로드하지 상태라면 이동했을 처음으로 경로의 진입을 로직을 에서의 새로 이미 업데이트 로드 변화 처리 내에서 route.params.id userroute useroute history 프로그래밍적 아니라면 csr ssr 라우팅 선언적 것과 매칭 신규 인자 있음 실행되는 프로젝트 네비게이션 클릭하면"
     },
     {
       "id": "til-vue-vue-with-drf",
@@ -502,7 +530,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Vue/Vue%20with%20DRF.md",
       "excerpt": "메인 페이지 구현 · Article CR 구현 · DRF 프로젝트",
       "chars": 13104,
-      "readMin": 25
+      "readMin": 25,
+      "keywords": "cors 게시글 vue 응답 drf policy 출력 데이터 articleview axios 목록 작성 router script div routerlink headers template store err article views content 요청과 articles usecounterstore title 출처 label counter h1 프로젝트 origin articlelist getarticles onmounted setup ref 단일 와의 components article.id createview detailview 저장 id v1 definestore stores route 도메인 name usercounterstore articlelist.vue articlelistitem articleview.vue createview.vue detailview.vue createarticle model.trim textarea api_url 출처에서 br h5 확인 기본적인 사전 header counter.js persist console.log 준비 주석 api export catch url 전체 import.meta.env.base_url articlelistitem.vue createwebhistory article.content store.api_url res.data res 출처의 정책 해제 component 컴포넌트로 리소스를 install method 설정 article.title createrouter index.js history routes venv submit http path hr 설치 메인 form npm type 제목 내용 manage.py input localhost userouter sharing allow same 수식어를 아래에서 거절한 재수정 저희 python 요청을 route.params.id usecountersotre routerview userroute useroute access pinia 차단됨 h3 교차 서버 resource funtion 애플리케이션은 cross 가져온 가기 requirements.txt settings.py ajax 리소스에 nav 바인딩 자원에"
     },
     {
       "id": "til-django-authentication-system",
@@ -515,7 +544,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Authentication%20System.md",
       "excerpt": "HTTP · HTML 문서와 같은 리소스들을 가져올 수 있도록 해주는 규약 · 웹(WWW)에서 이루어지는 모든 데이터 교환의 기초",
       "chars": 14666,
-      "readMin": 23
+      "readMin": 23,
+      "keywords": "user session model login logout accounts django form authentication cookie request 회원 세션 custom 회원정보 context 로그인 수정 쿠키를 탈퇴 쿠키 articles redirect python system 모델을 사용자 data customuserchangeform 인증 customusercreationform authenticationform passwordchangeform userchangeform 인증된 가입 get_user_model index 서버에 form.is_valid request.post view.py id delete post 커스텀 usercreationform signup 저장 request.user 정보가 함께 form.save 회원가입 데이터를 views.py render update 로그아웃 쿠키에 만료 삭제 유저 django.contrib.auth 비밀번호 template 사용자의 서버는 전송 request.method 변경 과정 데이터 url csrf_token cf request.user.is_authenticated django.contrib.auth.forms update_session_auth_hash auth_logout auth_login 사용자에 쿠키에는 쿠키의 서버 built href 받는 있도록 기존 abstractuser 클라이언트와 모델로 사용할 요청 요청에 기본 상태 http 객체를 password user_pk 클라이언트가 도메인 속성 create login_required meta 상태가 유지할 서버가 설정 함수 클래스를 있음 정보 응답을 html 입력 클라이언트 작성된 이후 필드 change_password.html request.user.delete userchangeform.meta auth_user_model change_password request.methond accounts.user signup.html processors stateless useradmin cookies 비밀번호가 auth 대체하기 사용자만 세션과의 없어지기 유지되지 컨텍스트 대체한 비인증 인증에 재요청 저장해 정보는 쿠키는"
     },
     {
       "id": "til-django-drf-1",
@@ -528,7 +558,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/DRF_1.md",
       "excerpt": "두 소프트웨어가 서로 통신할 수 있게 하는 메커니즘 · 역할 : 복잡한 코드를 추상화하여 대신 사용할 수 있는 몇 가지 더 쉬운 구문을 제공",
       "chars": 8982,
-      "readMin": 15
+      "readMin": 15,
+      "keywords": "응답 serializer rest api 데이터 put json delete 자원의 post method drf response django articles modelserializer 행위 model http api_view article request articlelistserializer articleserializer serializer.data 표현 article_pk status crud 식별 pprint 확인 request.method single 게시글 responses views.py result restful view 수정 drf_1 python 삭제 article_detail serialization article_list serializers partial uri 요청 성공했을 programming framework interface 리소스에 서버를 data 서버의 생성 title 리소스를 application methods 설계 url content 서버에 자원 path 사전 기본적으로 조회 serializers.modelserializer status.http_400_bad_request serializer.is_valid serializer.errors serializer.save rest_framework serializers.py request.data serialized sample.py uniform 리소스의 경우는 article.objects.all resource domain 전송해야 구축할 준비된 article.objects.get models meta 응답하는 생성이 필드에 통합 제공하는 데이터를 작성 실제 urlpatterns requests urls.py fields server 입력 위한 migrate 리소스 지정된 만을 error 일종의 pk manage.py 목록을 주소를 환경 정의 end 나타냄 클래스 변환 서버 인자 쉽게 준비 함수 메서드 주소 name rest_framework.decoreators views.article_detatil articleserialize workspaces workspace clinet 분기처리 제공된 준비와 제공 진행 변경 구성 status.http_204_no_content rest_framework.response status.http_201_created"
     },
     {
       "id": "til-django-django-intro",
@@ -541,7 +572,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Django%20Intro.md",
       "excerpt": "Web application (web service) 개발 · 인터넷을 통해 사용자에게 제공되는 소프트웨어 프로그램을 구축하는 과정",
       "chars": 4532,
-      "readMin": 6
+      "readMin": 6,
+      "keywords": "django web framework application pattern 가상환경 응답 패키지 design venv 생성 폴더 articles 요청과 패턴 python 가상 서버 views 애플리케이션을 templates mtv view 목록 환경 request 프로젝트 설정 연결 pip 디자인 소프트웨어 manage.py ex 요청에 index.htlml 애플리케이션과 패키지가 mvc 설치된 관행 파일 안에 model gitignore backend 구조화하는 프로젝트와 ctrl 서버와의 루틴 template 클라이언트의 환경을 index requirements.txt mark 패턴의 활성화 url 상호작용 경로에 객체를 인터페이스 프로젝트의 애플리케이션의 git 대표적인 db 설치 관련된 사용하기 문제를 코드를 쉽게 개발 동일한 관리 사용자 페이지 startproject __init__.py views.index deactivate runserver firstpjt startapp tests.py apps.py asgi.py wsgi.py 가상환경에서 프로젝트마다 admir reder 가상환경은 상호작용할 설치시마다 인식하도록 존재해야만 커맨드라인 패키지에서 해결하는데 공유되지 관리자용 구성하자 기능이나 담당하며 동일하나 동작하며 비동기식 비즈니스 비활성화 설계에서 실행해야 인터넷을 작동되는 전달하며 전환하는 커뮤니티 함수에게 환성화된 off 개발할 결합해 뒤에서 명칭을 백엔드 보수할 앱들과 요소와 처리와 패턴과 형식화 환경에 환경은 환경의 끄기 따로 왔을 재현 다양한 있도록 controller activate admin.py frontend 데이터베이스와의 fronted scripts"
     },
     {
       "id": "til-django-form",
@@ -554,7 +586,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Form.md",
       "excerpt": "사용자로부터 데이터를 수집하고 처리하기 위한 강력하고 유연한 도구 · HTML form의 생성, 데이터 유효성 검사 및 처리를 쉽게 할 수 있도록 도움",
       "chars": 4243,
-      "readMin": 5
+      "readMin": 5,
+      "keywords": "form django modelform create http edit 다루기 유효성 articles articleform view update 로직 참고 검사를 요청 결합 request 함수 인스턴스 is_valid forms 입력 meta 키워드 context 검사 html input post forms.charfield modelfrom 수집하고 유효한지 인자이기 차이점을 데이터를 변경 article model forms.py exclude 출력되는 키워드를 기존 method 사용자로부터 과거 데이터가 수정 기능을 fields 사용자 생성 않은 instance render 위치한 값은 제출 함수의 db 게시글 에러 따른 변화 사용하지 속성을 도구 여부를 인자 제거 작성하는 url 적용 ex 속성 forms.modelform forms.form moelform new.html widgets widget 데이터인지에 에러메시지가 에러메시지를 차이점이었던 단순화하고 생성해주는 템플릿으로 강력하고 객체에는 고려해야 공통점과 구분하는 구조였던 메시지가 명시하지 문법적인 받기위해 생성해줘 실행하고 악의적인 않았지만 유효하지 저장하지 저장해야 정확하고 첫번째에 평가되고 감싸는 것들을 구현의 담기는 목적을 번째에 비정상 뿐이며 생략할 없었음 유효형 이거나 이유와 있는게 자동을 진행됨 문은 아닐 했을 제공 과정 처리 출력 form.is_valid request.post article.pk max_length form.save label 제약조건이 개발하는 관점으로 모델에서 접근하지 클래스로 파이썬의 필드에는 회원가입 공백을 과정과"
     },
     {
       "id": "til-django-model",
@@ -567,7 +600,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Model.md",
       "excerpt": "Django Model · DB의 테이블을 정의하고 데이터를 조작할 수 있는 기능들을 제공 · 테이블 구조를 설계하는 '청사진'",
       "chars": 3539,
-      "readMin": 4
+      "readMin": 4,
+      "keywords": "model admin migrations field 필드 site db migrate django migration 테이블 필드의 manage.py 참고 테이블의 모델 기본 클래스 최종 확인 설계도 명령어 python 제약 유형 값을 데이터베이스 datetimefield db.sqlite3 날짜시간을 설계도를 입력하지 제안하는 허용할지 기본값 파일 삭제 구조를 조건 파일들이 저장될 여부를 날짜 정의 테스트 생성 클래스를 파일이 확인하는 중요한 옵션 설정 생성된 현재 언어 작성한 결정 이미 작성 자동으로 주요 데이터가 수정 데이터의 않고 입력 django.db.models createsuperuser showmigrations integerfiled constraint floatfield sqlmigrate automatic charfield datefield filefield textfield timefield 선택사항이기 완료되었음을 작성되어있는 프레임워크의 데이터이기 등록해야만 복구하거나 설계할지에 쌓아가면서 작성하도록 전달되는지 진행하는데 강제하기 규칙이나 기능들을 기본값을 대화에서 동작하기 무시하고 반영하는 번역되어 상속받음 안됐는지 이어가기 입력하기 입력해야 제한사항 테이블이 하나이며 호환성이 가볍고 됐는지 되돌릴 등록된 보안상 상속을 열이나 자동의 청사진 코드만 표시가 게정 계정 나간 들에 유현 좋음 초안 제공 과정 구성 imagefield admin.py 데이터베이스에서 데이터베이스로 sqlite blank 유지하면서 최종적으로 프로젝트가 변경사항 비밀번호 설계하는 아무것도 존재하기 존재하며 출력되지 클래스는 터미널에 대화를 생겼을"
     },
     {
       "id": "til-django-orm-with-view",
@@ -580,7 +614,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/ORM%20with%20view.md",
       "excerpt": "Create 로직을 구현하기 위해 필요한 view 함수의 개수는? 2개 · 사용자 입력 데이터를 받을 페이지를 렌더링 : new · 사용자가 입력한 요청 데이터를 받아 DB에 저장 : create",
       "chars": 4348,
-      "readMin": 4
+      "readMin": 4,
+      "keywords": "http redirect create request methods update view 요청 status 데이터를 post code response 요청은 데이터 요청이 url 서버에 token 참고 db 캐싱 토큰 전송 api csrf 클라이언트가 orm 변경 브라우저 페이지를 사용자가 요청에 히스토리에 보내도록 요구하는 히스토리 수단이 위조 게시글 결과를 필요한 cache 보내야 인증 쿼리 django 있음 restful 개수는 이전에 입력한 method 응답하는 행동을 동일한 수정 구현하기 서버가 캐시 제한 삭제 페이지로 빠르게 서버는 받을 나타내는 렌더링 함수의 있기 동작을 로직을 원하는 받아 위해 저장 만드는 요청을 조회 작성 생성 특정 작업을 기존 때문 검색 메서드 역할 사용해 사용자 페이지 않고 함께 이유 입력 forbidden forgery 거절되었다는 북마크하거나 전달되었지만 클라이언트를 누락되었다 동작하도록 변경사항을 정상적이지 제어하는데 crsf 겉모습이 공격자가 공유하기 노출되어 디버깅에 디자인된 메모리나 받기위한 받아오는 요청하고 작성하고 적합하지 전송에는 제출하여 취약하게 확인할까 가하는 거절이 길이에 대량의 보안에 사람과 상에서 수행을 의도한 의미에 의지와 인자에 접근한 제한이 캐시를 캐시할 토큰을 한개로 확인을 후반기 공격 남음 남지 방어 수단 양의 특히"
     },
     {
       "id": "til-django-orm",
@@ -593,7 +628,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/ORM.md",
       "excerpt": "Object-Relational-Mapping · 객체 지향 프로그래밍 언어를 사용하여 호환되지 않는 유형의 시스템 간에 데이터를 변환하는 기술",
       "chars": 3059,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "queryset orm api view django 실습 조회 객체를 데이터를 save 참고 데이터베이스에 python 인스턴스 shell 메서드 데이터베이스 sql pip delete db querysets 변환되어 작성한다 create 매개변수와 데이터 객체 read 코드로 지향 호출 filter query 있음 install 다룰 update 일치하는 간에 게시글 주어진 모델 사용하는 이상의 전체 전달 multipleobjectsreturned dosenotexist extensions uniqueness 데이터베이스에게서 ipython lookups mapping 데이터베이스가 데이터로써 발생시키고 삭제하려는 시스템에 연습했던 우리에게 전달되며 종속되지 중간에서 쿼리문을 호출해야 호환되지 고유성 달라는 반환됨 생상성 쓰여진 안에서 에외를 이점을 쿼리를 보여 소통 코낼 행이 아닌 사용하여 처리 relational shell_plus exclude 프로그래밍의 인스턴스로 파이썬으로 프로젝트에 발생시킴 보장하는 조회에서 구문이 다르기 단일한 반환할 순회가 언어가 언어를 예외를 지정됨 지향적 찾으면 추상화 얻기 반환 직접 article.objects.all primary 데이터베이스의 freeze 소프트웨어가 삭제하는 클래스와 내장된 불러와 유형의 조건을 필터링 미침 저장 requirements.txt 테이블에 그룹화 일관된 특징을 활용할 측정 field crud 입력하는 활용하기 자료형 저장됨 코드가 갱신 찾을 해석 인스턴스를 개발자는 만들어진 테이블을 활용하여 객체로 변환하는 함수에서 영향을 특정한"
     },
     {
       "id": "til-django-rest-api",
@@ -606,7 +642,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/REST_API.md",
       "excerpt": "API (Application Programming Interface) · 두 소프트웨어가 서로 통신할 수 있게 하는 메커니즘 · 클라이언트-서버처럼 서로 다른 프로그램에서 요청과 응답을 받을 수 있…",
       "chars": 23419,
-      "readMin": 32
+      "readMin": 32,
+      "keywords": "api response 응답 데이터 request http status articles drf model rest serializer article python articleserializer 댓글 django comment serializer.data api_view commentserializer serializers.modelserializer serialization 게시글 복잡한 request.method meta fields articlelistserializer put raise_exception 자원의 methods view modelserializer comments uri 표현 article_pk delete post serializers.py 역참조 views.py read_only_fields read_only cf 단일 __all__ method path url 자원 조회 필드 재구성 확인 json pk models request.data serializers identifier uniform 문서화 위한 article.objects.all resource schema 응답하기 commentdetailserializer swagger redoc 통합 urlpatterns 식별자 유효성 serializer.save article_list pprint 작성 data 구성 article.objects.get 전용 comment_set comment_pk oas 목록 rest_framework responses partial 검사에서 읽기 권장 manage.py content result 서버에 restful 응답하는 페이지 함수 get_object_or_404 get_list_or_404 comment_count openapi 정의 title 리소스를 설계 데이터를 status.http_400_bad_request status.http_204_no_content status.http_201_created serializer.is_valid serializer.errors article_detail relation codes 직렬화 제공하는 요청 활용 name loaddata 올바르게 orm 준비된 방식 입력 해당 기본적으로 모델 변경 삭제 articles.json framework fixtures query 리소스에 서버를 필드에 예외 외래 서버 인자 코드를 server source"
     },
     {
       "id": "til-django-static-files",
@@ -619,7 +656,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Static%20files.md",
       "excerpt": "정적 파일 · 서버 측에서 변경되지 않고 고정적으로 제공되는 파일(이미지, JS, CSS 파일 등) · 기본 경로 : app폴더/static/",
       "chars": 2770,
-      "readMin": 4
+      "readMin": 4,
+      "keywords": "files static 이미지 업로드 경로 media 파일의 파일 참고 media_url 추가 url media_root 정적 미디어 tag basemodelform static_url 이미지를 imagefield 파일을 modelform 확인 경로에 설정 파일에 article.image.url article.image upload_to enctype pillow 속성을 번째 문자열이 img 생성자 사용해 제공되는 배치 위치 제공 pip 있도록 manage.py db 인자로 상위 form 클래스 작성 articles 기본 수정 실제 속성 setting.media_root setting.media_url staticfiles_dirs request.files setting.py uploaded 라이브러리가 고정적으로 디렉토리의 업로드하는 업로드하지 제공하려면 게시물은 업로드에 위치하는 정적파일 준비사항 파일이나 경우만 받도록 아니기 인자인 자체가 외에 python 아닌 blank 디렉토리 변경되지 제공하기 파일들이 alt 없이도 작성해 저장될 freeze 사용하려면 설정되어 응답하기 참조하기 경로가 경로는 아니며 출력할 얻을 저장 requirements.txt makemigrations migration 템플릿을 dtl 로만 절대 endif 제약 위한 필요 argument migrate built 정의하는 처리하기 웹에서 에는 있음 install detail load 저장되는 참조하는 추가적인 함수에서 객체가 위치한 위함 update 요청하는 src 측에서 폴더 user 렌더링 요청에 임의의 함수의 필드 사용해야 게시글 목록을 요소에 작성한 작성할 주소를 js 받기"
     },
     {
       "id": "til-django-template-urls",
@@ -632,7 +670,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Django/Template%26URLs.md",
       "excerpt": "Django Template system · 데이터 표현을 제어하면서, 표현과 관련된 부분을 담당 · Django Template Language (DTL)",
       "chars": 4299,
-      "readMin": 5
+      "readMin": 5,
+      "keywords": "url template form patterns django 상속 템플릿 naming urls system 이름 공간 html tag 함수의 dtl 데이터를 속성 템플릿이 action 지정 하위 활용 variable 입력 변화 catch 템플릿을 view 인자를 name element 일치하는 로직 key 변수 skeleton filters throw tags http path 인자로 app app_name include routing naver 템플릿의 articles 재정의 태그가 method pages 딕셔너리 문제점 보내는 패턴의 뿐만 앱의 일부 할까 속성에 이름과 input 제공 built 정의하는 지정하는 서버로 있음 사용자의 이름이 남은 핵심 데이터는 데이터에 표기 주소를 상위 정의 페이지의 이름을 자식 request 변수를 요청을 포함 아니라 접근할 작성 기존 사용자가 연결 데이터가 사용자 가지 전달 dispatcher converter mappting extends 이름만으로는 공통요소를 마지막으로 상황이라면 작성되어야 제어하면서 포함시키는 확장한다는 fake thrw 가능하며 구성되며 기억하면 매핑하는 문자열은 변경됨에 변수명이 부분까지 사용하게 수행하여 요청할지 입력하고 작성하며 잘라내고 정의해서 제출했을 중복되고 지어주면 같거나 구분됨 나가야 목적지 받기도 보내짐 부분이 분리할 분배기 붙이는 붙이자 세번째 시작과 않을까 앱들의 일부만 일부에 입엵한 작성법 전송한"
     },
     {
       "id": "til-db-m-to-n",
@@ -645,7 +684,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Database/M_To_N.md",
       "excerpt": "한 테이블의 0개 이상의 레코드가 다른 테이블의 0개 이상의 레코드와 관련된 경우 · 양 쪽 모두에서 N:1 관계를 가짐 · M:N 관계 주요 사항",
       "chars": 10289,
-      "readMin": 12
+      "readMin": 12,
+      "keywords": "manytomanyfield 예약 환자 doctor1 doctor python 모델 의사 patient patient1 name patient2 models.model reservation 생성 models.manytomanyfield models.textfield 좋아요 user models.foreignkey models.cascade on_delete 관계 article 진료 self 역참조 models.datetimefield related_name __str__ settings.auth_user_model 의사와 작성 models.py articles 중개 관계를 request.user 설정 목록 기능 patiend.objects.create patient.objects.create doctor.objects.create user.article_set like_users hospitals patiend1 doctors self.pk allie carol duke 예약한 의사의 취소 구현 자동으로 self.name likes 모델의 유저가 자신이 필드 정보 작성한 relationships auto_now_add options target 예시로 추가 조회 모델을 연습 확인 이상의 manager source argument 인스턴스를 doctor1.reservation_set.all doctor1.patient_set.remove reservation.objects.create doctor1.patient_set.all patient2.doctors.remove patient1.doctors.all models.charfield through_defaults self.patiend_id self.doctor_id doctor2 patiend symptom remove clas 의사에게 모델에 예약된 환자가 대칭 명과 변경 게시글 article.like_users.all symmetrical created_at max_length updated_at friends 좋아요한 auto_now 취소하기 매니저 article_pk migration 테이블의 자신의 대표 외래 통한 게시글을 유저 title 이제는 삭제 가짐 content 이전 찾기 제거 index 동일한 객체를 가지 가능 patiend1.reservation_set.all doctor1.patiend_set.add doctor.patient_set.all patient1.doctors.add patient2.doctors.add patient2.doctors.all user.article_set.all doctor.patients.all article.like_users user.like_articles reservation1.save like_articles reservation1 article_set"
     },
     {
       "id": "til-db-m-to-1",
@@ -658,7 +698,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Database/M_to_1.md",
       "excerpt": "한 테이블의 0개 이상의 레코드가 다른 테이블의 레코드 한 개와 관련된 관계 · 0개 이상(N)의 댓글은 1개의 게시글에 작성될 수 있다.",
       "chars": 3909,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "댓글 comment on_delete article 모델 foreignkey 역참조 외래 관계 무결성 구현 출력 related 데이터 save admin manager site commit 정의 create detail 참조하는 commentform view 관계에서 필드 relationships read 삭제 테이블의 게시글의 콘텐츠 대체 pk url delete 관계를 댓글의 등록 모델에서 모델이 조회하는 클래스의 참조 사용자로부터 모델을 이름은 데이터베이스에 생성됨 입력 함수에서 인자를 객체 데이터는 연결된 클래스 작성하는 저장된 데이터의 article.comment_ser.all comment.article comments_create views.detail cascade empty 단수형으로 삭제되도록 인스턴스만 참조하거나 _set sace 객체들에 객체들을 부모객체 사용했던 살펴보면 외래키를 정확성을 출력에서 키워드가 필드이기 don 객체도 댓글은 댓글이 돼야함 등록해 모델명 보내지 안정성 외래키 작성될 제외된 강화 갯수 됐을 시에 확보 이름 값이 아닌 필요한 데이터베이스에서 물리적으로 매니저를 보장하는 사용되고 생성되는 유효성을 조정하여 출력되지 관계에 관계의 레코드 신뢰성 위치와 입력이 정확성 조회할 참조가 참조된 필드가 필드로 상대 지를 키는 models.foreignkey models.cascade models.model 게시글에 레코드가 방법으로 설정하는 정의하지 클래스가 매니저 중요성 개와 저장 queryset objects 가능하지만 관계없이 유지하는 dtl 정보가 조정 키로 데이터를"
     },
     {
       "id": "til-db-m-to-n-2",
@@ -671,7 +712,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Database/M_to_N_2.md",
       "excerpt": "각 회원의 개인 프로필 페이지에 팔로우 기능을 구현하기 위해 프로필 페이지를 먼저 구현하기 · url 작성 · view 함수 작성",
       "chars": 4461,
-      "readMin": 9
+      "readMin": 9,
+      "keywords": "프로필 팔로우 fixtures accounts loaddata dumpdata div profile 모델 user h2 request.user person person.username follow username 팔로워 작성 manage.py 관계 article 페이지 기능 m_to_n_2 구현 person.followers.all profile.html app_name 팔로잉 url get_user_model user_pk endfor hr python comment load 버튼 modelname 게시글 request user.objects.get article.title comments.json followings loaddate 데이터베이스로 데이터 중개 articles.json 댓글 확인 urlpatterns urls.py length endif 구현하기 추출 key context href views.py h1 설정 submit 테이블 path 작성한 django form 초기 데이터를 이상의 value type view name input person.like_articles.all person.article_set.all person.comment_set.all article.user.username person.following.all comment.content filename.jsone filename.json views.profile views.follow users.json dumpadata follewers loaddmata user.json 입력되었는지 관계에서는 생성해두기 실행한다면 팔로우하는 바뀌어도 생각하기 사람들 상대방 서정할 순간이 없으나 유저의 회원은 회원의 나는 님의 정한 진행 person.followers.remove models.manytomanyfield person.followers.add django.contrib.auth manytomanyfield user.username abstractuser article.user related_name symmetrical followers person.pk unfollow 데이터베이스를 되어있음 방향으로 사전준비 실행하지 언팔로우 좋아요한 관계에 만들지 작성자 중요할 회원과 개인 완성 편한 데이터베이스의 프로젝트에서 불러오기 입장에서 순으로 준비된 채우는 상관 알고 앱을"
     },
     {
       "id": "til-db-sql",
@@ -684,7 +726,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Database/SQL.md",
       "excerpt": "체계적인 데이터 모음 · 저장이나 처리에 효율적인 형태로 변환된 정보 · 데이터를 (구조적) 저장하고 조작 (CRUD)",
       "chars": 7965,
-      "readMin": 11
+      "readMin": 11,
+      "keywords": "table alter data database join sql 데이터 select table_name delete modifying queries tables rdbms drop update sqlite 테이블 insert create column autoincreament constraints filtering grouping querying joining sorting group 레코드를 조회 relational keyword 레코드 필드 statement management system 테이블의 fields multi single 필드에 데이터베이스 rename limit 지정 타입 값을 테이블에서 고유한 primary 키워드 관계 이후 order 역할 key column_name realtional integer managin clause having insear pragma dbms avg 집계 데이터를 statements operator c1 c2 안에 간의 값이 이상의 제약 저장하고 정수 필드를 함께 milliseconds avg0fminute select_list table_a.pk table_b.fk data_type row_count statemant wildcards composer distinct foreign table_b bytes 선택하려는 일치하는지 desc 레코드에 테이블과 asc son 관계형 그룹에 끝나는 출력명 cn 괄호 절을 확인 변경 삭제 특정 조건 condition 데이터베이스를 오름차순 schema 작성하지 조회하는 논리적 조건을 외래 목록 inner left 식별 가지 이름 테이블을 효율적인 관리를 제한 소프트웨어 관리하는 연산자 모음 수를 사용하여 count 일치하는 오른쪽 조작 하면 반환 가능 default 나타내는"
     },
     {
       "id": "til-git-git-branch",
@@ -697,7 +740,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Git/Git_Branch.md",
       "excerpt": "나뭇가지처럼 여러 갈래로 작업 공간을 나누어 독립적으로 작업할 수 있도록 도와주는 Git의 도구 · Branch 장점 · 독립된 개발 환경을 형성하기 때문에 원본(master)에 대해 안전",
       "chars": 10143,
-      "readMin": 13
+      "readMin": 13,
+      "keywords": "git branch merge commit master hotfix 브랜치 add 병합 switch pull login head workflow 브랜치로 브랜치를 원격 생성 작성 브랜치의 c2 feature 이동 practice oneline touch article.txt c3 c4 저장소를 수신 log way 원본 최신 삭제 확인 request 이전 repository forward 브랜치에서 fast 브랜치가 브랜치는 pr 작업 fork c1 기능 가능 현재 requests 가리키는 저장소에 완료된 버전 upstream 병합하는 저장소의 c5 복제 팀원 mkdir 실습 사전 origin init 충돌 하지 명령어 있음 cd 반영 준비 github code 전환 확인하기 공간을 ssafy.txt additor 병합하려는 브랜치와 소유권을 소유권이 저장소와 충돌하는 병합된 복제된 이동은 충돌을 팀장의 노란 팀장 구현 compare clone 변경사항 브랜치에 로컬 graph 이동시키는 내용이 wq 독립적인 생성하기 bin 나누어 버전을 에러가 화살표 내가 수정 상태 ex 진행 파일 파일이 클릭 변경 영향을 내용 만들기 하면 push 표기 방식 create 이름을 위해 model 일반적으로 사용자가 주의사항 동일한 url 상태를 목록 않고 이유 입력 test_login.txt collaborators assigness conflict braqnch command forking merging"
     },
     {
       "id": "til-git-87b23796",
@@ -710,7 +754,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Git/commit%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0.md",
       "excerpt": "message 수정하기 · commit 전체 수정 · 명령문",
       "chars": 359,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "commit 수정하기 message 수정 전체 amend 명령문 wq git 아니라 수정본 실수한 올리는 바뀌는 옮기기 새로운 staging area 올리기 이름만 작성 추가로 가짐 만들어 id"
     },
     {
       "id": "til-git-6c586056",
@@ -723,7 +768,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Git/git%EA%B8%B0%EB%B3%B8%EC%82%AC%EC%9A%A9%EB%B2%95.md",
       "excerpt": "상위 폴더는 ..으로 · 파일 생성 · .txt = 문서 파일",
       "chars": 318,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "삭제 생성 이동 위치 사용법 파일 git 문서명 rm 파일명 폴더 기본 txt 폴더는 폴더명 mkdir 마크다운 md touch py cd 파이썬 문서 상위"
     },
     {
       "id": "til-git-0c84e450",
@@ -736,7 +782,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Git/git%EB%90%98%EB%8F%8C%EB%A6%AC%EA%B8%B0.md",
       "excerpt": "commit id는 4자리 이상부터 인식 가능 · 없었던 일로만 처리되고 commit이 사라지는 건 아님 · 여러 커밋 한번에 실행 취소",
       "chars": 1294,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "git commit revert 되돌리기 reset staging area 전으로 working drectory 파일 재설정 수정 내용 모드 이름 설정 id restore 남김 파일명 wq 명령 no 입력 reflog staged mixed rever 상태에서만 d338 hard soft 복구가능 사라지는 올리려면 이상부터 처리되고 남기지 쓰려면 안하고 없었던 열려면 일로만 편집기 directory cached 조회하여 esc 기록을 나가기 rm 에만 인식 커밋 edit 위험 공백 복구 message 저장소에 자리 기본 존재하는 취소 한번에 범위 아님 옵션 자동 가능 불가능 지정 key 않음 없는 실행 저장"
     },
     {
       "id": "til-git-ec7a85e0",
@@ -749,7 +796,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Git/git%EC%83%9D%EC%84%B1%EC%A0%80%EC%9E%A5.md",
       "excerpt": "git init부터 add·commit, 원격 저장소 연결과 push, clone, pull까지 기본 명령어 정리",
       "chars": 433,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "git commit 생성 로컬 올리기 github 복사 받기 업데이트 origin master status add 저장 주소 oneline remote clone pull init push 이름"
     },
     {
       "id": "til-web-bootstrap",
@@ -762,7 +810,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Web/Bootstrap.md",
       "excerpt": "CSS 프론트엔드 프레임워크 (Toolkit) · 미리 만들어진 다양한 디자인 요소들을 제공하여 웹 사이트 빠르고 쉽게 개발 가능 · 사용해보기",
       "chars": 2857,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "bootstrap css semantic reset 가이드 스타일을 스타일 web cdn 콘텐츠를 html colors 활용 js 색상 요소에 text 높임 background 빠르고 inline 방법론 일관된 이름으로 제공하여 요소 분리 브라우저는 element 서버에 미리 표현하는 파일을 기준으로 클래스 list 페이지 bootstrap.css normalize.css bootstrap.js introduction brootstrap reboot.css stylesheet typography normalize compiled delivery download elements headings buttons section spacing toolkit alerts badges navbar 브라우저마다 의미론적으로 agent aside oocss 가이드라인 개발자에겐 레이아웃이 상이하다는 역할이지만 웹사이트를 재설정하는 지리적으로 컨테이너로 컨테이너에 컨테이너와 파일명으로 효율적이고 docs 가능성을 둘러싸는 드롭다운 만들어야 배경색과 불러와서 시작하자 요소들에 의존적인 재배치할 저장해서 적용하여 홈페이지 각자의 거리를 규칙이 로딩에 문제는 보이게 쉽도록 스킨을 시키는 압축된 온라인 이외에 일련의 자체적 제목이 지리적 차이가 거임 골치 깨는 눈에 띄는 스킨 아픈 저굥 줄여 크고 다양한 oriented heading include network footer cards quick 사용해보기 구조화된 다운로드 사이트의 스타일이 안전하게 용이하게 적용하는 접근법을 개발을 똑같은 모양과 버튼의 보수가 서버와 속도를 의미를 전송할 지향적 하나가 한다면 배경 본문 원칙 접속"
     },
     {
       "id": "til-web-css-box-model",
@@ -775,7 +824,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Web/CSS%20Box%20Model.md",
       "excerpt": "타입, 표시 타입, 구성 요소 · position, flexbox · 웹 페이지의 모든 HTML 요소를 감사는 사각형 상자 모델",
       "chars": 6573,
-      "readMin": 7
+      "readMin": 7,
+      "keywords": "flex box css layout item margin width padding 요소를 속성 normal display 요소가 inline 조정 flow border wrap 배치 bottom 교차 요소 속성을 레이아웃 크기 right relative sticky basis 축을 타입 left 요소의 top model flexbox 박스 height 방향 index 지정 이동 container block main fixed axis grow 차지하는 박스와 주위에 행으로 축의 static 따라 content align 방향으로 분배 cross 배치하는 속성으로 크기를 공백 위치를 사용하여 태그 않음 부모 사이의 공간을 justify auto 넘어가지 요소들이 임계점에 밀어낼 없어짐 쌓임 기준으로 정렬 sizing 시작하여 지정하지 래핑 상자 없음 position items 문서에서 공간이 설정된 행에 값을 위치가 화면에 시작 기본 start 속성이 콘텐츠 대체 흐름 self 반응형 영향을 한번에 구성 새로운 대표적인 인해 페이지의 end 자식 특징 제거 type 때문 표시 항상 사용해 html 않고 가능 direction absolute viewport borders fustify margins revers shrink 페이지에서의 고정되어야 디바이스와 배치될지를 상자로부터 스크롤해도 적용되지만 컨테이너의 blck 공간조차 기본값은 기본값인 나열되는 도달하기 동작하여 배치할지 부모보다 부여되지"
     },
     {
       "id": "til-web-responsive-web",
@@ -788,7 +838,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Web/Responsive%20Web.md",
       "excerpt": "웹 페이지의 레이아웃을 조정하는 데 사용되는 12개의 컬럼으로 구성된 시스템 · 왜 12개일까? · 약수가 많음 (1, 2, 3, 4, 6, 12)",
       "chars": 2944,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "grid system breakpoints col layout ux css ui responsive bootstrap 종합 row 레이아웃 정리 web column 사용됐는지 생각해보기 cols 기술이 디자인 md 화면 프로토타입 분기점 lg sm xl 여백 향기 안에 offset 컬럼 적절하게 분야 유저 다양한 반응형 설계 영역 user 실습 개의 위해서는 페이지를 개발 역할 실제 사용자 ex 시스템 experience gutters nesting gutter 디자인보다는 디자이너의 보완적이며 최적화하기 개선하고 기기에서 기술들은 기획자의 녹여내는 데스크탑 만족도를 박스마다 배치하기 사람들의 사람들이 서비스와 시나리오 어디서든 이상으로 장단점을 적절하고 전체적인 정리해서 정확하게 제품이나 크기에서 atm ros xxl 개일까 경험과 너비에 느끼는 동작이 리모컨 리서치 마음과 백화점 산출물 약수가 이들은 적당히 제품에 종류나 지원해 커지면 컬럼과 컬럼에 컴터가 화면이 xs 러쉬 상쇄 예쁜 음악 있도록 flexbox padding design footer margin cards 상호작용을 가능하게 개발하고 디바이스 디자인과 작동하는 조정하는 컨텐츠를 편리하게 경험이 기능이 달라짐 변경됨 생각을 영역이 최적의 태블릿 정제 position 레이아웃을 효과적으로 디자인을 box 모바일 설정된 적합한 특성과 고려 너비 많음 쉽고 중첩 따라"
     },
     {
       "id": "til-web-web",
@@ -801,7 +852,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Web/Web.md",
       "excerpt": "World Wide Web : 인터넷으로 연결된 컴퓨터들이 정보를 공유하는 거대한 정보 공간 · Web : Web site, Web appliation 등을 통해 사용자들이 정보를 검색하고 상호 작용…",
       "chars": 3519,
-      "readMin": 4
+      "readMin": 4,
+      "keywords": "web html 웹이란 스타일링 구조화 css 요소 속성 닫는 상속 스타일 태그 선택자 text style site 언어 importance hypertext markup 작성 페이지의 alt 문서의 의미를 적용할 시트 structure language position 표시되는 box 문서에 inline img 요소는 page 이용하여 요소를 ex 사이에 내용을 h1 src 텍스트 하면 하나의 https 콘텐츠를 요소에 공간 안에 구조를 구성하는 나타냄 존재 값으로 위한 사용자가 목적 제공하는 id 전체 www.google.com combinators specificity appliation attributes paragraphs sample.png cascading important selectors cascadel empahsis external internal opacity images 메타데이터를 사용자들에게 emmet sheet 랜덤이미지 상호연결성 인터넷으로 제목이라는 컴퓨터들이 attr wide 공백으로 나타내고 내용으로 따옴표롤 명시도가 명시하는 문서라는 부여하는 비선형성 선택자가 선택하기 속성들이 슬래시가 제목으로 조절하기 즐겨찾기 art f12 tab 거대한 결합자 계단식 공백이 구분함 나오는 맞도록 명시도 문서가 문서로 선언을 속성별 요소만 인라인 적용될 적용을 주도적 크게만 태그도 태그에 하나는 확인할 활용됨 ol 모인 별로 수록 싶을 싶지 쓰면 여는 열고 열림 커짐 정보를 picsum.photos visibility markdown heading bottom chrome"
     },
     {
       "id": "til-algo1-f8872d91",
@@ -814,7 +866,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/2%EC%B0%A8%EC%9B%90%20%EB%B0%B0%EC%97%B4.md",
       "excerpt": "행 우선 순회 · 열 우선 순회 · 지그재그 순회",
       "chars": 2576,
-      "readMin": 4
+      "readMin": 4,
+      "keywords": "차원 range 배열 arr nj ni 순회 좌표 di dj int list input sum_num total 우선 연습문제 행렬 split result count test_case 연산자와 지그재그 델타를 전치 행의 map 배열의 구하기 부분집합 원소에 열의 이용한 array 비트 선언 len 연산 탐색 수행 인접원소의 묶어놓은 문제에서 상하좌우 실존하는 인덱스면 인접원소 좌표에서 abs nxn 대각선 원소와 차원에 델타 차의 print 대해 필요한 arrary 탐색하는 다차원 방향의 방향 t+1 인접 유효한 원소의 이상의 index 요소를 따라 저장"
     },
     {
       "id": "til-algo1-bfs",
@@ -827,7 +880,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/BFS.md",
       "excerpt": "BFS는 그래프나 트리를 탐색하는 알고리즘 · 시작 노드에서 가까운 노드부터 차례대로 탐색 · 같은 레벨의 모든 노드를 탐색한 후 다음 레벨로 넘어감",
       "chars": 2349,
-      "readMin": 4
+      "readMin": 4,
+      "keywords": "bfs 방문 인접 visited 탐색 노드를 노드 정점 체크 인큐 v2 예제 v1 큐에 차원 q.append adj_l adj_m 방문하지 시작점 arr 표현 range 넣고 구현 split map 너비 않은 방문한 int queue 그래프 시작 input q.pop 노드부터 표시를 디큐 개념 우선 인접리스트 방문표시 시작정점 v+1 노드와 방향이 번부터 큐가 append 연결되어 간선 순서 가까운 생성 print 노드의 사용하여 과정 순서대로 마지막 표시 list 노드로부터의 인큐되었음을 남아있으면 코드에서는 그래프나 노드라면 되었음을 비어있지 여기까지 인접행렬 인큐되지 꺼내며 레벨로 큐에서 탐색한 행렬을 간성 거리 꺼낸 할일 반복 자료구조를 rear 노드에서 정점에서 탐색하는 꺼낸다 넘어감 인접한 정점이 큐는 없는 현재 개의 그래프를 선입선출 노드에 레벨의 순으로 있음을 탐색할 front 결과적으로 과정을 트리를 fifo 리스트를 차례대로 아직 있고 동안 의미 않도록 이미 있으면 여부를 연결된 방식으로 때까지 알고리즘 상태를 관리 정보 대해 동작 출력 추가 모두 확인"
     },
     {
       "id": "til-algo1-dp",
@@ -840,7 +894,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/DP.md",
       "excerpt": "Dynamic Programming : 최적화 문제를 해결하는 알고리즘 · 먼저 입력 크기가 작은 부분 문제들을 모두 해결 · 그 해들을 이용하여 보다 큰 크기의 부분 문제들을 해결",
       "chars": 2615,
-      "readMin": 4
+      "readMin": 4,
+      "keywords": "dp 피보나치 dfs 깊이우선탐색 계획 부분 알고리즘 동적 adjl visited 적용 해결 range v2 탐색 v1 break 문제의 문제들을 우선 arr fibo 시작정점 구조는 재귀적 문제를 문제로 정점을 깊이 int 연결 append 테이블에 방문 정보 first 이용하여 크기의 input print search 테이블을 split stack 남은 수를 push map 계산 받기 방식 end 없으면 표시 작은 입력 iterative recursive breadth 비선형구조인 depth 답으로부터 오베헤드가 인접정점이 정점개수와 갈리길의 갈림길을 갈림길이 그래프로 끝냈으면 되돌아갈 문제부터 발생하기 방문안한 번부터인 빠짐없이 스택생성 인접하고 정점개수 탐색종료 l+1 걸리지 것보다 구하여 꺼내서 나누는 만났던 면에서 반복적 없어서 입력의 해들을 문제 memoization 되돌아가서 최종적으로 방문표시 스택에서 v+1 막히면 옮기기 정점의 표현된 곳이 답을 최적 해를 stack.append stack.pop 검색하는 만들어서 정점으로 후입선출 스택을 tc 너비 분할 얻을 중요 programming 구현하는 해결하는 bfs n+1 t+1 구조로 구조의 크기가 효율적 일을 사용하는 dynamic 리스트를 마지막에 있으므로 방문한 자료를 정점 top 구조에 그래프 내부에 받을 원래 초기화 최적화 이전 주어진 바로 상위"
     },
     {
       "id": "til-algo1-3811e1f7",
@@ -853,7 +908,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EA%B2%80%EC%83%89.md",
       "excerpt": "Sequential Search : 일렬로 되어 있는 자료를 순서대로 검색하는 방법 · 정렬되어 있지 않은 경우 · 첫 번째 원소부터 순서대로 검색 대상과 키 값이 같은 원소가 있는지 비교",
       "chars": 2337,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "검색 arr 이진 순차 정렬 min_index min_idx 선택 검색을 selection_sort 원소를 비교 원소의 연습문제 range 복잡도 기준위치로 비교회수가 정렬되어 i+1 결정됨 주어진 len 원소부터 검색의 자료가 자료에 찾고자 위치를 번째 정렬된 되어 시간 순서에 원소가 자료를 찾는 찾을 평균 search 값과 값이 순서대로 작은 key 않은 위치 sequential selection 검색하면서 자료구조의 자료에서의 결정하고 교환한다 기준위치 되어있다 시작점과 정렬대상 종료점을 줄어든다 진행하는 차레대로 최소값을 최솟값을 구간에 대상과 대상을 번째로 살펴본 셀렉션 일렬로 자료들 정하고 찾는다 최솟값 회솟값 회수가 가정 앞서 피교 회수 print 대해 반복 오름차순으로 가운데에 것이므로 대상으로 삽입이나 정렬되지 못하면 반으로 범위의 삭제가 실패를 없다는 정렬이 찾으면 실패 여야 찾지 select sort 검색하는 비교하여 상태에서 선택하여 구간의 원소에 자료의 작업이 적용한 항목의 실시 있지 따라 값을 순차적으로 리스트의 발생했을 유지하는 인덱스는 n+1 값보다 구조로 대상의 제외한 중에서 연습 binary 알고리즘을 리스트를 마지막에 이용하여 있으므로 재귀 크면 start 나머지 교환 나중에 상태로 위치한 남은 앞에 크기 있는지 값의 종료 데이터베이스"
     },
     {
       "id": "til-algo1-6b550ee0",
@@ -866,7 +922,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EA%B3%84%EC%82%B0%EA%B8%B0.md",
       "excerpt": "중위표기법 (infix notation) · 연산자를 피연산자의 가운데 표기하는 방법 A+B · 후위표기법 (postfix notation)",
       "chars": 414,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "계산 계산기 수식 표기법 표기법의 수식을 표기하는 후위 연산자를 notation 문자열 postfix infix 중위표기법 표기법으로 후위표기법 a+b ab+ 가운데 피연산자의 피연산자 스택을 이용 중위 이용하여 뒤에 스택 변경"
     },
     {
       "id": "til-algo1-3fa34ab7",
@@ -879,7 +936,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EB%AC%B8%EC%9E%90%EC%97%B4.md",
       "excerpt": "코드체계 : 영어가 대소문자 합쳐서 52자 이므로 6(64가지)비트면 모두 표현 가능 · 출력 가능 아스키 문자 (32~126) · 확장 아스키 : 표준 문자 이외의 악센트, 도형, 특수 문자, 특수…",
       "chars": 318,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "표현 문자의 문자 아스키 특수 문자열 표준 character 유니코드도 코드체계 chr ord 구분은 다국어 단위임 부가적 분류됨 비트면 악센트 영어가 적당한 합쳐서 도형 이게 인데 byte 대소문자 이외의 인코딩 확장 유니코드 이므로 기호 bit 처리를 가능 있으면 외부 주소 가지 출력 모두 위한 필요"
     },
     {
       "id": "til-algo1-991ed038",
@@ -892,7 +950,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EB%B0%B0%EC%97%B4%EA%B3%BC%20%EC%A0%95%EB%A0%AC.md",
       "excerpt": "일정한 자료형의 변수들을 하나의 이름으로 열거하여 사용하는 자료구조 · 필요성 · 프로그램 내에서 여러 개의 변수가 필요할 때",
       "chars": 3510,
-      "readMin": 5
+      "readMin": 5,
+      "keywords": "정렬 arr baby gin 카운팅 counts 배열 game 이어지는 data 리스트 숫자 range 만들기 max_v min_v temp j+1 카드가 장의 개수 배열과 경우의 int num input 선언 triplet 누적개수 정렬하는 npr 번호면 해답을 세기 단계 tc 순열 idx run 까지의 원소가 개씩 list 이라고 자료를 개를 원소 print 복잡도 검사 수를 count 완전 인덱스 최대 map 왼쪽 마지막 일반적으로 이상의 작업을 선택 알고리즘 가능 permutation exaustive generate 기법이라고도 테스트케이스 근시안저긴 나열해보고 숫자까지의 재배열하는 카운트들을 할당하려면 거스롬돈 검색으로 구간에서 구현하면 떠오르는 머릿속에 변수로는 선언으로 열거하여 저장하라 접근한여 정렬된다 최적해를 카드에서 테스트한 표기하며 해법으로 n+k npn r+1 값부터 개선을 기준이 누적합 다수의 도출한 뒤에는 바람직 반대의 뽑아서 뽑았을 생각할 자리로 정수나 정수로 정수를 정수의 줄이기 최댓값 충분한 택하는 해법을 것들 누적 더미 버블 불림 세는 작을 잡기 줄로 힘든 이름 factorial greedy test 가져와서 결정하기 교환하는 나열하는 변수들을 비교하며 원소부터 자료형의 구하기 구하는 기준에 단계가 뒤부터 생각을 알아야 인접한 자료에 자리를 항목이"
     },
     {
       "id": "til-algo1-eb01d0eb",
@@ -905,7 +964,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EB%B0%B1%ED%8A%B8%EB%9E%98%ED%82%B9.md",
       "excerpt": "해를 찾는 도중에 '막히면' 되돌아가서 다시 해를 찾아가는 기법 · 최적화 (optimization) 문제와 결정 (decision) 문제를 해결할 수 있음",
       "chars": 3549,
-      "readMin": 7
+      "readMin": 7,
+      "keywords": "백트래킹 nj ni ncandidates 가지치기 range backtrack maze nmax 미로찾기 sti stj 부분집합 순열 subset visited construct_candidates maxcandidates dfs2 nums bt in_perm dfs1 print process_solution fstart 부분집합을 i+di j+dj 문제 k+1 di dj 해를 tc int 노드가 원소 재귀 input num 원소를 stack 경로를 종료 찾기 map 결정 end 스택 조건 exponential coloring decision pruning 깊이우선탐색이 존재하는지의 queen 백트래킹은 추적하는데 요하므로 유망한지 찾아가는 출발위치 결정할 답이면 답하는 도중에 문제와 재검색 조기에 만일 미로 해가 optimization 되돌아가서 돌아가서 만족하는 유망하지 지수함수 막히면 여전히 점검 찾은 합이 현재 stack.append stack.pop 포함하지 sum 조건을 해결할 깊이 실시 차단 경우에는 t+1 검색을 노드로 최악의 트리의 만들 time 불필요한 비해 찾는 노드의 문제의 없을 원소의 기법 포함하는 최적화 불가능 주어진 공간 우선 이상 len 원하는 않으면 여부를 배열 초기 리스트 문제를 개수 숫자 작업을 부모 시간 호출 list 알고리즘 상태 ex 않는 처리 설정 함수 있음"
     },
     {
       "id": "til-algo1-66da1dd8",
@@ -918,7 +978,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EC%8A%A4%ED%83%9D.md",
       "excerpt": "물건을 쌓아 올리듯 자료를 쌓아 올린 형태의 자료구조 · 스택에 저장된 자료는 선형 구조를 갖는다 · 선형구조 : 자료 간의 관계가 1대1의 관계",
       "chars": 2252,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "memo fibo 이론 응용 char 괄호를 스택 자료를 구현 스택에서 스택에 top stack item 삽입 strings_to_check is_balanced balanced 쌓아 연산 구현이 스택의 관계가 print result 오른쪽 push 자료 간의 함수 관계 수행 underflow s.append 프로그램에서의 my_pop 변경하기가 복잡하지만 비선형구조 사용한다는 삽입하거나 용이하지만 재귀호출도 조사하면서 peek 공백인지 괄호검사 부르기도 선형구조 스택이라 지역변수 할당하여 갖는다 괄호와 만나면 만나서 맞는지 방법은 복귀에 복귀할 부른다 삭제한 수행에 스택이 스텍에 어렵다 올리듯 이거의 자체를 호출이 꺼낼 수열 짝이 memoization isempty s.pop last lifo 검사하고 역순으로 저장하여 프레임에 피보나치 검사할 꺼낸다 물건을 삽입한 아닌지 자료는 호출과 올린 stack.append stack.pop 메모리를 문자열에 후입선출 삽입된 스택을 자료의 호출한 고려 이라 global 해결하고자 call 구현하는 저장소를 n+1 크기를 first 문자열을 발생하면 저장소에 차례대로 out 선형 동적으로 pop 저장소 조건이 확인하는 원소의 있어야 형태의 검사 중단 매개변수 특성 효율적으로 배열을 순서를 차원 배열의 사항 왼쪽 반환하는 자료구조 len 구조를 따른 트리 마지막 위치를 저장된 등의 이를 장점 주소 문자열 관리"
     },
     {
       "id": "til-algo1-134d7cae",
@@ -931,7 +992,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.md",
       "excerpt": "Algorithm Problem Solving · 기본 학습 · 입출력을 제외한 내장함수 사용하지 않기",
       "chars": 568,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "알고리즘 aps 좋은 알고리즘을 해결하기 문제를 표시 coefficient pseudocode solving 알고리즘인가 내장함수의 동작원리 명령문의 분야에서 생략하여 슈도코드 영향력을 의사코드 입출력을 단순성 순서도 작업량 최적성 항만을 계수 complexity algorithm problem 시간복잡도 내장함수 걸리는 단계를 사용량 유한한 절차나 정확성 개수를 이해 학습 무엇이 제외한 중에서 측정 time 활용하는 어떠한 목표 않기 주는 위한 이해하고 복잡도 표기법 절차 시간을 기본적인 표현하는 컴퓨터 계산 사용하지 실행되는 메모리 시간 실제 ex 함수 기본"
     },
     {
       "id": "til-algo1-f6f06ade",
@@ -944,7 +1006,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%ED%81%90.md",
       "excerpt": "스택과 마찬가지로 삽입과 삭제의 위치가 제한적인 자료구조 · 선입선출구조 (FIFO : First In First Out) · 큐에 삽입한 순서대로 원소가 저장되어, 가장 먼저 삽입된 원소는 가장 먼…",
       "chars": 3147,
-      "readMin": 4
+      "readMin": 4,
+      "keywords": "큐의 rear front 우선순위 dequeue enqueue 원소 연산 특성 q_size 선형큐 연결큐 원형큐 상태 cq 공백 삽입 배열의 rear+1 print 원소를 이용한 삭제 enq fifo 배열을 createqueue q2.append q2.pop 삭제를 삽입과 연산이 앞쪽 삽입하는 큐가 반환 순서대로 마지막 초기 우선순위를 큐를 포화 연결 표현 연결되어 노드를 원소가 first 가리키는 링크 확인하는 단순 인덱스 차원 반환하는 순서 front+1 popleft 공백상태인지를 포화상태인지를 isfull linked 논리적으로는 선입선출구조 qpeek 네트워크와 시뮬레이션 앞부분으로 우선순위의 원형형태의 이동시키면 이동하고자 있음으에도 자료구조인 전달되어야 기능에서 리스트류 보관하는 불구하고 소요되어 시간이나 앞부분에 왼쪽에서 이루어질 인식하여 재배치가 제한적인 효율성이 mod 가리킨 계속할 구분을 끝에서 나가게 낭비가 떨어짐 링크로 삭제의 삽입이 상태와 스택과 원소는 이동에 일어날 자리는 추가와 테스크 트래픽 q2 뒤쪽 양쪽 이룸 최고 터널 priority isempty buffer 운영체제의 포화상태로 발생하여 사용하되 삭제하고 삽입이나 원소들을 저장되어 컨테이너 삭제됨 삽입한 처음과 끝이 순환 indexerror deque 우선순위가 일시적으로 과정에서 비교하여 소요되는 스케줄링 오른쪽에 인덱스로 전송하는 항목들을 곳으로 공간이 급격히 방식의 삽입된 후에는 큐에"
     },
     {
       "id": "til-algo1-5651c676",
@@ -957,7 +1020,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%981/%ED%8C%A8%ED%84%B4%20%EB%A7%A4%EC%B9%AD.md",
       "excerpt": "Brute Force : 본문 문자열을 처음부터 끝까지 차례대로 순회하면서 패턴 내의 문자들을 일일이 비교하는 방식으로 동작 · 최악의 경우 시간 복잡도는 O(MN)이 됨",
       "chars": 2145,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "패턴 kmp 암호화 lps 알고리즘 len 암호 range 고지식한 cnt 보이어 무어 문자가 매칭 패턴의 개수 비교 tttttattaata 글자부터 반복되면 불일치가 시작위치 중단없이 m+1 tta mn print 비교할 리턴 검색 부분에 불일치 최악의 문자열 증가 시작 위치 break 발생한 일치하는 텍스트 문자 인덱스 시간 aabaacaadaabaaba exclusive caesar cipher 불일치했거나 길이만큼이 사용했다고 시작인덱스 오른쪽부터 aaba 다르지만 문자들을 변환표를 복잡도는 비교하는 비교하지 비교한다 수행시간 스트링의 알파벳을 줄리어스 첫글자가 카이사르 평문에서 평행이동 m+n 거리는 논리합 대하여 매칭을 발상의 배타적 복호화 비교한 시저가 일일이 일차한 일치한 조합이 평행함 든다 무려 시저 시킨 치환 preprocessing 순회하면서 사용되고 일치하면 처음부터 수만큼 입력에 패턴에 패턴을 내의 본문 brute force 구간의 이전에 내에 알고 열의 일치 키의 있는지를 bit 끝까지 일정한 끝에 만큼 연습 문자열을 있으므로 차례대로 전환 찾을 search 경우가 복잡도 이용한 존재하지 시간이 오른쪽 미리 찾기 end 없으면 단일 연산 하고 일반적으로 방식으로 위해서는 하기 이동 수행 않고 않는 문제 동작 출력 따라 필요"
     },
     {
       "id": "til-algo2-tree",
@@ -970,7 +1034,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/Tree.md",
       "excerpt": "개념 · 비선형 구조 : 순서 X. idx 사용이 제한됨 · 선형 : 스택, 큐, 덱, 연결리스트",
       "chars": 5625,
-      "readMin": 10
+      "readMin": 10,
+      "keywords": "traversal 트리 이진 노드 tree child node inorder 노드를 자료구조 tree.inorder_traversal tree.insert 자식 순회 print 인접리스트 왼쪽 graph 연습문제 arr root 어려운 트리의 오른쪽 left 버전 self.root parent 방문 pre_order new_node par 노드의 node.right node.left h+1 self 레벨 right dfs 루트 range 노드들 부모를 result self._inorder_traversal postorder preorder 자식이 편향 인덱스로 append n+1 노드가 순서로 binary int key input 삽입 queue.append binarytree treenode 비어있으면 자식노드를 부모노드 자식번호 이르는 높이 좌우 형제 높이가 번부터 비선형 원소들 없는 __init__ deque 노드에 트리가 가질 포화 부모 부모가 가리킴 break queue 분리 split 경로를 가지는 간에 최대 map 없으면 저장 가진 하위 순서 list postorder.append preorder.append inorder.append queue.popleft result.append commplete __main__ __name__ sibling subtree 저장하였습니다 degree visit 내려가면서 부모노드로 서브트리를 연결리스트 왼쪽자식은 왼쪽자식이 위에서부터 edge 가지면서 개까지만 계층관계 노드끼리 노드들은 노드들을 노드만을 루트에서 번까지인 서브트리 원소에서 자식노드 자신노드 저장하기 전위순회 중위순회 탐색하기 확장되는 후위순회 nod 개수인 더이상 루트를 루트의 모양의 번까지 번으로 없는데 원소로"
     },
     {
       "id": "til-algo2-start-1",
@@ -983,7 +1048,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/start_1.md",
       "excerpt": "sw 문제 해결 역량 · 프로그래머가 사용하는 언어나 라이브러리, 자료구조, 알고리즘에 대한 지식을 적재적소에 퍼즐을 배치하듯 이들을 연결하여 큰 그림을 만드는 능력",
       "chars": 1785,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "해결 sw 문제 진법 진수 복잡도 시간 time 분석 입출력 표준 문제를 big 표기 start 요하는가 능력을 진수를 로그 linear open 대비 이해 얼마나 효율성 적은 선형 가독성 설계 해결하기 text 자료구조 있게 사용하는 위한 logarithmic asymptotic output.txt sys.stdout input.txt quadratic sys.stdin constant nlongn cubic omega theta 능숙하도록 알고리즘에 알고리즘의 적재적소에 swea sweq 계획하기 구현할지 기본문법 나머지를 돌아보고 배치하듯 복잡도의 타진법의 풀었는지 해결할지 dec oct sys 개선할 거꾸로 계획을 그림을 기르기 기르는 뒤집어 세제곱 역량을 연산량 연상량 익숙한 읽는다 잘하게 점근적 종이와 코딩을 퍼즐을 한대로 훈련이 oh 능력 대수 역량 펜을 풀기 훈련 구현 complexity 향상시키기 logn 연결하여 표현하면 hex 공간적 단계를 디버깅 시간적 완벽한 용어로 유한한 이들을 절차나 지식을 계획 상수 전략 제곱 효율 프로그래머가 프로그램으로 효율성을 반대로 언어나 재정의 검증 나눈 수로 notation bin 반대는 알고리즘을 log 방법이 사람이 어떠한 평균 컴퓨터가 이용한 절차 공간을 시간을 위함 읽고 있는지 효율적으로 찾기 최대 최소 원하는 만드는 라이브러리 변환 위해서는"
     },
     {
       "id": "til-algo2-start-2",
@@ -996,7 +1062,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/start_2.md",
       "excerpt": "정의 · 1 bit : 0과 1을 표현하는 정보의 단위 · 1 Byte : 8 bit를 묶어 1 Byte라고 함",
       "chars": 1910,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "비트 실수 진수 idx 연산 start_2 print 비트를 소수점 표현 허용범위 inf 오차가 외에는 지수는 arr float byte 더하기 밀어냄 변환 번째 부분집합 돌아옴 수로 shift bit 만큼 음수 결과가 len range 숫자 특정 int 부동소수점을 고정시키고 반올림하여 부분집합에 비트연산을 지수승으로 컴퓨터에서 bias ieee 고정시켜 구제표준 동작되며 둘째자리 바이어스 반전시킴 비트들은 비트연산 소수점의 소수점이 숫자끼리 왼쪽으로 익혀보기 재귀없이 xor 가수는 값이던 곱하기 나아가 다루어 다르면 더했을 뒤집고 밑수의 보수를 비트는 비트로 생기는 생기면 원래의 일때만 있나요 자리에 제곱씩 지수에 표시법 회하면 b1 xa 덧셈 버림 붙음 양수 오차 우측 이고 인지 프로그래밍에서 오른쪽으로 다음으로 반복되는 표기하는 표현하면 hex 같으면 아닌지 곱셈 무한 보수 부동 뺄셈 이면 코딩 포함되어 비트가 아니면 정보의 제거됨 right 내부적으로 bin 반대는 알아서 묶어 left 컴퓨터의 연산을 추가로 유효한 표기법 하나만 방법을 연산자 요소가 활용한 단위 수를 원래 뒤에 라고 하면 의미 최대 표현하는 계산 생략 최소 end cpu 위치를 라는 값으로 ex python 반복 사용하여"
     },
     {
       "id": "til-algo2-0d872947",
@@ -1009,7 +1076,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EA%B7%B8%EB%9E%98%ED%94%84%EC%9D%98%20%EA%B8%B0%EB%B3%B8%EA%B3%BC%20%ED%83%90%EC%83%89.md",
       "excerpt": "아이템(사물 또는 추상적 개념)들과 이들 사이의 연결 관계를 표현 · 점정 들의 집합과 이들을 연결하는 간선들의 집합으로 구성된 자료구조",
       "chars": 1602,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "그래프 union find bfs dfs graph 기본과 집합을 그래프의 간선의 연산 경로 인접 기본 포함하는 adjacent directed 간선들을 상호배타 집합 탐색 deque 간선 사이클 포함된 정점 관계를 저장 트리 리스트 개수 연결 표현 deq.appendleft representative deq.popleft undirected adjacency acyclic weigted matrix 너비우선탐색 연결리스트로 자료구조나 자료구조로 코딩테스트 표현하기에 간선들의 교집합이 그래프는 그래프에 내장모듈 단순경로 반복이든 이용해서 점정에서 정점마다 정점이나 집합들을 통합하는 dag 나열한 대표자 멤버를 서로소 시작한 일부의 재귀는 지나는 차우너 추상적 한번만 끝나 들과 들의 멤버 사물 유향 점정 정보를 collections disjoint 깊이우선탐색 연속적으로 사이클이 정점들에 deq 가중치 나가는 아이템 유일한 이들을 정점의 간단 무향 속한 이들 없는 cycle 그래프에서 선입선출 연결하는 정점으로 집합으로 후입선출 간선을 배열에 연결할 있어서 정점을 집합과 방향 용어 체크 행렬 구조의 어려운 원소가 제외한 최대한 방문 용이 크기의 구분 선형 찾는 표현하기 사이의 집합에 수도 중복 형태의 원래 유형 구성된 완전 발생할 배열을 부분 표현하는 개념 생성하는 자료구조 스택 순서대로 배열 가진 list 시작 대해"
     },
     {
       "id": "til-algo2-a745eef1",
@@ -1022,7 +1090,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EA%B8%B0%EC%B4%88%EB%85%BC%EB%A6%AC%EC%99%80%20%EC%88%98%ED%95%99.md",
       "excerpt": "n^2이 3의 배수이면 n은 3의 배수임을 증명하라 · 대우 : n이 3의 배수가 아니면 n^2도 3의 배수가 아니다 · 자연수 k에 대해 n = 3k+1일 때 n^2 == 9k^2 + 6k + 1…",
       "chars": 729,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "배수가 기초논리와 논리와 조합론 증명 수식 집합과 기초 수와 수학 재귀 동적 자연수 프로그래밍 이므로 표현 배수이면 배수임을 증명하라 필요할까 k+2 nck 명제는 참이다 대우 대해 k+1 비트가 아니면 log 표현하기 따라서 위해서는 개의"
     },
     {
       "id": "til-algo2-c27d0ee8",
@@ -1035,7 +1104,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EB%B0%B1%ED%8A%B8%EB%9E%98%ED%82%B9%20%EC%9D%91%EC%9A%A9%EA%B3%BC%20%ED%8A%B8%EB%A6%AC.md",
       "excerpt": "여러 가지 선택지들이 존재하는 상황에서 한 가지 선택 반복하며 목표 상태 도달 · 꽝 노드까지 도달하면 최근의 선택으로 되돌아와서 다시 시작",
       "chars": 1707,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "트리 이진 백트래킹 heap 개요 응용 탐색 tree 응용과 순회 traversal 깊이 자료구조 binary 노드 우선 h+1 원소들 편향 가지치기 경우의 검색을 최악의 특별한 item 가지는 간에 최대 리스트 선택 상태 작은 가지 heapq.heappush heapq.heapify heapq.heappop complete innorder prunning queens 계층관계를 되돌아와서 백트래킹과 사용하느냐 선택지들이 유망한지를 줄어들지만 즉각적으로 탐색작업을 문제에는 선택으로 싸이클이 쓰지말기 적용하면 탐색과의 가지의 가하면 공격할 마느냐 많지만 문제에 변환함 서로를 없다고 없도록 여전지 위치할 체스판 최근의 탐색을 후보는 후보를 개뿐 도달 엄청 요함 해는 postorder preorder linear skewed full 노드까지 노드들이 높이만큼 도달하면 돌아가서 무엇인지 반복하며 유망하지 지수함수 한쪽으로 bst lrv lvr vlr 계층형 높이가 비선형 삭제가 자식의 치우진 크거나 트리로 호출됨 모름 무향 서브 전위 점검 큐의 후위 indexerror heapq 배치하는 상황에서 트리가 ni 가질 리턴 비어 실시 포화 행에 root 경우에는 노드가 노드로 작으면 트리를 트리의 중위 알고리즘을 time log 양방향 크기의 개를 목표 찾는 크면 위한 존재하는 pop 그래프 노드의 원소를 절차 시간을 형태의"
     },
     {
       "id": "til-algo2-286d183f",
@@ -1048,7 +1118,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EB%B6%84%ED%95%A0%20%EC%A0%95%EB%B3%B5.md",
       "excerpt": "문제를 분할해서 해결하는 기법 · 대표적으로 퀵 정렬, 병합 정렬, 이진 검색 · 가짜 동전 찾기 동전",
       "chars": 1722,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "정렬 이진 병합 분할 검색 정복 pivot 자료의 정렬된 검색을 log 오른쪽 partition hoare 동전 반에 왼쪽 down 가운데에 반으로 찾고자 전략 중앙 기준 목표 배치 찾을 top 원소를 값과 원소의 새로 때까지 비교 알고리즘 작은 partitioning approach lomuto 아우스터리츠 log2n 나폴레옹이 대표적으로 오른쪽에는 위치하도록 재귀식으로 값들보다 문제까지 반복구조 병합하여 분할해서 상태여야 왼쪽에는 위치시킴 작업영역 재귀구조 전투에서 정렬하여 줄여나가 함으로써 각각을 결정는 나누면 나눠서 느리다 단계는 단위의 대해서 쓰이지 일어남 저울에 정복됨 중앙에 집합의 참고만 크다면 피봇을 가짜 거듭 고름 그게 넣기 세개 유래 정함 피봇 하자 시간복잡도 중심으로 값들은 검색의 아이템 않으니 영역을 왼쪽에 자료가 제곱 개의 단계에서 분할하고 비교하여 집합으로 불필요 항목의 나눈 많음 방식 해결하는 값보다 과정을 사용한 알아서 작으면 빠름 안됨 차례대로 이라고 자료를 중에 키를 평균 후에 경우가 복잡도 집합에 집합을 값은 기법 범위 설계 수를 중간 item 최종 임의의 찾기 최소 기준으로 만드는 위치를 집합 위해서는 문제를 하기 목적 선택 시간 작업 수행 결과"
     },
     {
       "id": "til-algo2-3e93910d",
@@ -1061,7 +1132,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EC%99%84%EC%A0%84%20%EA%B2%80%EC%83%89.md",
       "excerpt": "반복 (Iteration) · 루프 (for, while 구조) · 반복문은 코드를 n번 반복시킬 수 있음",
       "chars": 752,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "순열 재귀 완전 반복과 탐색 고려하여 개에서 재귀호출을 나열하는 중복을 검색 개를 순서를 이동 recursion 중복순열이란 시도해보아 결과들을 기저조건 도착했을 만드러낼 반복문은 반복시킬 선택했던 순열이란 숫자인지 전달하면 제거하는 중복없이 찾아내는 허용하고 호출했던 흔적으로 경우를 공부의 정답을 쪼개고 답이 막는 iteration 되돌아감 반복문을 재귀호출 레벨에 남김 루프 무한 brute force 가지치기 코드에서 곳으로 끝나면 돌아옴 문제로 해결할 것에 case 함수에 base 리스트를 사용하면 결합 구분 복사 중복 있음 경로를 즉시 전역 함수가 원리 이미 타입 때마다 경로 마지막 문제를 코드를 int 알고리즘 작은 객체를 시작 함수를 대해 반복 아닌 구현 가능한 출력 하나의 추가 모두 코드 해당 구조 가능"
     },
     {
       "id": "til-algo2-da22d39c",
@@ -1074,7 +1146,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EC%9D%B4%EC%A7%84%20%ED%83%90%EC%83%89%20%ED%8A%B8%EB%A6%AC.md",
       "excerpt": "Binary Search Tree · Data들을 빠르게 검색할 수 있도록 체계적으로 저장을 해 두고, 평균 O(logN) 의 빠른 속도로 값을 검색할 수 있는 자료구조",
       "chars": 5499,
-      "readMin": 11
+      "readMin": 11,
+      "keywords": "heap 탐색 이진 bst 자식 노드를 key last 삽입 노드의 오른쪽 자료구조 node num self 노드가 self.root print 노드 왼쪽 힙의 값을 중위 순회 node.right node.left 부모 arr 값보다 루트부터 키값 출력 node.key int 삭제 루트 현재 end 작은 input self._insert self._search heappush heappop 음수로 트리와 값이 self._inorder_traversal 시작하여 deq enq 자식이 찾음 새로운 입력 노드로 리스트 크면 split 위치 binarysearchtree 부모노드의 비어있다면 삽입하려는 서브트리의 자식노드의 재귀적으로 최대힙에서 이동하여 tmp 검색할 곱하여 루트로 입력된 줄에서 최대값 최대힙 키값이 제일 map 계산 logn 노드에서 존재하고 자식을 추가된 크거나 마지막 위치를 __init__ 리스트로 트리에 내부 저장 global 자식으로 부모가 트리의 포인터 예제 list 가리키는 찾는 빠르게 설정 result 초기화 완전 반환 위치에 빠른 계속 연산 정렬 트리 저장된 번째 이동 상태를 상태 결과 bst.inorder_traversal bst.insert bst.search _insert _search 부모노드보다 earch inary 리프노드는 반환하거나 이진트리는 이진트리인 자료구조가 중위순회를 가능하다 교환하여 구현해서 복구하여 삭제하여 원소만은 음수값을 이진트리 자식보다 저장해둠 찾았거나 최대값을 최대힙에 최대힙을 출력하며"
     },
     {
       "id": "til-algo2-7a0835a5",
@@ -1087,7 +1160,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%EC%B5%9C%EC%86%8C%20%EB%B9%84%EC%9A%A9%20%EB%AC%B8%EC%A0%9C.md",
       "excerpt": "신장 트리 · n개 정점으로 이루어진 무방향 그래프에서 n개의 정점과 n-1개의 간선을 이루어진 트리 · 최소 신장 트리 MST (Minimum Spanning Tree)",
       "chars": 1414,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "최단 신장 트리 최소 알고리즘 비용 경로 kruskal prim 정점들 가중치가 정점 mst 최소인 가중치 그래프에서 간선의 정점을 까지의 선택 시작 vertices 최단경로 간선이 그리디 무방향 선택될 정점과 생각 음의 정점에서 합이 개의 간선을 tree 트리를 간선 이루어진 낮은 문제 방식 기준으로 때까지 dijkstra spanning warshall bellman minimum nontree 알고리즘으로 floyd 다익스트라 선택하면서 알고리즘과 정점까지의 ford sets 가중치에 가중치의 간선부터 서로소인 선택해서 싶으니까 인접하는 증가시킴 플로이드 거리가 것부터 경로들 과정의 꺼내고 끝정점 비용의 비트리 선택해 거라 벨만 워샬 중의 포드 프림 반복 disjoint 가중치를 나가면서 다음으로 오름차순 정점들에 존재하면 경로와 구하는 기법을 선택한 정점이 heapq 정점으로 허용하지 경로는 선택된 사이 임의 최초 탐욕 허용 bfs 사용한 유사 적은 경로에 사이클 queue 존재하는 경로를 되지 만들기 정렬 구성하는 집합 방식으로 유지 존재 작은 않은 정보를 구성 접근 않음 하나의 활용 따라 위해 특징"
     },
     {
       "id": "til-algo2-1bee13f2",
@@ -1100,7 +1174,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%982/%ED%83%90%EC%9A%95%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.md",
       "excerpt": "집합에 포함된 원소들을 선택하는 것 (아무것도 선택하지 않은 경우도 집합에 포함 : 공집합) · 구현 방법 · 완전 탐색",
       "chars": 1178,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "탐욕 부분 조합 알고리즘 집합 lev run 완전 동전이 배수 문제 필요할 원소 start 집합에 path arr 탐색 개수 path.append fractional knapsack path.pop 욕심장이기법 종료시간이 좋아보이는 학습용으로 거스름돈 결정하여 계산하는 그리디가 선택지로 선택하지 성립하는 성립하지 완전탐색 추천하는 가격이 결정이 경우도 골라낸 공집합 관계인 돈부터 보다는 집합이 호보군 화장실 회의를 회의실 후보군 kg 담기 배정 뽑는 실전 원이 구현 counting greedy 재귀호출을 아무것도 원소들을 재귀호출 구현이 물건을 예외가 탐색이 답을 도출 branch level sort 선택하는 추천 관계가 최대한 만큼 이용 binary 연산을 포함된 개를 있을 진수 것처럼 이용한 그러나 비트 높은 빠른 기준으로 range 포함 아니라 하기 선택 없이 순서 않는 않은 print 아닌 발생 현재 예시 개의 사용하는 필요"
     },
     {
       "id": "til-pjt-pjt-01",
@@ -1113,7 +1188,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EA%B4%80%ED%86%B5%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/pjt-01.md",
       "excerpt": "목표 : 파이썬으로, 인터넷에 있는 날씨 정보를 가져와, 내가 원하는 정보만 출력 · API 이해하기 · 날씨 데이터 수집하기",
       "chars": 771,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "날씨 이해하기 전문용어 api 수집 pjt 데이터 서버에 calls 원하는 클라이언트가 url json 요청하는 요청을 서버 역할 주소 fakestoreapi.com openweathermap requets minute 처리해주거나 carts month 돌려주는 부탁대로 부탁하는 사용량이 수집하기 인터넷에 주소창에 고객사 받으면 부탁을 있으니 정해져 mm 일일 켜서 크롬 data 파이썬으로 사용량 위해서 정보만 가져와 놓은 requests.get 파이썬에서 보내는 내가 보낼 requests 서버의 목표 경우가 제한 수행하기 확인하기 측에서 https 클라이언트 만들어 파이썬 도구 변환 브라우저 코드를 프로그램 참고 형태로 요청 기능을 정보 입력 print 정보를 출력 값을 작성"
     },
     {
       "id": "til-pjt-pjt-02",
@@ -1126,7 +1202,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EA%B4%80%ED%86%B5%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/pjt-02.md",
       "excerpt": "데이터 사이언스 기초 이론 학습 · 캐글이라는 사이트에서 구글, 넷플릭스 주가 데이터 분석 · 데이터 사이언스에서 자주 쓰이는 패키지 학습",
       "chars": 2095,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "패키지 활용되는 추출하는 단계 데이터 정보를 자주 필요한 파이썬 numpy 가지 pandas 사이언스 시각화 이론적 배경 수집 pjt 분석 위해 텍스트 실습 matplotlib csv 부족함 데이터를 파일 다차원 수학 학습 행렬 많이 python 다양한 문제 처리 공유 차원 활용 구조를 배열 가능 matplotlib_basic.ipynb pandas_advanced.ipynb pandas_basic.ipynb numpy_basic.ipynb data.world dataframe notebook cpython jupyter 공공데이터포털 series 데이터로부터 사이언스에서 사이트에서 시작적으로 추출하거나 캐글이라는 가공하는 고성능의 구조화가 그래프와 그려주는 넷플릭스 동원하는 레이블을 많을수록 반복문에 붙이거나 스크래핑 시각화를 실질적인 전처리가 추출하기 탐색하고 결정에 결측치 계산용 과학적 구분한 다루듯 데이콘 도표를 버전의 분석을 분석할 빠르며 엑셀을 연산은 이상치 지식과 크롤링 통계학 플랫폼 학문의 ai 과학 널리 다양 쉼표 융합 주가 캐글 피벗 행력 제공 indexing 데이터에서 사이트의 패키지로 해석하고 누락된 속도가 수집한 에서만 인덱싱 작업에 전처리 해결에 형식의 의사 이론 정제 편함 브라우저에서 open 그래프를 처리하고 문서에 쓰이는 원리와 구글 기초 실행 정의 해결하고자 개발하기 데이터로 그룹화 방법론 유연성 만들 분야 빠름 통합 형식 공유하는 데이터만 시스템을"
     },
     {
       "id": "til-pjt-pjt-03",
@@ -1139,7 +1216,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/%EA%B4%80%ED%86%B5%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/pjt-03.md",
       "excerpt": "목표 : 나만의 사이트 구현하기 · 미션 : 반응형으로 만들기 · 파일 생성",
       "chars": 436,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "만들기 font pjt 구조 추가하기 seo 기본 awesome checker cdnjs 노출되는가 반응형으로 사람들에게 넣어주면 자기소개 꼬리말 나만의 남기기 시멘틱 아이콘 연락처 나의 메뉴 미션 스크롤이 진행한 소개 google 네비게이션 검색엔진 구글 bootstrap 사이트 얼마나 위치로 메인 폰트 구현하기 목표 태그 href 콘텐츠 최적화 스택 기술 연결된 프로젝트 이동 id 전체 파일 해당 생성"
     },
     {
       "id": "til-md-markdown",
@@ -1152,7 +1230,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/TIL/master/Markdown.md",
       "excerpt": "제목, 리스트, 코드 블록, 인용 등 Markdown 기본 문법 정리",
       "chars": 648,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "제목 기호 이름 리스트 순서가 기울임 굵게 인용 취소선 주소 띄어쓰기는 문자들은 배웠는데 소문자만 파이썬을 파일이름 개까지 배웠다 영어는 우리반 노션 오늘 통일 print 없는 world 개씩 hello 라고 폴더 가능 문서 생략 개수 표시 이동 하위"
     },
     {
       "id": "cs-arch-53e0ce83",
@@ -1165,7 +1244,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/CPU%EC%99%80%20%EB%8F%99%EC%9E%91%20%EC%9B%90%EB%A6%AC.md",
       "excerpt": "CPU 내부의 계산 담당 회로 · 주요 기능: · 레지스터로부터 피연산자 수신",
       "chars": 1519,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "인터럽트 cpu 명령어 레지스터 사이클 처리 주요 플래그 신호 수신 저장 장치 주소 레지스터로부터 제어장치 구성요소 alu 산술 실행 제어 서비스 메모리 내부의 여부 논리 벡터 개념 원리 레지스터에 루틴 요청 담당 과정 동작 발생 입출력 현재 연산 전송 구조 프로그램 기본 작업 수행 상태 정보 종류 가능 기능 제어장치로부터 넌마스커블 장치로부터 방해하는 정상적인 참조하여 플래그와 mar mbr 루틴의 외부로 접했을 해석할 ir 회로 메모리와 확인하여 nmi 백업된 스택에 스택의 예기치 용도로 장치가 접근이 카운터 sp 동기 범용 인출 재개 주고받을 처리되는 피연산자 가져온 pc 간접 백업 클럭 판단 메모리에서 관계없이 가져옴 베이스 포인터 못한 복구 예외 장치에 기준 버퍼 해석 하드웨어 비동기 흐름을 임시 실행할 처리를 완료 최상위 종료 상황 계산 중인 결과를 스택 의해 포함 외부 주로 표시 항상 내부 시작 결과 다양한 필요한 접근 추가 확인 생성 위한 데이터"
     },
     {
       "id": "cs-arch-95881b27",
@@ -1178,7 +1258,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/CPU%EC%9D%98%20%EC%84%B1%EB%8A%A5%20%ED%96%A5%EC%83%81.md",
       "excerpt": "정의: 컴퓨터 부품들이 일사불란하게 움직이게 하는 기준 신호 · 측정 단위: 헤르츠(Hz) = 1초당 클럭 반복 횟수 · 현대 CPU 클럭:",
       "chars": 2908,
-      "readMin": 4
+      "readMin": 4,
+      "keywords": "명령어 코어 cpu 클럭 파이프라인 isa 스레드 위험 hazard 성능 처리 instruction 기법 멀티스레드 구조 정의 향상 computer pipeline cisc core risc thread multi 현대 명령어를 실행 코어가 집합 동시에 실제 architecture superscalar reduced clock intel 슈퍼스칼라 멀티코어 비순차적 동시 특징 complex 병렬 영향 해석 하나의 단위 설계 레지스터 빠른 파이프라이닝에 명령어들의 하드웨어적 arm ghz 수에 결정 불가 발생 소프트웨어적 명령어로 무관하게 아키텍처 x86 인출 개의 프로그램에서 명령어의 부품 수의 프로그램 store 대표 인한 적은 실행하는 생성 독립적으로 하드웨어 길이 구현 처리하는 복잡한 예시 컴퓨터 저장 위한 작업 전체 가능 prediction structural execution processor threading execute 워드프로세서의 decode 내부적으로는 일사불란하게 조별과제처럼 파이프라인을 하이퍼스레딩 hyper 갑작스러운 무조건적인 소스코드도 의존성으로 제조사별로 트리플코어 oooe 규격화된 단순하고 마이크로 명령어가 명령어만 병렬처리 실제로는 싱글코어 운영하는 움직이게 이라고도 카운터의 쿼드코어 포함하고 헥사코어 amd 겹쳐서 균등한 대표적 독립적 맞춤법 변화로 비례한 상승은 실행은 이론상 종류와 증가로 쪼개서 코어당 코어를 향상은 헤르츠 효율에 hz 고정 발열 불리 업무"
     },
     {
       "id": "cs-arch-1cb8dbbc",
@@ -1191,7 +1272,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EB%B3%B4%EC%A1%B0%EA%B8%B0%EC%96%B5%EC%9E%A5%EC%B9%98.md",
       "excerpt": "보조기억장치: 하드디스크, CD-ROM, USB, SD 카드, SSD 등 · 전원이 공급되지 않아도 저장된 내용을 유지할 수 있는 저장장치",
       "chars": 1735,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "raid 플래시 메모리 보조기억장치 하드디스크 레벨 단점 안전성 패리티 장점 저장 시간 independent redundant disks cell 디스크에 플래터의 slc 셀에 수명 단위 입출력 level 구성요소 쓰기 array 비트 특성 높은 대용량화에 nand usb 트랙을 헤드를 sd 저렴 헤드 타입 ssd 낮음 느림 병목 용량 유리 짧은 카드 느린 속도 데이터를 현상 빠른 원하는 데이터 페이지 보조기억장치처럼 triple valid 저장장치로 전기적으로 회전시키는 공급되지 논리적인 디스크의 복사하고 블록으로 자기적인 트랙으로 플래터를 mlc nor tlc 가비지 고가격 동심원 물질을 미러링 반도체 백업과 복구를 복사본 섹터가 스핀들 실린더 플래터 분산 섹터 오는 원판 지연 트랙 회전 정보를 invalid 요구사항에 free 움직이는 저장장치 rom 대용량 디스크 상황과 선택은 속도가 연결한 완전한 최적의 컬렉션 달성 자기 이동시키는 물리적인 삭제하는 전송하는 페이지만 논리적 달라질 아래로 장치를 전원이 검출 기억 나눈 대비 보조 쓰는 읽는 방식 기반의 나누어 않아도 유지할 효율성 cd 별도 복구 쉬운 조각 multi 블록을 종류의 유효한 저장되는 내용을 읽고 읽기 single 오류 해결 향상"
     },
     {
       "id": "cs-arch-87f99fb0",
@@ -1204,7 +1286,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%86%8C%EC%8A%A4%20%EC%BD%94%EB%93%9C%EC%99%80%20%EB%AA%85%EB%A0%B9%EC%96%B4.md",
       "excerpt": "고급 언어: 개발자가 읽고 쓰기 편하게 만든 언어 · 예: C, C++, Java, Python · 특징: 사람이 이해하기 쉬운 형태",
       "chars": 1416,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "컴파일 실행 소스 지정 언어의 연산 고급 저급 명령어 코드와 방식 코드 주소지정 확장자 언어 주소 인터프리트 언어와 명령어의 구조 역할 기계어로 독일어 유사함 책을 주소를 프로그래밍 단계 것과 줄씩 변환 직접 간접 비유 관계 주요 종류 데이터 과정 즉시 가능 레지스터 포함 특징 기본 메모리 장점 compilation operation assembly linking operand 어셈블리어로 어셈블리어를 레지스터를 어셈블리어 halt java jump 기계어를 논리연산 명령어에 번역하는 비교연산 사칙연산 소스코드 오퍼랜드 통역하는 한국어로 c++ exe mul sub 매크로 번역한 사용될 어셈블 연산에 통째로 링킹 복귀 변경 preprocessing address compare 레지스터에 move 기계어 언어를 이진수 전처리 편하게 호출과 편한 fetch 산술 store call 라고도 전체를 파일로 쉬운 field code 이루어진 이해하기 사람이 연산을 주소의 결합 실행하기 이해하고 컴퓨터가 pop 쓰기 흐름 load 주소로 한번에 형태의 검사 만든 읽고 읽기 중단 개발자가 수행할 최적화 push 논리 부분 필드 형태 add 파일을 div 로드 스택 제어 외부 저장된 코드를 전송 목적 이동 형태로 수행 순서 데이터의 전체"
     },
     {
       "id": "cs-arch-5ab2fcec",
@@ -1217,7 +1300,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%9D%B4%EC%A7%84%EB%B2%95.md",
       "excerpt": "컴퓨터는 기본적으로 0과 1만 이해 가능 · 비트(bit): 컴퓨터가 이해하는 가장 작은 정보 단위 · 1비트: 2가지 정보 표현 가능 (0 또는 1)",
       "chars": 1930,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "표현 문자 인코딩 utf 한글 코드 숫자 정보 ascii 이진법 워드 유니코드 단위 바이트 개념 부여 비트 transformation unicode format 유니코드와 word euc 보수법 숫자와 kb kr 크기 진법 체계 특징 음수 표현하기 바이트로 특수문자 뒤집기 완성형 워드의 gb mb 올림 넘어가는 더하기 포인트 영어 문자를 숫자가 호환성 정의 가능 주요 주의사항 시점에 개별 자리 컴퓨터가 변환하는 한계 표기 불가능 방식 집합 기본 종류 가지 사용하기도 과거에는 더블워드 바이트를 이모티콘 표준으로 하프워드 xa3 글자가 글자에 깨지면 디코딩 모음에 문자에 범위에 세계의 십진법 이것이 자음과 접두사 조합형 통합한 풀워드 한글만 했으나 a3 tb 절반 첨자 과정 프로그래밍에서 이해하는 컴퓨터는 문자가 문자로 수학적 완성된 이진수 표현된 현재는 보수 영문 예시 조합하여 포함되어 각각에 문자의 사용된 알파벳 이해할 정보의 등에 이해 bit 고유 일부 서비스 가변 많이 주의 진수 웹에서 집합에 길이 고유한 모음 여부 있는지 처리할 번에 언어 결정 사항 단일 제어 기본적으로 cpu 포함 코드를 유지 사용되는 개발 장점 작은 다양한"
     },
     {
       "id": "cs-arch-1dfbbabf",
@@ -1230,7 +1314,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%9E%85%EC%B6%9C%EB%A0%A5%20%EC%9E%A5%EC%B9%98%EC%9D%98%20%ED%8A%B9%EC%84%B1.md",
       "excerpt": "입출력 장치는 CPU나 메모리에 비해 다루기가 까다롭습니다. 그 이유는 다음과 같습니다: · 다양성: · 입출력 장치의 종류가 매우 다양함 (예: 마우스, 키보드, 모니터, 스피커 등)",
       "chars": 2447,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "입출력 장치 인터럽트 dma 장치의 버스 cpu 처리 메모리 컨트롤러가 드라이버 컨트롤러 고립형 역할 프린터 프로그램 내부 레지스터 작업 데이터 전용 공간 direct 컨트롤러의 동향 우선순위 전송 access memory 메모리와 다중 어려움 방식 연결 최신 주소 특성 드라이버가 컨트롤러는 전송률이 pci 전송률 축소 명령어 동작 interrupt 메모리가 장치가 기반 알림 저장 다음과 특성을 수행 정보 사이클 장치에 제공 감지하고 하드웨어 메모리에 완료 과정 오류 가능 예시 직접 특징 문제를 구조 관리 상태 시스템 programmable maskable stealing express 하드웨어입니다 까다롭습니다 레지스터들로 비활성화하여 상호작용하며 구성됩니다 규격화하기 인터럽트는 인터럽트로 저장했다가 제조사마다 최소한으로 컨트롤러를 컨트롤러에 컨트롤러와 같습니다 다루기가 방해하며 사이클을 설치되면 인식하고 장치라도 장치마다 장치보다 중개하는 pic 거치지 규격화 다양함 다양해 버스에 버퍼링 버퍼에 설치로 스틸링 스피커 장치는 장치와 제어기 종류가 차이로 탑재한 통역사 필요시 형식을 대행 채널 발생 접근 controller 소프트웨어적 물리적으로 듀얼코어 제어하는 중요도에 컴퓨터에 컴퓨터와 프로세서 프린터를 nmi x86 교환이 다양성 등장한 로부터 마우스 모양과 분리된 속도와 전송을 플래그 모름 보고"
     },
     {
       "id": "cs-arch-0b23fe58",
@@ -1243,7 +1328,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B5%AC%EC%A1%B0.md",
       "excerpt": "데이터 · 숫자, 문자, 이미지, 동영상과 같은 정적인 정보 · 컴퓨터와 주고받는/내부에 저장된 정보를 데이터라 통칭하기도 함",
       "chars": 1044,
-      "readMin": 1
+      "readMin": 1,
+      "keywords": "부품 정보 컴퓨터의 버스 주고받는 명령어를 제어 가지 명령어와 이해하는 통로 정보를 저장된 컴퓨터가 신호 메모리에 핵심 신호를 컴퓨터 전원이 장치 cpu 저장하는 데이터를 숫자 메모리 보조기억장치는 읽어들이고 작동시키기 통칭하기도 핵심부품을 내보내고 데이터라 동영상과 메모리는 메인보드 모양으로 시행되는 연결되는 컴퓨터를 해석하는 꺼져도 내부와 보관될 보관할 정적인 기계 비쌈 재료 전기 실질적으로 입출력장치 부품들을 부품들이 실행되기 움직이는 저장되어 저장장치 컴퓨터는 컴퓨터와 해석하고 계산기 교환할 꺼지면 연결해 외부에 위치는 결국 주고 보조기억장치 메모리를 alu 문자를 저장 연결되어 ram 이미지 프로그램의 관리하고 실행하는 위한 프로그램이 저장하고 내부의 받는 쓰기 데이터 처리하는 내부에 내용을 실행할 일종의 있어야 주소로 읽고 읽기 프로그램을 프로세스 값의 문자 데이터는 레지스터 표현하는 주소를 명령어 기반 일반적으로 실행되는 위해서는 프로그램 주소 작은 시스템 구성 현재 있음"
     },
     {
       "id": "cs-arch-a0d3e9be",
@@ -1256,7 +1342,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%BB%B4%ED%93%A8%ED%84%B0%EC%9D%98%20%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EA%B5%AC%EC%A1%B0%EC%99%80%20%EC%BA%90%EC%8B%9C%20%EC%8B%9C%EC%8A%A4%ED%85%9C.md",
       "excerpt": "CPU (중앙처리장치): 연산과 제어를 담당하는 핵심 부품 · 메모리 (주기억장치): RAM과 ROM으로 구성된 임시 저장소 · 보조기억장치: HDD, SSD 등 영구 저장소",
       "chars": 2155,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "캐시 메모리 주소 ram 지역성 체계 시스템 기본 cpu ddr 보호 컴퓨터의 핵심 대역폭 l1 변환 속도 종류 sdram 적중률 캐시의 범위 구성 용량 코어 구성요소 특성과 계층 세부 위치 상대적으로 메커니즘 측정 구조와 주소의 구조 데이터 논리 높은 dram sram 메모리로 소비전력 가격과 재충전 집적도 고속 클록 개념 성능 원리 히트 물리 참조 가능성 데이터가 프로그램의 낮은 필요 저장소 내부에 접근 레지스터 특징 전송 주로 실제 시작 prefetch 보조기억장치보다 double 중앙처리장치 프로그램마다 대중적으로 주기억장치 프로그램과 ddr2 ddr3 ddr4 rate unit 동기화된 리프레시 번지부터 빠르지만 상대적인 소실되는 실행에서 외부와의 인식하는 절대적인 hdd mmu 설계에 세대별 수준의 신호당 신호와 영역의 용량은 용량의 저렴한 제어를 주기적 캐시로 한계값 향상에 허용된 휘발성 l2 l3 기여 발전 배의 보관 영구 완화 작음 정상 최근 동작 발생 synchronous memory 입출력장치 담당하는 안정적인 중복되지 rom ssd 공간적 꺼지면 대용량 등에서 마우스 속도로 속도와 시간적 연산과 외부에 캐시에 코어가 달성 미스 와의 적합 현재 직접 활용 보조기억장치"
     },
     {
       "id": "cs-os-4bc1a65d",
@@ -1269,7 +1356,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EA%B5%90%EC%B0%A9%20%EC%83%81%ED%83%9C.md",
       "excerpt": "교착 상태, 혹은 데드락(Deadlock)은 여러 프로세스가 자원을 사용하려고 할 때, 각 프로세스가 다른 프로세스가 점유하고 있는 자원의 해제를 기다리면서 서로 무한히 기다리는 상태를 말함. 이는…",
       "chars": 3010,
-      "readMin": 4
+      "readMin": 4,
+      "keywords": "교착 자원 상태가 자원을 상태 상태를 프로세스가 철학자 조건 할당 deadlock 식사하는 발생하는 점유하고 점유한 포크를 상태의 가지 기다리는 그래프 원형 회피 이는 발생할 대기 고전적인 시스템이 철학자가 강제로 방법임 표현됨 회복 자원의 문제 있음 프로세스 시각적으로 무엇인가 검출 제거 표현하기 동시에 만듦 오른쪽 해결 prevention avoidance detection recovery 기다리고 있으면서 화살표가 경우임 그려짐 비선점 식사를 안전한 자원이 점유와 포크가 뺏을 얻지 있으면 프로세스에서 사각형 의미함 자원은 못해 배제 예방 wait 요청할 해결하는 이유 프로세스를 상호 전에 그러나 번에 왼쪽 이를 preemption exclusion circular 오름차순으로만 banker circle mutual 그래프에서의 교차로에서 기다리면서 기다린다면 발생하려면 방법으로는 방법이지만 사용하려고 안전하다면 알고리즘임 자동차들이 자발적으로 종료하거나 중단하거나 충족되어야 프로세스도 할당하거나 현실적으로 현실적이고 hold 가능하지 감지되면 검사해야 검출하고 공유하게 그래프가 그래프적 남는지를 떨어지는 분석하고 분석하기 분석하여 불가능함 사이에는 설명하기 시스템의 실제로도 요청하게 자원에서 자원으로 주체이고 철학자는 최소화할 할당되어 할당하고 할당했을 해결해야 활용도가 활용률이 회수하여 효과적인 가지가 검사함 기법은 누구도 다음의 데드락 멈추게 못하게 방식임 보류함 사용함"
     },
     {
       "id": "cs-os-f21e8860",
@@ -1282,7 +1370,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EB%8F%99%EA%B8%B0%ED%99%94.md",
       "excerpt": "동기화는 프로세스와 스레드가 협력하여 자원의 일관성을 보장하기 위해 필수적 · 자원의 일관성을 보장하지 않을 경우, 예기치 않은 결과가 발생",
       "chars": 1233,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "임계 동기화 배제 상호 제어 동기화의 구역에 레이스 컨디션 실행 순서 semaphore monitor mutex 구역과 세마포 구역 동시에 뮤텍스 원칙 모니터 유한 프로세스가 대기 자원의 기법 필요성 reader signal writer 접근하도록 busy 일관성이 진입하기 개념 도구 waiting 스레드가 프로세스는 프로세스의 wait 주요 자원에 진행 일관성을 프로세스 위해 위한 있음 사용해 account 공유자원과 대기해서는 비효율적임 진입하고자 bank 관리하며 보장하기 보장하지 스레드만 실행하면 접근하면 진입하면 진입하지 진입해야 협력하여 구역이 깨지는 나서야 들어갈 무한정 바꾸어 자물쇠 잔액에 진입할 진입해 통로를 필수적 깨질 쓰고 열릴 문제 problem 인터페이스를 접근해서는 통해서만 낭비를 들어올 예기치 하나의 예시 프로세스와 않았다면 개수를 아무도 올바른 접근을 프로세스만 변수와 순서로 묶어 뿐만 읽을 계속해서 불필요한 사이클 프로세스를 실행하기 문제가 파일에 접근하는 확인하는 결과가 역할을 않을 해결하기 텍스트 영역 나타내는 발생할 순서를 함수로 번에 방지 조건 cpu 변수를 아니라 방식으로 때까지 이를 제공하는 상태를 변수 않은 함수를 대해 구현 발생 접근 없음 개의 모두 코드 값을"
     },
     {
       "id": "cs-os-2eaa684c",
@@ -1295,7 +1384,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EA%B4%80%EB%A6%AC.md",
       "excerpt": "연속 메모리 할당은 프로세스를 메모리에 연속적으로 배치하는 기본적인 방식 · 프로세스를 메모리에 연속적으로 할당 · 외부 단편화 문제 발생: 프로세스 사이에 사용하지 않는 작은 공간들이 생김",
       "chars": 2709,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "페이지 프레임 할당 메모리 테이블 교체 tlb 페이징 알고리즘 프로세스 paging 연속 폴트 요구 프로세스를 물리 비트 논리 관리 정보 cpu translation lookaside thrashing swapping demand 메모리보다 계층적 스레싱 스와핑 참조열 저하 메모리에 기법 buffer 단편화 엔트리 일정 성능 방식 집합 발생 시간 참조 않을 여부 단점 가능 보조기억장치로 사용되지 상한선과 과도한 교체로 번호와 참조한 하한선 균등 기회 변위 부족 비례 빈도 개념 allocation 연속적으로 프로세스에 swap 결정하는 단계로 오래 적재 기반 페이지만 고려 매핑 분할 실행 장점 주요 작업 인한 주소 first 프로세스가 fifo 페이지와 out 크기의 테이블을 구현 주소로 번호 크기 접근 동안 단계 모델 특징 변환 외부 존재 구조 페이지를 기본 필요 내부 실제 proportional recently register optimal 멀티프로그래밍 equal least 개수만큼만 접근하려는 ptbr 간단하나 공간들이 교체할지 구성하여 구하려면 단순하나 불연속적 비례하여 설정하여 스와핑은 적재하는 페이징은 폴트율의 프레임을 할당으로 할당할지 lru 간격이 공간에 미사용 미적재 밀접한 빈도에 이용률 정도와 크기와 가득 순수 스왑 유효 조절 찼을 필요한"
     },
     {
       "id": "cs-os-e0b18253",
@@ -1308,7 +1398,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81.md",
       "excerpt": "정의: 프로세스는 실행 중인 프로그램의 인스턴스를 의미함. · 특징: · 독립된 메모리 공간을 가짐.",
       "chars": 4756,
-      "readMin": 7
+      "readMin": 7,
+      "keywords": "cpu 스케줄링 프로세스 대기 다단계 scheduling 작업 스레드 준비 프로세스는 우선 스케줄링은 비선점형 우선순위 최단 프로세스가 시간 스레드는 문맥 시간이 multilevel 스케줄링이란 선입선처리 fcfs sjf srt 라운드 선점형 피드백 rr 로빈 우선순위가 프로세스의 있음 타임 설명 실행 자원을 queue 프로세스와 입출력 단점 기아 메모리 방식 교환 집중 프로세스들이 작업이 장점 내에서 feedback 프로세스부터 스케줄링의 공정한 커널은 현상을 잔여 큐와 프로세스를 실행될 공간을 시간을 task 기다리는 스레드가 의미함 태스크 큐는 동일한 우선순위를 이루어짐 vs 짧은 큐에 정의 있으며 first 흐름 가짐 상태 자원 종료 높은 task_struct preemptive shortest 슬라이스가 생성되며 스레드를 태스크는 태스크를 할당받음 공평한 단위를 리눅스 바운드 에이징 호출을 배분 중인 최소 오버헤드가 프로세스에 교환이 길어질 단위로 줄일 대기하는 방지하기 삽입된 생성과 정해진 부모 가능 동기화 작업의 만큼 알고리즘 상호작용 있으므로 낮은 시스템 처리하는 사용됨 남은 사용하여 사용할 발생할 공유 예시 스택 자식 특징 순서대로 때까지 작업을 이를 관리 적용 정보 pthread_create communication pthread_exit completely remaining scheduler 애플리케이션이나 프로세스들에게 served"
     },
     {
       "id": "cs-os-4eda782e",
@@ -1321,7 +1412,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C.md",
       "excerpt": "운영체제는 컴퓨터 부품들을 실질적으로 동작시키는 가장 근원적인 프로그램이다. · 개발자나 개발자 지망생에게 컴퓨터 구조보다 운영체제가 더 중요할 수 있다.",
       "chars": 1529,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "관리 프로그램 운영체제의 운영체제가 하드웨어 운영체제를 메모리 입출력 알아야 프로그램이 응용 해결 없는 장치 운영체제는 직접 cpu 시스템 _cs_study 운영체제란 개발자의 접근의 지식 파일 개발자는 문제 프로그램을 영역 무엇인가 운영체제 중요성 메모리의 실행될 필수 필요성 오류 어려움 프로그램은 하드웨어에 실행될지 적재되는 적재하고 하드웨어와 파일과 폴더를 프린터 오류를 장치를 해결할 기억 보조 메모리에서 역할 자원을 장치에 기능 이유 메모리에 동시에 구성 컴퓨터 결정 정의 제거 문제를 코드를 구조 할당 비효율적이다 이해함으로써 프로그램들이 프로그램이기 프로그램이다 동작시키는 알아차린다 지망생에게 필수적이다 개발자나 구조보다 근원적인 때문이다 밀접하게 알려준다 연관되어 오랫동안 개발과 돕는다 실행에 지식은 os 다리 돕는 조율 실질적으로 실행되도록 부품들을 비어있는 조작하는 메모장 사용을 중요할 지식을 필요가 해결에 사용자들이 효과적으로 올바르게 원활하게 있어서 커널 실행 프로세스만 복잡하고 접근하고 개발자 얼마나 조정 관리하고 컴퓨터의 필요 감지하고 사이의 자원의 일반적인 작성해야 접근하는 공간을 역할을 중요한 이는 자원 순서를 간에 번에 있기 작성할 발생하는 없으면 만드는 있으면 브라우저 실행되는 등의 하기 사용자 있도록 가능한 필요한 접근 하나의"
     },
     {
       "id": "cs-os-618b13c9",
@@ -1334,7 +1426,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%ED%8C%8C%EC%9D%BC%EA%B3%BC%20%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC.md",
       "excerpt": "파일 시스템은 운영 체제 내부의 프로그램으로 파일과 디렉터리를 관리함 · 한 컴퓨터에 여러 개의 파일 시스템 사용 가능 · 파일과 디렉터리는 기본적으로 보조 기억 장치에 저장된 데이터 덩어리",
       "chars": 1659,
-      "readMin": 2
+      "readMin": 2,
+      "keywords": "디렉터리 파일 포맷팅 시스템 할당 파일과 경로 fat 파일의 개요 구조 구성 단점 기억 보조 내부 정보 속성 파티셔닝 불연속 유닉스 정의와 색인 파일에 장점 단편화 연속 비효율적 논리적 날짜 임의 블록 빠름 접근 장치에 기타 저장 대표적인 디렉터리부터 디렉터리를 디렉터리에 블록에 windows linux 엔트리 영역을 간단 운영 외부 존재 체제 대상의 효율적 루트 작은 종류 시스템을 이름의 시작하는 주소를 파일을 동일 마지막 기반 저장된 프로그램 연결 작업 가능 위치 디렉터리에는 fat12 fat16 fat32 디렉터리는 파티셔닝과 ntfs unix 계층으로 공장에서 구획하는 사용으로 설정하고 수행되는 시스템은 확장자로 ext 구획된 블록이 소유자 저수준 준비를 파티션 부가 구현 allocation 메타데이터 정보들을 컴퓨터에 관리함 덩어리 신뢰성 장치의 느림 상대 순차 행을 없음 file 연속적인 물리적 간접 table 생성자 모은 보호 속도 절대 이라고 포함된 버전 node 실행하기 저장하고 내부의 접근하는 고유한 단위 유형 크기 구성된 최상위 라고 테이블 의미 장치 지원 생성하는 불가 기본적으로 구성하는 단계 트리 형태로 수정 관리 기능 이름 문제 발생"
     },
     {
       "id": "cs-os-8d643c00",
@@ -1347,7 +1440,8 @@ window.BLOG_DATA = {
       "raw": "https://raw.githubusercontent.com/rntakt0517/CS_STUDY/master/%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4.md",
       "excerpt": "프로세스(Process): 실행 중인 프로그램 · 프로그램(Program): 보조기억장치에 저장된 데이터 덩어리 · 과정: 보조기억장치의 프로그램을 메모리에 적재하고 실행",
       "chars": 2140,
-      "readMin": 3
+      "readMin": 3,
+      "keywords": "프로세스 정보 pcb process 생성 정의 관리 cpu 문맥 프로세스의 실행 특징 확인 인터럽트 주요 contex 프로그램 입출력 switch 레지스터 스케줄링 커널 포함 정보를 block control 목적 교환 상태 종료 장치 program 공간에서 열린 폐기 중인 블록 제어 interrupt windows 생명주기 카운터 운영체제가 메모리 포인터 유사 종류 프로세스가 파일 프로세스를 과정 접근 영역 자원 한계 현재 테이블 실행되는 사용자가 작업 id 할당 위치 accumulator foreground terminated running timeout 보조기억장치에 보조기억장치의 daemon 스케줄링하는 워드프로세서 macos ready timer 관리자에서 모드에서만 백그라운드 실행되다가 웹브라우저 제공합니다 포그라운드 더블클릭 돌아가며 로드하여 세그먼트 타임아웃 필수적인 학번이나 누산기 등으로 사번과 신분증 알리는 종료를 타이머 학교의 한정된 한정적 회사의 ps 게임 데몬 pointer service waiting linux 주기적으로 프로세스로 넘어가는 시간만큼 식별하기 pid 덩어리 메모장 백업된 자원은 할당을 sp 일만 재개 적재 background 프로세스들이 프로세스는 운영체제 실행을 정해진 태그와 pc 권한 명령 백업 비유 주체 클럭 위해 counter 사용자와 관리자 베이스 고유 별칭 이용 관리하고 상호작용 서비스 이라고 장치에"
     }
   ]
 };

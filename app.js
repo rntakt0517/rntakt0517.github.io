@@ -18,7 +18,10 @@
   POSTS.forEach(function (p) { POST_BY_ID[p.id] = p; });
 
   var CATEGORY_LABEL = { BLOG: '블로그', TIL: 'TIL', CS_STUDY: 'CS_STUDY', PROJECT: '프로젝트' };
-  var state = { tab: 'ALL', section: null, query: '' };
+  var TOP_TAG_LIMIT = 10;
+  var state = { tab: 'ALL', section: null, query: '', tagsExpanded: false };
+  var bodyCache = Object.create(null); /* 미리보기로 한 번 불러온 글 본문 */
+  var hayCache = Object.create(null);  /* 글별 검색용 문자열 캐시 */
 
   function badgeText(post) {
     if (post.category === 'PROJECT') return '프로젝트';
@@ -119,65 +122,156 @@
   function setTab(tab) {
     state.tab = tab;
     state.section = null;
+    state.tagsExpanded = false;
     renderTabs();
-    renderChips();
+    renderTags();
     renderList();
   }
 
-  function chipSections() {
+  /* 태그 칩은 posts.js 의 실제 분야(section) 메타데이터에서만 만든다.
+   * 전체 탭에서는 TIL·CS_STUDY 주제 태그를 글 수가 많은 순으로 보여 주고,
+   * TIL·CS_STUDY 탭에서는 그 분야의 세부 주제를 그대로 보여 준다. */
+  function tagSections() {
     if (state.tab === 'TIL' || state.tab === 'CS_STUDY') {
       return META.sections.filter(function (s) { return s.category === state.tab; });
+    }
+    if (state.tab === 'ALL') {
+      return META.sections
+        .map(function (s, i) { return { s: s, order: i }; })
+        .filter(function (x) { return x.s.category === 'TIL' || x.s.category === 'CS_STUDY'; })
+        .sort(function (a, b) { return (b.s.count - a.s.count) || (a.order - b.order); })
+        .map(function (x) { return x.s; });
     }
     return [];
   }
 
-  function makeChip(label, count, active, onClick) {
-    var b = el('button', 'chip' + (active ? ' is-active' : ''));
+  function makeTagChip(sec, active) {
+    var b = el('button', 'chip tag-chip' + (active ? ' is-active' : ''));
     b.type = 'button';
     b.setAttribute('aria-pressed', String(active));
-    b.appendChild(document.createTextNode(label));
+    b.setAttribute('title', '#' + sec.label + ' 태그로 거르기');
+    var hash = el('span', 'chip-hash');
+    hash.setAttribute('aria-hidden', 'true');
+    hash.textContent = '#';
+    b.appendChild(hash);
+    b.appendChild(document.createTextNode(sec.label));
     var n = el('span', 'chip-count');
-    n.textContent = count;
+    n.textContent = sec.count;
     b.appendChild(n);
-    b.addEventListener('click', onClick);
+    b.addEventListener('click', function () {
+      state.section = active ? null : sec.id;
+      renderTags();
+      renderList();
+    });
     return b;
   }
 
-  function renderChips() {
+  var tagMoreBtn = $('tagMore');
+
+  function renderTags() {
     var host = $('sectionChips');
+    var bar = $('tagFilter');
     if (!host) return;
     host.textContent = '';
-    var secs = chipSections();
-    if (!secs.length || secs.length < 2) { host.hidden = true; return; }
-    host.hidden = false;
-    var sum = secs.reduce(function (a, s) { return a + s.count; }, 0);
-    host.appendChild(makeChip('세부 전체', sum, state.section === null, function () {
-      state.section = null;
-      renderChips();
-      renderList();
-    }));
-    secs.forEach(function (s) {
-      host.appendChild(makeChip(s.label, s.count, state.section === s.id, function () {
-        state.section = (state.section === s.id) ? null : s.id;
-        renderChips();
-        renderList();
-      }));
+    var secs = tagSections();
+    if (!secs.length) {
+      if (bar) bar.hidden = true;
+      if (tagMoreBtn) tagMoreBtn.hidden = true;
+      return;
+    }
+    if (bar) bar.hidden = false;
+
+    var collapsible = state.tab === 'ALL' && secs.length > TOP_TAG_LIMIT;
+    var visible = secs;
+    if (collapsible && !state.tagsExpanded) {
+      var keep = Object.create(null);
+      secs.slice(0, TOP_TAG_LIMIT).forEach(function (s) { keep[s.id] = true; });
+      if (state.section) keep[state.section] = true; /* 접혀 있어도 고른 태그는 보이게 */
+      visible = secs.filter(function (s) { return keep[s.id]; });
+    }
+    visible.forEach(function (s) {
+      host.appendChild(makeTagChip(s, state.section === s.id));
     });
+
+    if (tagMoreBtn) {
+      host.appendChild(tagMoreBtn);
+      tagMoreBtn.hidden = !collapsible;
+      tagMoreBtn.setAttribute('aria-expanded', String(state.tagsExpanded));
+      tagMoreBtn.textContent = state.tagsExpanded
+        ? '접기'
+        : '더 보기 +' + (secs.length - TOP_TAG_LIMIT);
+      if (!tagMoreBtn.getAttribute('data-bound')) {
+        tagMoreBtn.setAttribute('data-bound', '1');
+        tagMoreBtn.addEventListener('click', function () {
+          state.tagsExpanded = !state.tagsExpanded;
+          renderTags();
+        });
+      }
+    }
   }
 
   /* -------------------------------------------------------------- filtering */
+  function rawTermsOf(query) {
+    return String(query || '').split(/\s+/)
+      .map(function (t) { return t.replace(/^#+/, ''); })
+      .filter(Boolean);
+  }
+
   function termsOf(query) {
-    return String(query || '').toLowerCase().split(/\s+/).filter(Boolean);
+    return rawTermsOf(query).map(function (t) { return t.toLowerCase(); });
+  }
+
+  /* 조사만 붙은 검색어(예: 스케줄링을)도 본문 키워드(스케줄링)와 만나게 한다. */
+  var KO_PARTICLE_RE = /(에서는|에게서|으로는|으로|에서|에게|까지|부터|보다|처럼|마다|하고|이랑|을|를|은|는|이|가|에|의|와|과|도|만|로)$/;
+
+  function termVariants(term) {
+    var out = [term];
+    if (term.length > 2 && /[가-힣]/.test(term)) {
+      var stem = term.replace(KO_PARTICLE_RE, '');
+      if (stem && stem !== term && stem.length >= 2) out.push(stem);
+    }
+    return out;
+  }
+
+  function includesTerm(hay, term) {
+    var vs = termVariants(term);
+    for (var i = 0; i < vs.length; i++) {
+      if (hay.indexOf(vs[i]) !== -1) return true;
+    }
+    return false;
+  }
+
+  /* 카드에 바로 보이는 글자(제목·요약·경로·분류)만 모은 검색 문자열 */
+  function visibleHay(post) {
+    return [post.title, post.excerpt, post.path, post.section, post.category,
+      CATEGORY_LABEL[post.category] || '', post.repo || ''].join(' ').toLowerCase();
+  }
+
+  /* 본문 키워드(posts.js)와 한 번 불러온 글 본문까지 합친 검색 문자열 */
+  function searchHay(post) {
+    if (hayCache[post.id]) return hayCache[post.id];
+    var parts = [visibleHay(post), post.keywords || ''];
+    if (post.detail) parts.push(post.detail.join(' '));
+    if (bodyCache[post.id]) parts.push(bodyCache[post.id]);
+    var hay = parts.join(' ').toLowerCase();
+    hayCache[post.id] = hay;
+    return hay;
   }
 
   function matches(post, terms) {
     if (!terms.length) return true;
-    var hay = [post.title, post.excerpt, post.path, post.section, post.category, CATEGORY_LABEL[post.category] || '']
-      .join(' ').toLowerCase();
+    var hay = searchHay(post);
     for (var i = 0; i < terms.length; i++) {
-      if (hay.indexOf(terms[i]) === -1) return false;
+      if (!includesTerm(hay, terms[i])) return false;
     }
     return true;
+  }
+
+  /* 제목·요약에는 없고 본문에서만 찾아진 검색어 */
+  function bodyOnlyTerms(post, terms) {
+    if (!terms.length) return [];
+    var vis = visibleHay(post);
+    return terms.filter(function (t) { return !includesTerm(vis, t); });
   }
 
   function filteredPosts() {
@@ -248,6 +342,21 @@
     ex.appendChild(highlight(post.excerpt, terms));
     card.appendChild(ex);
 
+    var bodyOnly = bodyOnlyTerms(post, terms);
+    if (bodyOnly.length) {
+      var rawTerms = rawTermsOf(state.query);
+      var hit = el('p', 'post-hit');
+      hit.appendChild(document.createTextNode('본문에서 '));
+      bodyOnly.forEach(function (t, idx) {
+        if (idx) hit.appendChild(document.createTextNode(' · '));
+        var mk = el('mark');
+        mk.textContent = rawTerms[terms.indexOf(t)] || t;
+        hit.appendChild(mk);
+      });
+      hit.appendChild(document.createTextNode(' 일치'));
+      card.appendChild(hit);
+    }
+
     var foot = el('div', 'post-foot');
     var path = el('span', 'post-path');
     path.textContent = pathText(post);
@@ -277,19 +386,42 @@
     var list = filteredPosts();
     host.textContent = '';
 
+    var resetBtn = $('resetFilters');
+    if (resetBtn) resetBtn.hidden = !(terms.length || state.tab !== 'ALL' || state.section);
+
     if (countEl) {
       countEl.textContent = '';
-      var label = state.tab === 'ALL' ? '전체' : CATEGORY_LABEL[state.tab];
-      if (state.section) label += ' · ' + state.section;
+      var scope = state.tab === 'ALL' ? '전체' : CATEGORY_LABEL[state.tab];
+      if (state.section) scope += ' · #' + state.section;
       var strong = el('strong');
       strong.textContent = fmt(list.length);
-      countEl.appendChild(document.createTextNode(label + ' '));
-      countEl.appendChild(strong);
-      countEl.appendChild(document.createTextNode(terms.length ? '개 결과 · “' + state.query.trim() + '” 검색' : '개'));
+      if (terms.length) {
+        countEl.appendChild(document.createTextNode('검색 결과 '));
+        countEl.appendChild(strong);
+        countEl.appendChild(document.createTextNode('개 · ' + scope + ' · “' + state.query.trim() + '”'));
+      } else {
+        countEl.appendChild(document.createTextNode(scope + ' '));
+        countEl.appendChild(strong);
+        countEl.appendChild(document.createTextNode('개'));
+      }
     }
 
     if (!list.length) {
       if (empty) empty.hidden = false;
+      var emptyTitle = $('emptyTitle');
+      var emptyDesc = $('emptyDesc');
+      var emptyClearQuery = $('emptyClearQuery');
+      if (emptyTitle) emptyTitle.textContent = terms.length ? '검색 결과가 없어요.' : '조건에 맞는 글이 없어요.';
+      if (emptyDesc) {
+        if (terms.length) {
+          emptyDesc.textContent = '“' + state.query.trim() + '”와 일치하는 글이 없어요. 다른 키워드로 찾아보거나 검색어를 지워 보세요.';
+        } else if (state.section) {
+          emptyDesc.textContent = '#' + state.section + ' 태그에 글이 없어요. 다른 태그를 골라 보세요.';
+        } else {
+          emptyDesc.textContent = '다른 태그나 카테고리를 골라 보세요.';
+        }
+      }
+      if (emptyClearQuery) emptyClearQuery.hidden = !(terms.length && (state.tab !== 'ALL' || state.section));
       host.hidden = true;
       return;
     }
@@ -575,6 +707,9 @@
     }).then(function (text) {
       var node = renderMarkdown(text, post);
       mdCache[post.id] = node;
+      bodyCache[post.id] = String(text).toLowerCase();
+      delete hayCache[post.id];
+      if (String(state.query || '').trim()) renderList(); /* 열어 본 본문도 검색에 반영 */
       if (currentId !== post.id || !dialog || !dialog.open) return;
       dBody.textContent = '';
       dBody.appendChild(node.cloneNode(true));
@@ -1095,6 +1230,26 @@
 
     var input = $('searchInput');
     var clear = $('searchClear');
+
+    function applyQuery(value, focusInput) {
+      state.query = value;
+      if (input) {
+        input.value = value;
+        if (focusInput) input.focus();
+      }
+      if (clear) clear.hidden = !value;
+      renderList();
+    }
+
+    function resetAll() {
+      state.tab = 'ALL';
+      state.section = null;
+      state.tagsExpanded = false;
+      applyQuery('', false);
+      renderTabs();
+      renderTags();
+    }
+
     if (input) {
       input.addEventListener('input', function () {
         state.query = input.value;
@@ -1104,20 +1259,12 @@
       input.addEventListener('keydown', function (e) {
         if (e.key === 'Escape' && input.value) {
           e.preventDefault();
-          input.value = '';
-          state.query = '';
-          if (clear) clear.hidden = true;
-          renderList();
+          applyQuery('', false);
         }
       });
     }
     if (clear) {
-      clear.addEventListener('click', function () {
-        if (input) { input.value = ''; input.focus(); }
-        state.query = '';
-        clear.hidden = true;
-        renderList();
-      });
+      clear.addEventListener('click', function () { applyQuery('', true); });
     }
 
     document.addEventListener('keydown', function (e) {
@@ -1128,16 +1275,20 @@
     });
 
     var reset = $('emptyReset');
-    if (reset) {
-      reset.addEventListener('click', function () {
-        state.query = '';
-        state.section = null;
-        state.tab = 'ALL';
-        if (input) input.value = '';
-        if (clear) clear.hidden = true;
-        renderTabs();
-        renderChips();
-        renderList();
+    if (reset) reset.addEventListener('click', resetAll);
+
+    var resetTop = $('resetFilters');
+    if (resetTop) {
+      resetTop.addEventListener('click', function () {
+        resetAll();
+        if (input) input.focus();
+      });
+    }
+
+    var emptyClearQuery = $('emptyClearQuery');
+    if (emptyClearQuery) {
+      emptyClearQuery.addEventListener('click', function () {
+        applyQuery('', true);
       });
     }
 
@@ -1153,7 +1304,7 @@
     }
 
     renderTabs();
-    renderChips();
+    renderTags();
     renderList();
     syncFromHash();
   }

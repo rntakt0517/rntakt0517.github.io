@@ -463,6 +463,14 @@ html[data-theme="light"] .btn-primary:hover { color: #ffffff; }
 .search-clear:hover { background: var(--accent-soft-2); }
 .search-clear svg { width: 15px; height: 15px; }
 
+.search-hint {
+  margin: -4px 2px 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  word-break: keep-all;
+}
+
 .tabs {
   display: flex;
   flex-wrap: wrap;
@@ -502,11 +510,30 @@ html[data-theme="light"] .btn-primary:hover { color: #ffffff; }
 }
 .tab.is-active .tab-count { background: rgba(0, 0, 0, 0.16); color: inherit; }
 
+.tag-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 7px 10px;
+}
+
+.tag-filter-label {
+  flex: none;
+  padding-top: 5px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 .chips {
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
 }
+.tag-filter .chips { flex: 1 1 240px; min-width: 0; }
 
 .chip {
   display: inline-flex;
@@ -519,7 +546,7 @@ html[data-theme="light"] .btn-primary:hover { color: #ffffff; }
   color: var(--muted);
   font-size: 0.82rem;
   cursor: pointer;
-  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
 }
 .chip:hover { color: var(--accent); border-color: var(--border-strong); }
 .chip.is-active {
@@ -528,8 +555,31 @@ html[data-theme="light"] .btn-primary:hover { color: #ffffff; }
   background: var(--accent-soft);
   color: var(--accent);
   font-weight: 600;
+  box-shadow: 0 0 0 3px var(--accent-soft);
 }
 .chip-count { font-family: var(--font-mono); font-size: 0.72rem; opacity: 0.8; }
+
+.chip-hash {
+  font-family: var(--font-mono);
+  font-size: 0.78em;
+  opacity: 0.7;
+}
+.chip.is-active .chip-hash { opacity: 1; }
+
+.tag-more {
+  flex: none;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: background-color 0.18s ease;
+}
+.tag-more:hover { background: var(--accent-soft-2); }
 
 /* ---------- results & groups ---------- */
 .results-bar {
@@ -551,6 +601,23 @@ html[data-theme="light"] .btn-primary:hover { color: #ffffff; }
   font-family: var(--font-mono);
   font-size: 1.02rem;
   color: var(--accent);
+}
+
+.results-reset {
+  flex: none;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.77rem;
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+}
+.results-reset:hover {
+  border-color: var(--border-strong);
+  color: var(--accent);
+  background: var(--accent-soft);
 }
 
 #posts {
@@ -711,6 +778,18 @@ html[data-theme="light"] .btn-primary:hover { color: #ffffff; }
   overflow-wrap: anywhere;
 }
 
+.post-hit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px;
+  margin: -2px 0 0;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.post-hit mark { font-size: 0.74rem; }
+
 .post-foot {
   display: flex;
   align-items: center;
@@ -782,7 +861,8 @@ mark {
   font-size: 0.9rem;
 }
 .empty strong { color: var(--text); font-size: 1.06rem; }
-.empty .btn { margin-top: 10px; }
+.empty-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 10px; }
+.empty .btn { margin-top: 0; }
 
 .noscript {
   margin: 24px 0;
@@ -1177,6 +1257,8 @@ mark {
   .toolbar { margin-top: 36px; }
   .post-grid { grid-template-columns: 1fr; }
   .search-kbd { display: none; }
+  .tag-filter .chips { flex-basis: 100%; }
+  .tag-filter-label { padding-top: 0; }
   .site-footer { margin-top: 64px; }
   .dialog-head { padding: 18px 60px 14px 18px; }
   .dialog-close { top: 12px; right: 12px; }
@@ -1195,6 +1277,7 @@ mark {
   .stat-num { font-size: 1.9rem; }
   .stat-sub { font-size: 0.76rem; }
   .tab { padding: 7px 13px; font-size: 0.86rem; }
+  .results-reset { padding: 4px 10px; }
   .group-cat { display: none; }
   .dialog-actions { width: 100%; }
   .dialog-actions .btn { flex: 1 1 auto; }

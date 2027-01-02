@@ -10,9 +10,11 @@ rntakt0517.log (rntakt0517.github.io) 의 posts.js 를 만든다.
 import datetime
 import hashlib
 import json
+import math
 import os
 import re
 import sys
+from collections import Counter
 from urllib.parse import quote
 
 HANDLE = "rntakt0517"
@@ -114,6 +116,16 @@ def plain(line: str) -> str:
 PROSE_CHARS_PER_MIN = 500
 CODE_CHARS_PER_MIN = 300
 
+# 본문 키워드 색인: 글마다 제목·요약에는 없는 본문 용어로도 검색할 수 있게 단어를 추린다.
+KEYWORD_LIMIT = 150
+TOKEN_RE = re.compile(r"[A-Za-z_][A-Za-z0-9_+#.]*|[가-힣]{2,}")
+KEYWORD_STOPWORDS = set("""
+그리고 하지만 그래서 때문에 있는 있다 하는 한다 되는 된다 이다 입니다 합니다 있습니다 같은 통해 대한 경우 때는 등을 등은 등이 수는 수가 것이 것을 이란
+에서 으로 부터 까지 보다 처럼 마다 에게 한번 다시 먼저 다음 이때 여기서 그러면 즉 및 위와 아래 관련 사용 방법 우리 이것 그것 저것 때 수 등 좀 더 잘 못 안 한 두 세 네 다섯 모든 어떤 다른 같다 아니다 없다 하다 되다 그런 이런 저런 그렇게 이렇게 어떻게 왜 무엇 누구 언제 어디
+약간 매우 정말 진짜 조금 너무 아주 가장 많은 여러 각각 모든 하나 둘 셋 서로 다시 또한 그리고 혹은 또는 즉 예를 들어
+ the and for that this with from are was were have has been will can not you your but all any use used using into its then than when what which how why also more most only some such each other they them their these those would should could may might must about over under after before between through during there here where who whom whose while because if else elif def return import class function const let var new true false none null undefined is of to in on at by as or an be do does did done just like so very much many make made get got set see look one two yes may also using based via etc
+""".split())
+
 
 def read_minutes(text: str) -> int:
     """본문을 어림잡아 읽는 데 걸리는 시간(분). 최소 1분, 반올림한다."""
@@ -187,6 +199,87 @@ def excerpt_of(text: str) -> str:
     return out
 
 
+def _keyword_tokens(text: str):
+    """키워드 색인용 단어 추출. 코드 블록 안의 식별자도 검색되도록 포함하고,
+    제목(#) 줄에서 나온 단어는 표시를 남긴다."""
+    out = []
+    in_fence = None
+    for raw in text.splitlines():
+        fence = re.match(r"^\s*(```+|~~~+)\s*([\w+#.\-]*)\s*$", raw)
+        if fence:
+            mark = fence.group(1)[:3]
+            if in_fence is None:
+                in_fence = mark
+            elif mark == in_fence:
+                in_fence = None
+            continue
+        if in_fence is not None:
+            line = raw
+            heading = False
+        else:
+            heading = bool(re.match(r"^\s{0,3}#{1,6}\s+", raw))
+            line = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", raw)
+            line = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", line)
+            line = re.sub(r"<[^>]+>", " ", line)
+            line = re.sub(r"https?://\S+", " ", line)
+        for m in TOKEN_RE.finditer(line):
+            w = m.group(0).lower().strip(".")
+            if len(w) < 2 or w in KEYWORD_STOPWORDS:
+                continue
+            if not re.search(r"[가-힣a-z]", w):
+                continue
+            out.append((w, heading))
+    return out
+
+
+def keyword_idf(texts):
+    """전체 글에서 단어별 문서 빈도(IDF)를 구한다. 흔한 단어보다 주제어가 위로 오게 한다."""
+    df = Counter()
+    for t in texts:
+        df.update(set(w for w, _ in _keyword_tokens(t)))
+    n = len(texts)
+    idf = {w: math.log((n + 1) / (c + 1)) + 1 for w, c in df.items()}
+    return idf, n
+
+
+def keywords_of(text: str, idf, n_docs: int) -> str:
+    toks = _keyword_tokens(text)
+    tf = Counter()
+    heads = set()
+    for w, h in toks:
+        tf[w] += 1
+        if h:
+            heads.add(w)
+    default_idf = math.log(n_docs + 1) + 1 if n_docs else 1.0
+    scored = []
+    for w, c in tf.items():
+        score = c * idf.get(w, default_idf) * (3.0 if w in heads else 1.0)
+        scored.append((score, len(w), w))
+    scored.sort(key=lambda x: (-x[0], -x[1], x[2]))
+    return " ".join(w for _, _, w in scored[:KEYWORD_LIMIT])
+
+
+def gather_texts(root: str, only_local: bool = False):
+    """키워드 IDF 를 구할 때 쓰는 본문 모음. build() 와 같은 범위의 마크다운만 읽는다."""
+    out = []
+    if only_local:
+        folder = os.path.join(root, LOCAL_DIR)
+        if os.path.isdir(folder):
+            for f in sorted(os.listdir(folder)):
+                if f.endswith(".md"):
+                    out.append(open(os.path.join(folder, f), encoding="utf-8", errors="replace").read())
+        return out
+    for dp, dn, fn in os.walk(root):
+        dn[:] = sorted(d for d in dn if d != ".git")
+        for f in sorted(fn):
+            if not f.endswith(".md"):
+                continue
+            if dp == root and f == "README.md":
+                continue
+            out.append(open(os.path.join(dp, f), encoding="utf-8", errors="replace").read())
+    return out
+
+
 def title_of(rel: str, text: str) -> str:
     key = rel.replace(os.sep, "/")
     if key in TITLE_OVERRIDE:
@@ -212,7 +305,7 @@ def slug_of(name: str, fallback_key: str) -> str:
     return s[:40]
 
 
-def build(repo: str, root: str, category: str):
+def build(repo: str, root: str, category: str, idf, n_docs: int):
     items = []
     for dp, dn, fn in os.walk(root):
         dn[:] = sorted(d for d in dn if d != ".git")
@@ -243,11 +336,12 @@ def build(repo: str, root: str, category: str):
                 "excerpt": ex,
                 "chars": len(text),
                 "readMin": read_minutes(text),
+                "keywords": keywords_of(text, idf, n_docs),
             })
     return items
 
 
-def build_local(root: str):
+def build_local(root: str, idf, n_docs: int):
     """저장소의 posts/*.md 를 블로그(BLOG) 글로 읽는다. 파일명은 YYYY-MM-DD-슬러그.md 꼴을 권장."""
     folder = os.path.join(root, LOCAL_DIR)
     if not os.path.isdir(folder):
@@ -273,6 +367,7 @@ def build_local(root: str):
             "excerpt": ex,
             "chars": len(text),
             "readMin": read_minutes(text),
+            "keywords": keywords_of(text, idf, n_docs),
             "local": True,
         })
     return items
@@ -287,9 +382,12 @@ def section_sort_key(item):
 
 def main():
     til_dir, cs_dir, out_js = sys.argv[1], sys.argv[2], sys.argv[3]
-    posts = build("TIL", til_dir, "TIL") + build("CS_STUDY", cs_dir, "CS_STUDY")
+    repo_root = os.path.dirname(os.path.abspath(out_js))
+    corpus = gather_texts(til_dir) + gather_texts(cs_dir) + gather_texts(repo_root, only_local=True)
+    idf, n_docs = keyword_idf(corpus)
+    posts = build("TIL", til_dir, "TIL", idf, n_docs) + build("CS_STUDY", cs_dir, "CS_STUDY", idf, n_docs)
     posts.sort(key=section_sort_key)
-    blog_posts = build_local(os.path.dirname(os.path.abspath(out_js)))
+    blog_posts = build_local(repo_root, idf, n_docs)
 
     project = {
         "id": "project-xmas-claw",
@@ -312,6 +410,7 @@ def main():
             "외부 라이브러리·이미지·음원 파일 없이 단일 HTML(HTML + CSS + JS + Web Audio API)로 만들어 모바일과 데스크톱 모두에서 반응형으로 동작해요.",
         ],
     }
+    project["keywords"] = keywords_of("\n".join(project["detail"]), idf, n_docs)
 
     all_items = blog_posts + [project] + posts
 

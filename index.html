@@ -82,12 +82,13 @@
     <section class="wrap toolbar" aria-label="글 찾아보기">
       <div class="search-box">
         <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="searchInput" type="search" placeholder="키워드로 검색 — 예: Vue, BFS, 운영체제" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="글 검색">
+        <input id="searchInput" type="search" placeholder="검색 — 제목·요약·태그·본문 (예: Vue, BFS)" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="글 검색" aria-describedby="searchHint">
         <kbd class="search-kbd" aria-hidden="true">/</kbd>
-        <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>
+        <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" title="검색어 지우기" hidden>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
         </button>
       </div>
+      <p class="search-hint" id="searchHint">제목·요약·태그와 본문 키워드까지 한 번에 찾아요. 여러 단어는 모두 들어간 글만 보여요.</p>
 
       <div class="tabs" role="group" aria-label="카테고리 필터">
         <button class="tab is-active" type="button" data-tab="ALL" aria-pressed="true">전체 <span class="tab-count">–</span></button>
@@ -97,18 +98,27 @@
         <button class="tab" type="button" data-tab="PROJECT" aria-pressed="false">프로젝트 <span class="tab-count">–</span></button>
       </div>
 
-      <div class="chips" id="sectionChips" role="group" aria-label="세부 분야" hidden></div>
+      <div class="tag-filter" id="tagFilter" role="group" aria-labelledby="tagFilterLabel" hidden>
+        <span class="tag-filter-label" id="tagFilterLabel">태그</span>
+        <div class="chips" id="sectionChips">
+          <button class="tag-more" id="tagMore" type="button" aria-expanded="false" hidden></button>
+        </div>
+      </div>
     </section>
 
     <section class="wrap" id="postsSection" aria-label="글 목록">
       <div class="results-bar">
         <p class="results-count" id="resultsCount" role="status" aria-live="polite">목록을 준비하는 중…</p>
+        <button class="results-reset" id="resetFilters" type="button" hidden>필터 초기화</button>
       </div>
       <div id="posts"></div>
       <div class="empty" id="emptyState" hidden>
-        <strong>검색 결과가 없어요.</strong>
-        <span>다른 키워드로 찾아보거나 필터를 초기화해 보세요.</span>
-        <div><button class="btn btn-ghost" id="emptyReset" type="button">전체 목록 보기</button></div>
+        <strong id="emptyTitle">검색 결과가 없어요.</strong>
+        <span id="emptyDesc">다른 키워드로 찾아보거나 필터를 초기화해 보세요.</span>
+        <div class="empty-actions">
+          <button class="btn btn-ghost" id="emptyClearQuery" type="button" hidden>검색어만 지우기</button>
+          <button class="btn btn-ghost" id="emptyReset" type="button">전체 목록 보기</button>
+        </div>
       </div>
       <noscript>
         <p class="noscript">글 목록과 검색을 사용하려면 브라우저에서 JavaScript를 켜 주세요.</p>
